@@ -6,8 +6,8 @@
 
   <!-- Tags SEO Básicas para Google e Redes Sociais -->
   <title>[ITK] International Top Kickers League • ITK KITS - Kits TCS</title>
-  <meta name="description" content="Catálogo oficial da liga [ITK] International Top Kickers League para TCS no Roblox. Veja prévias dos kits (camisa e short), copie comandos prontos :HomeKit e :awaykit, organize a liga e entre no WhatsApp oficial." />
-  <meta name="keywords" content="ITK KITS, International Top Kickers League, Kits TCS, TCS Roblox, IDs TCS, uniformes TCS, HomeKit, awaykit, liga ITK, 17elddjunior" />
+  <meta name="description" content="Hub tecnológico oficial da liga [ITK] International Top Kickers League para TCS no Roblox. Prévias de linha e goleiro (GK), comandos prontos :HomeKit, :awaykit, :gkhomekit e :gkawaykit, torneio e WhatsApp oficial." />
+  <meta name="keywords" content="ITK KITS, International Top Kickers League, Kits TCS, TCS Roblox, IDs TCS, uniformes TCS, HomeKit, awaykit, gkhomekit, gkawaykit, liga ITK, 17elddjunior" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#2a0d16" />
 
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://theoconde.github.io/ITK-kits/" />
   <meta property="og:title" content="[ITK] International Top Kickers League • ITK KITS" />
-  <meta property="og:description" content="Uniformes, comandos prontos :HomeKit e :awaykit, chaveamento oficial da liga, montador de conjuntos, WhatsApp oficial e TikTok da [ITK] International Top Kickers League." />
+  <meta property="og:description" content="Uniformes de linha e goleiro (GK), comandos prontos :HomeKit, :awaykit, :gkhomekit e :gkawaykit, chaveamento oficial da liga e comunidade [ITK] International Top Kickers League." />
 
   <!-- Dados Estruturados para Google (JSON-LD) -->
   <script type="application/ld+json">
@@ -24,7 +24,7 @@
       "@type": "WebSite",
       "name": "[ITK] International Top Kickers League - ITK KITS",
       "url": "https://theoconde.github.io/ITK-kits/",
-      "description": "Catálogo oficial de uniformes, IDs, torneio e comunidade da [ITK] International Top Kickers League para TCS no Roblox.",
+      "description": "Hub oficial de uniformes de linha e goleiro (GK), IDs, torneio e comunidade da [ITK] International Top Kickers League para TCS no Roblox.",
       "inLanguage": "pt-BR"
     }
   </script>
@@ -38,6 +38,7 @@
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
             display: ['Outfit', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
           }
         }
       }
@@ -47,97 +48,103 @@
   <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
     :root,
     [data-theme="vinho"] {
-      --bg-grad: linear-gradient(135deg, #16070c 0%, #2a0d16 42%, #3d1222 76%, #180b29 100%);
-      --header-bg: rgba(20, 7, 12, 0.92);
-      --surface: rgba(25, 10, 18, 0.86);
-      --surface-2: rgba(46, 16, 29, 0.82);
-      --input-bg: rgba(0, 0, 0, 0.35);
-      --border: rgba(255, 255, 255, 0.12);
+      --bg-grad: radial-gradient(circle at 18% 12%, rgba(244, 63, 94, 0.22), transparent 36%), radial-gradient(circle at 84% 18%, rgba(251, 191, 36, 0.14), transparent 38%), linear-gradient(135deg, #0b0408 0%, #1d0811 45%, #2f0d1c 78%, #10071e 100%);
+      --header-bg: rgba(13, 5, 10, 0.92);
+      --surface: rgba(20, 8, 15, 0.86);
+      --surface-2: rgba(38, 13, 25, 0.84);
+      --border: rgba(255, 255, 255, 0.13);
+      --grid-line: rgba(244, 63, 94, 0.07);
       --text-main: #f8fafc;
       --text-muted: rgba(248, 250, 252, 0.72);
       --accent: #f43f5e;
       --accent-end: #e11d48;
       --accent-2: #fbbf24;
+      --accent-glow: rgba(244, 63, 94, 0.45);
+      --accent-text: #ffffff;
+    }
+
+    [data-theme="carbono"] {
+      --bg-grad: radial-gradient(circle at 20% 10%, rgba(239, 68, 68, 0.2), transparent 38%), linear-gradient(135deg, #050507 0%, #111115 48%, #1e0d11 82%, #060608 100%);
+      --header-bg: rgba(7, 7, 9, 0.94);
+      --surface: rgba(15, 15, 19, 0.9);
+      --surface-2: rgba(28, 28, 34, 0.88);
+      --border: rgba(239, 68, 68, 0.24);
+      --grid-line: rgba(239, 68, 68, 0.08);
+      --text-main: #fafafa;
+      --text-muted: rgba(212, 212, 216, 0.75);
+      --accent: #ef4444;
+      --accent-end: #b91c1c;
+      --accent-2: #38bdf8;
+      --accent-glow: rgba(239, 68, 68, 0.45);
       --accent-text: #ffffff;
     }
 
     [data-theme="azul"] {
-      --bg-grad: linear-gradient(135deg, #040b1a 0%, #091836 45%, #0e2654 78%, #061229 100%);
-      --header-bg: rgba(4, 11, 26, 0.92);
-      --surface: rgba(8, 20, 46, 0.88);
-      --surface-2: rgba(14, 34, 74, 0.84);
-      --input-bg: rgba(2, 8, 20, 0.45);
-      --border: rgba(56, 189, 248, 0.22);
+      --bg-grad: radial-gradient(circle at 18% 12%, rgba(14, 165, 233, 0.24), transparent 38%), linear-gradient(135deg, #030814 0%, #07142e 45%, #0c224d 78%, #040e22 100%);
+      --header-bg: rgba(3, 8, 20, 0.93);
+      --surface: rgba(7, 18, 42, 0.88);
+      --surface-2: rgba(12, 30, 68, 0.84);
+      --border: rgba(56, 189, 248, 0.24);
+      --grid-line: rgba(56, 189, 248, 0.08);
       --text-main: #f8fafc;
       --text-muted: rgba(224, 242, 254, 0.75);
       --accent: #0ea5e9;
       --accent-end: #0284c7;
       --accent-2: #38bdf8;
+      --accent-glow: rgba(14, 165, 233, 0.45);
       --accent-text: #ffffff;
     }
 
     [data-theme="verde"] {
-      --bg-grad: linear-gradient(135deg, #04130c 0%, #092618 45%, #0f3b26 78%, #061810 100%);
-      --header-bg: rgba(4, 19, 12, 0.92);
-      --surface: rgba(8, 30, 20, 0.88);
-      --surface-2: rgba(15, 50, 34, 0.84);
-      --input-bg: rgba(2, 12, 8, 0.45);
-      --border: rgba(52, 211, 153, 0.22);
+      --bg-grad: radial-gradient(circle at 18% 12%, rgba(16, 185, 129, 0.22), transparent 38%), linear-gradient(135deg, #030f09 0%, #072014 45%, #0c3320 78%, #04140d 100%);
+      --header-bg: rgba(3, 15, 9, 0.93);
+      --surface: rgba(6, 26, 17, 0.88);
+      --surface-2: rgba(12, 44, 30, 0.84);
+      --border: rgba(52, 211, 153, 0.24);
+      --grid-line: rgba(52, 211, 153, 0.08);
       --text-main: #f8fafc;
       --text-muted: rgba(209, 250, 229, 0.75);
       --accent: #10b981;
       --accent-end: #059669;
       --accent-2: #fbbf24;
-      --accent-text: #ffffff;
-    }
-
-    [data-theme="carbono"] {
-      --bg-grad: linear-gradient(135deg, #09090b 0%, #141417 48%, #221114 82%, #09090b 100%);
-      --header-bg: rgba(9, 9, 11, 0.94);
-      --surface: rgba(18, 18, 22, 0.9);
-      --surface-2: rgba(32, 32, 38, 0.86);
-      --input-bg: rgba(0, 0, 0, 0.5);
-      --border: rgba(239, 68, 68, 0.22);
-      --text-main: #fafafa;
-      --text-muted: rgba(212, 212, 216, 0.75);
-      --accent: #ef4444;
-      --accent-end: #b91c1c;
-      --accent-2: #e4e4e7;
+      --accent-glow: rgba(16, 185, 129, 0.45);
       --accent-text: #ffffff;
     }
 
     [data-theme="roxo"] {
-      --bg-grad: linear-gradient(135deg, #0c0718 0%, #1b0f33 45%, #2b1349 78%, #110820 100%);
-      --header-bg: rgba(12, 7, 24, 0.92);
-      --surface: rgba(18, 11, 33, 0.87);
-      --surface-2: rgba(37, 20, 65, 0.82);
-      --input-bg: rgba(8, 4, 18, 0.45);
-      --border: rgba(217, 70, 239, 0.24);
+      --bg-grad: radial-gradient(circle at 18% 12%, rgba(192, 38, 211, 0.24), transparent 38%), linear-gradient(135deg, #090514 0%, #160c2c 45%, #241040 78%, #0e061b 100%);
+      --header-bg: rgba(9, 5, 20, 0.93);
+      --surface: rgba(15, 9, 29, 0.88);
+      --surface-2: rgba(32, 17, 58, 0.84);
+      --border: rgba(217, 70, 239, 0.25);
+      --grid-line: rgba(217, 70, 239, 0.08);
       --text-main: #f8fafc;
       --text-muted: rgba(243, 232, 255, 0.75);
       --accent: #c026d3;
       --accent-end: #9333ea;
       --accent-2: #f472b6;
+      --accent-glow: rgba(192, 38, 211, 0.45);
       --accent-text: #ffffff;
     }
 
     [data-theme="claro"] {
       --bg-grad: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 48%, #dbeafe 85%, #eff6ff 100%);
-      --header-bg: rgba(255, 255, 255, 0.92);
-      --surface: rgba(255, 255, 255, 0.92);
-      --surface-2: rgba(241, 245, 249, 0.94);
-      --input-bg: rgba(226, 232, 240, 0.75);
+      --header-bg: rgba(255, 255, 255, 0.93);
+      --surface: rgba(255, 255, 255, 0.94);
+      --surface-2: rgba(241, 245, 249, 0.95);
       --border: rgba(15, 23, 42, 0.14);
+      --grid-line: rgba(29, 78, 216, 0.06);
       --text-main: #0f172a;
       --text-muted: #475569;
       --accent: #1d4ed8;
       --accent-end: #1e40af;
       --accent-2: #0284c7;
+      --accent-glow: rgba(29, 78, 216, 0.3);
       --accent-text: #ffffff;
     }
 
@@ -149,7 +156,32 @@
       color: var(--text-main);
       font-family: "Plus Jakarta Sans", sans-serif;
       overflow-x: hidden;
+      position: relative;
       transition: background 0.3s ease, color 0.25s ease;
+    }
+
+    /* Grade Tática Futurista de Fundo (Cyber-Stadium Grid) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 38px 38px;
+      pointer-events: none;
+      z-index: 0;
+      animation: tacticalGridDrift 28s linear infinite;
+    }
+
+    @keyframes tacticalGridDrift {
+      0% { background-position: 0 0; }
+      100% { background-position: 38px 38px; }
+    }
+
+    body > * {
+      position: relative;
+      z-index: 1;
     }
 
     header {
@@ -160,13 +192,14 @@
     .glass-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      backdrop-filter: blur(14px);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
       transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background 0.25s ease;
     }
 
     .glass-card:hover {
       border-color: var(--accent);
-      box-shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 16px 36px -12px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
 
     .glass-sub {
@@ -174,16 +207,35 @@
       border: 1px solid var(--border);
     }
 
+    .hud-frame {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hud-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        rgba(255, 255, 255, 0.02) 4px
+      );
+      pointer-events: none;
+    }
+
     .btn-accent {
       background: linear-gradient(135deg, var(--accent) 0%, var(--accent-end) 100%);
       color: var(--accent-text);
-      box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 8px 20px -6px var(--accent-glow);
       transition: transform 0.16s ease, filter 0.16s ease, box-shadow 0.16s ease;
     }
 
     .btn-accent:hover {
-      filter: brightness(1.08);
+      filter: brightness(1.09);
       transform: translateY(-1px);
+      box-shadow: 0 12px 24px -6px var(--accent-glow);
     }
 
     .btn-accent:active { transform: translateY(0); }
@@ -204,6 +256,8 @@
     [data-theme="claro"] .text-white\/55,
     [data-theme="claro"] .text-white\/50 { color: #475569 !important; }
 
+    [data-theme="claro"] .bg-black\/50,
+    [data-theme="claro"] .bg-black\/45,
     [data-theme="claro"] .bg-black\/35,
     [data-theme="claro"] .bg-black\/30,
     [data-theme="claro"] .bg-white\/10,
@@ -233,12 +287,29 @@
     .animate-pin-shake { animation: pinShake 0.38s ease-in-out; }
 
     ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: rgba(15, 6, 12, 0.6); }
+    ::-webkit-scrollbar-track { background: rgba(10, 5, 10, 0.7); }
     ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); border-radius: 9999px; }
     ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
+
+  <!-- Barra de Telemetria Cyber-Estádio ITK -->
+  <div class="bg-black/75 border-b border-white/10 py-1.5 px-4 text-[11px] font-mono">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 text-emerald-400 font-bold">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span>ITK TELEMETRY v4.0 • ONLINE • SYNC ACTIVE</span>
+        <span class="hidden md:inline text-white/40">|</span>
+        <span id="telemetryMetrics" class="hidden md:inline text-sky-300">36 CLUBES • KITS LINHA + GK CARREGADOS</span>
+      </div>
+      <div class="flex items-center gap-3 text-white/70">
+        <span id="telemetryClock" class="text-amber-300 font-bold">--:--:--</span>
+        <span class="hidden sm:inline text-white/35">•</span>
+        <span class="hidden sm:inline text-rose-400 font-bold">TCS ROBLOX HUB</span>
+      </div>
+    </div>
+  </div>
 
   <!-- Faixa Oficial de Lançamento da Liga -->
   <div class="bg-gradient-to-r from-emerald-600/30 via-rose-600/25 to-sky-600/30 border-b border-white/15 py-2 px-4">
@@ -259,17 +330,18 @@
   </div>
 
   <!-- Cabeçalho -->
-  <header class="sticky top-0 z-40 border-b border-white/10 backdrop-blur-md">
+  <header class="sticky top-0 z-40 border-b border-white/10 backdrop-blur-xl">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
       <button onclick="switchMainTab('kits')" class="flex items-center gap-3 shrink-0 group text-left cursor-pointer">
         <!-- Escudo Oficial [ITK] International Top Kickers League -->
-        <div class="w-11 h-11 rounded-2xl bg-neutral-950 border border-red-500/45 p-0.5 shadow-lg group-hover:scale-105 transition flex items-center justify-center overflow-hidden">
+        <div class="w-11 h-11 rounded-2xl bg-neutral-950 border border-red-500/50 p-0.5 shadow-lg group-hover:scale-105 transition flex items-center justify-center overflow-hidden">
           <div id="headerCrestSlot" class="w-full h-full"></div>
         </div>
         <div>
           <div class="font-display font-extrabold text-lg sm:text-xl tracking-wide leading-none text-white flex items-center gap-1.5">
             <span>ITK</span>
             <span class="accent-text">KITS</span>
+            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">+GK</span>
           </div>
           <div class="text-[10px] uppercase tracking-wider accent-2-text font-bold mt-0.5 truncate max-w-[190px] sm:max-w-none">
             [ITK] International Top Kickers League
@@ -278,9 +350,9 @@
       </button>
 
       <!-- Navegação Principal por Abas -->
-      <nav class="flex items-center gap-1.5 bg-black/35 p-1 rounded-2xl border border-white/10 overflow-x-auto">
+      <nav class="flex items-center gap-1.5 bg-black/40 p-1 rounded-2xl border border-white/10 overflow-x-auto">
         <button onclick="switchMainTab('kits')" data-main-tab="kits" class="main-tab-btn px-3.5 py-1.5 rounded-xl text-xs font-extrabold btn-accent whitespace-nowrap cursor-pointer">
-          ⚽ Kits
+          ⚽ Kits &amp; GK
         </button>
         <button onclick="switchMainTab('liga')" data-main-tab="liga" class="main-tab-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-white/80 hover:text-white whitespace-nowrap cursor-pointer">
           <span id="ligaTabLockIcon">🔒</span> 🏆 Liga &amp; Chaveamento
@@ -302,19 +374,19 @@
       <div class="flex items-center gap-2 flex-1 sm:flex-initial justify-end max-w-md">
         <!-- Seletor Rápido de Cores -->
         <div class="hidden xl:flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl glass-sub shrink-0" title="Escolher cor do site">
-          <button onclick="setTheme('vinho')" data-swatch="vinho" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #3d1222, #f43f5e);" title="Vinho & Coral"></button>
-          <button onclick="setTheme('carbono')" data-swatch="carbono" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #141417, #ef4444);" title="Preto, Branco & Vermelho (Liga ITK)"></button>
-          <button onclick="setTheme('azul')" data-swatch="azul" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #091836, #0ea5e9);" title="Azul Royal & Ciano"></button>
-          <button onclick="setTheme('verde')" data-swatch="verde" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #092618, #10b981);" title="Verde Esmeralda & Ouro"></button>
-          <button onclick="setTheme('roxo')" data-swatch="roxo" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #1b0f33, #c026d3);" title="Roxo Neon & Magenta"></button>
-          <button onclick="setTheme('claro')" data-swatch="claro" class="theme-swatch w-4 h-4 rounded-full border border-slate-400 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #ffffff, #1d4ed8);" title="Branco & Azul Clássico"></button>
+          <button onclick="setTheme('vinho')" data-swatch="vinho" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #3d1222, #f43f5e);" title="Cyber Red / Vinho"></button>
+          <button onclick="setTheme('carbono')" data-swatch="carbono" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #141417, #ef4444);" title="Carbono ITK"></button>
+          <button onclick="setTheme('azul')" data-swatch="azul" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #091836, #0ea5e9);" title="Azul Royal"></button>
+          <button onclick="setTheme('verde')" data-swatch="verde" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #092618, #10b981);" title="Verde Esmeralda"></button>
+          <button onclick="setTheme('roxo')" data-swatch="roxo" class="theme-swatch w-4 h-4 rounded-full border border-white/40 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #1b0f33, #c026d3);" title="Roxo Neon"></button>
+          <button onclick="setTheme('claro')" data-swatch="claro" class="theme-swatch w-4 h-4 rounded-full border border-slate-400 cursor-pointer transition hover:scale-110" style="background: linear-gradient(135deg, #ffffff, #1d4ed8);" title="Claro"></button>
         </div>
 
         <div class="relative flex-1 sm:w-44">
           <input
             id="navSearchInput"
             type="text"
-            placeholder="Buscar kit ou ID..."
+            placeholder="Buscar kit, GK ou ID..."
             class="w-full pl-8 pr-3 py-2 rounded-xl bg-white/10 border border-white/15 text-xs sm:text-sm text-white placeholder-white/50 focus:outline-none focus:border-rose-400"
           />
           <svg class="w-4 h-4 text-white/50 absolute left-2.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -330,7 +402,7 @@
   </header>
 
   <!-- =========================================================
-       ABA 1: KITS (CATÁLOGO COMPLETO)
+       ABA 1: KITS & GOLEIROS (CATÁLOGO COMPLETO)
   ========================================================== -->
   <main id="tabPanelKits" class="tab-panel flex-1">
     <!-- Hero -->
@@ -338,7 +410,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-7 space-y-5">
           <div class="flex flex-wrap items-center gap-3.5">
-            <div class="logo-float w-16 h-16 rounded-2xl bg-neutral-950 border border-red-500/45 p-0.5 shadow-xl flex items-center justify-center shrink-0 overflow-hidden">
+            <div class="logo-float w-16 h-16 rounded-2xl bg-neutral-950 border border-red-500/50 p-0.5 shadow-xl flex items-center justify-center shrink-0 overflow-hidden">
               <div id="heroCrestSlot" class="w-full h-full"></div>
             </div>
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-sub text-xs font-bold tracking-wider uppercase accent-2-text">
@@ -352,7 +424,7 @@
           </h1>
 
           <p class="text-white/75 text-sm sm:text-base max-w-2xl leading-relaxed">
-            Catálogo oficial de uniformes da liga <strong class="text-white">[ITK] International Top Kickers League</strong> para <strong class="text-white">TCS</strong>. Copie os comandos prontos no estilo <code class="text-amber-300 font-bold">:HomeKit id id :awaykit id id</code> com 1 clique, filtre por categoria ou cor, gerencie os grupos e mata-mata na aba Liga e entre na comunidade oficial!
+            Central tecnológica de uniformes da liga <strong class="text-white">[ITK] International Top Kickers League</strong> para <strong class="text-white">TCS</strong>. Agora com kits completos de <strong class="text-emerald-300">Linha e Goleiro (GK)</strong>: copie comandos prontos <code class="text-amber-300 font-bold">:HomeKit id id :awaykit id id</code> e <code class="text-emerald-300 font-bold">:gkhomekit id id :gkawaykit id id</code> com 1 clique!
           </p>
 
           <!-- Botões de Redes Oficiais da Liga no Hero -->
@@ -363,8 +435,8 @@
             <a href="https://www.tiktok.com/@17elddjunior" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white text-slate-950 hover:bg-slate-200 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
               <span>🎵 TikTok: @17elddjunior</span>
             </a>
-            <button onclick="copyPureText('https://chat.whatsapp.com/DymCb8SYkqCKqBykPeRDDp')" class="px-3.5 py-2.5 rounded-xl glass-sub hover:bg-white/15 font-bold text-xs sm:text-sm text-emerald-300 transition cursor-pointer">
-              Copiar Link Zap
+            <button onclick="copyPureText('https://theoconde.github.io/ITK-kits/')" class="px-3.5 py-2.5 rounded-xl glass-sub hover:bg-white/15 font-bold text-xs sm:text-sm text-sky-300 transition cursor-pointer">
+              Copiar Link do Site
             </button>
           </div>
 
@@ -372,62 +444,68 @@
             <button onclick="jumpToCategory('Todos')" class="px-4 py-2 rounded-xl btn-accent font-bold text-xs sm:text-sm shadow-lg transition cursor-pointer">
               Todos os Kits
             </button>
+            <button onclick="jumpToCategory('Com GK')" class="px-3.5 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/40 hover:bg-emerald-500/30 font-extrabold text-xs sm:text-sm text-emerald-300 transition cursor-pointer">
+              🧤 Kits com GK
+            </button>
             <button onclick="jumpToCategory('Brasileirão')" class="px-3.5 py-2 rounded-xl glass-sub hover:bg-white/15 font-bold text-xs sm:text-sm text-white transition cursor-pointer">
               Brasileirão
             </button>
             <button onclick="jumpToCategory('Sul-Americanos')" class="px-3.5 py-2 rounded-xl glass-sub hover:bg-white/15 font-bold text-xs sm:text-sm text-white transition cursor-pointer">
-              Kits Sul-Americanos
+              Sul-Americanos
             </button>
             <button onclick="jumpToCategory('Seleções')" class="px-3.5 py-2 rounded-xl glass-sub hover:bg-white/15 font-bold text-xs sm:text-sm text-white transition cursor-pointer">
               Seleções
             </button>
-            <button onclick="switchMainTab('liga')" class="px-3.5 py-2 rounded-xl glass-sub hover:bg-white/15 font-bold text-xs sm:text-sm accent-2-text transition cursor-pointer">
-              🏆 Liga &amp; Chaveamento
-            </button>
           </div>
 
-          <div id="heroStatsBadge" class="text-xs text-white/60"></div>
+          <div id="heroStatsBadge" class="text-xs font-mono text-white/65"></div>
         </div>
 
-        <!-- Card Destaque -->
+        <!-- Card Destaque com HOME / AWAY / GK HOME / GK AWAY -->
         <div class="lg:col-span-5">
-          <div class="glass-card rounded-3xl p-5 sm:p-6 shadow-2xl">
-            <div class="flex items-center justify-between gap-2 mb-4">
+          <div class="glass-card hud-frame rounded-3xl p-5 sm:p-6 shadow-2xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <div>
-                <span class="text-[11px] uppercase tracking-wider text-white/55 font-semibold">Prévia em Destaque</span>
-                <h2 id="heroKitTitle" class="font-display text-2xl font-bold text-white">Flamengo 2026</h2>
+                <span class="text-[11px] font-mono uppercase tracking-wider text-emerald-300 font-bold">HUD • Prévia em Destaque</span>
+                <h2 id="heroKitTitle" class="font-display text-xl sm:text-2xl font-bold text-white">Flamengo 2026</h2>
               </div>
 
-              <div class="flex items-center gap-1 bg-black/35 p-1 rounded-xl border border-white/10">
-                <button id="heroBtnHome" onclick="setHeroVariant('home')" class="px-3 py-1 rounded-lg text-xs font-bold btn-accent cursor-pointer">
+              <div class="grid grid-cols-4 gap-1 bg-black/45 p-1 rounded-xl border border-white/10 w-full sm:w-auto">
+                <button id="heroBtnHome" onclick="setHeroVariant('home')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold btn-accent cursor-pointer">
                   HOME
                 </button>
-                <button id="heroBtnAway" onclick="setHeroVariant('away')" class="px-3 py-1 rounded-lg text-xs font-bold text-white/70 hover:text-white cursor-pointer">
+                <button id="heroBtnAway" onclick="setHeroVariant('away')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold text-white/70 hover:text-white cursor-pointer">
                   AWAY
+                </button>
+                <button id="heroBtnGkHome" onclick="setHeroVariant('gkHome')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold text-emerald-300/80 hover:text-emerald-200 cursor-pointer">
+                  🧤 GK1
+                </button>
+                <button id="heroBtnGkAway" onclick="setHeroVariant('gkAway')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold text-emerald-300/80 hover:text-emerald-200 cursor-pointer">
+                  🧤 GK2
                 </button>
               </div>
             </div>
 
-            <div id="heroKitPreviewBox" class="h-56 rounded-2xl bg-black/35 border border-white/10 flex items-center justify-center p-4 mb-4">
+            <div id="heroKitPreviewBox" class="h-56 rounded-2xl bg-black/45 border border-white/10 flex items-center justify-center p-4 mb-4 relative">
               <!-- Prévia do uniforme renderizada via JS -->
             </div>
 
-            <div id="heroIdsBox" class="space-y-2.5">
-              <!-- IDs e comando completo via JS -->
+            <div id="heroIdsBox" class="space-y-2">
+              <!-- IDs e comandos completos via JS -->
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Prévia Interativa em <canvas> com o Escudo da Liga -->
+    <!-- Prévia Interativa Holográfica em <canvas> com o Escudo da Liga -->
     <section id="previa-canvas" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4">
-      <div class="glass-card rounded-3xl p-5 sm:p-6 shadow-xl">
+      <div class="glass-card hud-frame rounded-3xl p-5 sm:p-6 shadow-xl">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
           <div>
-            <span class="text-[11px] uppercase tracking-widest accent-2-text font-bold">Prévia Interativa • HTML5 Canvas</span>
-            <h2 class="font-display text-xl sm:text-2xl font-extrabold text-white">Escudo &amp; Identidade da Liga ITK</h2>
-            <p class="text-xs text-white/70 mt-0.5">Mova o mouse ou arraste o dedo sobre o canvas para interagir com os holofotes e o escudo da liga.</p>
+            <span class="text-[11px] font-mono uppercase tracking-widest accent-2-text font-bold">HOLOGRAPHIC STADIUM BANNER • HTML5 CANVAS</span>
+            <h2 class="font-display text-xl sm:text-2xl font-extrabold text-white">Escudo &amp; Telemetria da Liga ITK</h2>
+            <p class="text-xs text-white/70 mt-0.5">Mova o cursor ou toque sobre o banner holográfico para emitir partículas de telemetria e holofotes interativos.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <button id="canvasToggleBtn" onclick="toggleCanvasAnimation()" class="px-3.5 py-2 rounded-xl glass-sub hover:bg-white/15 text-xs font-bold text-amber-300 cursor-pointer">
@@ -439,20 +517,20 @@
           </div>
         </div>
 
-        <div class="w-full rounded-2xl overflow-hidden border border-white/15 bg-black">
-          <canvas id="leagueInteractiveCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+        <div class="w-full rounded-2xl overflow-hidden border border-red-500/30 bg-black shadow-inner">
+          <canvas id="leagueInteractiveCanvas" class="w-full h-60 sm:h-64 block cursor-crosshair"></canvas>
         </div>
       </div>
     </section>
 
-    <!-- Catálogo Completo com Subfiltros + Filtro por Cor -->
+    <!-- Catálogo Completo com Subfiltros (Incluindo Com GK) + Filtro por Cor -->
     <section id="catalogo" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
         <div>
-          <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Banco Oficial de IDs</span>
+          <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">BANCO OFICIAL DE IDs • LINHA &amp; GOLEIRO</span>
           <h2 id="catalogSectionTitle" class="font-display text-2xl sm:text-3xl font-extrabold text-white">Todos os Kits</h2>
         </div>
-        <div id="catalogCounter" class="text-xs sm:text-sm text-white/70 font-medium"></div>
+        <div id="catalogCounter" class="text-xs sm:text-sm font-mono text-white/70 font-medium"></div>
       </div>
 
       <!-- Barra de Subfiltros e Busca -->
@@ -461,11 +539,15 @@
           <button onclick="setCategory('Todos')" data-cat="Todos" class="cat-filter px-4 py-2 rounded-xl text-xs font-bold btn-accent whitespace-nowrap cursor-pointer">
             Todos os Kits
           </button>
+          <button onclick="setCategory('Com GK')" data-cat="Com GK" class="cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-emerald-300 hover:bg-white/15 whitespace-nowrap flex items-center gap-1.5 cursor-pointer">
+            <span>🧤 Com GK</span>
+            <span id="gkCountBadge" class="px-1.5 py-0.5 rounded-full bg-emerald-500/25 text-emerald-200 text-[10px]">0</span>
+          </button>
           <button onclick="setCategory('Brasileirão')" data-cat="Brasileirão" class="cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-white/85 hover:text-white whitespace-nowrap cursor-pointer">
             Brasileirão
           </button>
           <button onclick="setCategory('Sul-Americanos')" data-cat="Sul-Americanos" class="cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-white/85 hover:text-white whitespace-nowrap cursor-pointer">
-            Kits Sul-Americanos
+            Sul-Americanos
           </button>
           <button onclick="setCategory('Seleções')" data-cat="Seleções" class="cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-white/85 hover:text-white whitespace-nowrap cursor-pointer">
             Seleções
@@ -484,8 +566,8 @@
           <input
             id="catalogSearchInput"
             type="text"
-            placeholder="Filtrar por time, país ou ID..."
-            class="w-full pl-9 pr-3 py-2 rounded-xl bg-black/35 border border-white/15 text-xs sm:text-sm text-white placeholder-white/45 focus:outline-none focus:border-rose-400"
+            placeholder="Filtrar por time, país, GK ou ID..."
+            class="w-full pl-9 pr-3 py-2 rounded-xl bg-black/40 border border-white/15 text-xs sm:text-sm text-white placeholder-white/45 focus:outline-none focus:border-rose-400"
           />
           <svg class="w-4 h-4 text-white/45 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -515,7 +597,7 @@
     <section id="destaques" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
       <div class="flex items-center justify-between mb-5">
         <div>
-          <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Seleção da Liga</span>
+          <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">SELEÇÃO DA LIGA</span>
           <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Kits em destaque</h2>
         </div>
         <button onclick="jumpToCategory('Todos')" class="text-xs sm:text-sm font-semibold accent-text hover:underline cursor-pointer">Ver todos →</button>
@@ -530,7 +612,7 @@
     <section id="previas-kits" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
         <div>
-          <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Camisa + Short</span>
+          <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">CAMISA + SHORT</span>
           <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Prévias dos Kits</h2>
           <p class="text-xs sm:text-sm text-white/65 mt-1">
             Visual focado no uniforme de cada time/seleção. Use <span class="text-amber-300 font-semibold">+ Foto</span> para anexar ou atualizar qualquer imagem e clique em <span class="text-white font-semibold">Baixar</span> para salvar.
@@ -552,7 +634,7 @@
     <!-- Cabeçalho da Liga -->
     <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
       <div>
-        <span class="text-xs uppercase tracking-widest accent-2-text font-bold">[ITK] International Top Kickers League • Torneio Oficial</span>
+        <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">[ITK] International Top Kickers League • Torneio Oficial</span>
         <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-0.5">🏆 Liga &amp; Chaveamento</h2>
         <p class="text-xs sm:text-sm text-white/70 mt-1">
           Inscreva os times da liga, organize a <strong class="text-white">Fase de Grupos (A, B, C e D)</strong>, lance os placares e avance pelas <strong class="text-amber-300">Oitavas de Final, Quartas, Semifinal e Final</strong>.
@@ -729,14 +811,14 @@
   </section>
 
   <!-- =========================================================
-       ABA 2: MONTADOR DE CONJUNTO (MISTURE CAMISA + SHORT)
+       ABA 2: MONTADOR DE CONJUNTO (LINHA + GOLEIRO GK)
   ========================================================== -->
   <section id="tabPanelMontador" class="tab-panel hidden max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
       <div>
-        <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Combinações Personalizadas</span>
+        <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">COMBINAÇÕES PERSONALIZADAS • LINHA &amp; GK</span>
         <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Montador de Conjunto ITK</h2>
-        <p class="text-xs sm:text-sm text-white/70 mt-1">Escolha a camisa de um time e o short de outro para criar seu visual personalizado no TCS e copiar o comando pronto.</p>
+        <p class="text-xs sm:text-sm text-white/70 mt-1">Misture camisas e shorts de Linha ou Goleiro (GK) e copie o comando pronto para Linha ou Goleiro.</p>
       </div>
       <button onclick="switchMainTab('kits')" class="px-3.5 py-2 rounded-xl glass-sub text-xs font-bold text-white hover:bg-white/15 cursor-pointer">
         ← Voltar para Kits
@@ -746,21 +828,24 @@
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
       <div class="lg:col-span-7 glass-card rounded-3xl p-5 sm:p-6 space-y-4">
         <div>
-          <label class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-1.5">1. Escolha a Camisa</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-1.5">1. Escolha a Camisa (Linha ou GK)</label>
           <select id="mixerShirtSelect" onchange="updateKitMixer()" class="w-full px-3.5 py-2.5 rounded-xl bg-black/45 border border-white/15 text-sm text-white focus:outline-none focus:border-rose-400"></select>
         </div>
 
         <div>
-          <label class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-1.5">2. Escolha o Short</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-1.5">2. Escolha o Short (Linha ou GK)</label>
           <select id="mixerPantsSelect" onchange="updateKitMixer()" class="w-full px-3.5 py-2.5 rounded-xl bg-black/45 border border-white/15 text-sm text-white focus:outline-none focus:border-rose-400"></select>
         </div>
 
-        <div class="flex flex-wrap gap-2 pt-2">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2">
           <button onclick="randomizeKitMixer()" class="px-4 py-2.5 rounded-xl glass-sub hover:bg-white/15 text-xs font-bold text-amber-300 cursor-pointer">
-            🎲 Sortear Combinação
+            🎲 Sortear
           </button>
-          <button id="mixerCopyBothBtn" class="flex-1 py-2.5 px-4 rounded-xl btn-accent text-xs sm:text-sm font-extrabold cursor-pointer">
-            Copiar Comando
+          <button id="mixerCopyBothBtn" class="py-2.5 px-3 rounded-xl btn-accent text-xs font-extrabold cursor-pointer truncate">
+            Copiar :HomeKit
+          </button>
+          <button id="mixerCopyGkBtn" class="py-2.5 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold cursor-pointer truncate">
+            Copiar :gkhomekit
           </button>
         </div>
       </div>
@@ -790,7 +875,7 @@
   <section id="tabPanelJogos" class="tab-panel hidden max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
       <div>
-        <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Diversão na Liga</span>
+        <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">DIVERSÃO NA LIGA</span>
         <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Roleta de Kits &amp; Quiz ITK</h2>
       </div>
       <button onclick="switchMainTab('kits')" class="px-3.5 py-2 rounded-xl glass-sub text-xs font-bold text-white hover:bg-white/15 cursor-pointer">
@@ -803,8 +888,8 @@
       <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
         <div>
           <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Sorteio Rápido</span>
-          <h3 class="font-display text-2xl font-extrabold text-white mt-1">Roleta de Kits</h3>
-          <p class="text-xs sm:text-sm text-white/70 mt-1">Gire para sortear um uniforme aleatório e copiar o comando pronto.</p>
+          <h3 class="font-display text-2xl font-extrabold text-white mt-1">Roleta de Kits (Linha &amp; GK)</h3>
+          <p class="text-xs sm:text-sm text-white/70 mt-1">Gire para sortear um uniforme aleatório e copiar o comando pronto de linha ou goleiro.</p>
         </div>
 
         <div id="rouletteResultBox" class="my-5 p-4 rounded-2xl bg-black/35 border border-white/10 min-h-[160px] flex items-center justify-center text-center">
@@ -848,9 +933,9 @@
   <section id="tabPanelTemas" class="tab-panel hidden max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
       <div>
-        <span class="text-xs uppercase tracking-widest accent-2-text font-bold">Personalização</span>
+        <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">PERSONALIZAÇÃO HUD</span>
         <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">6 Opções de Cores &amp; Temas</h2>
-        <p class="text-xs sm:text-sm text-white/70 mt-1">Escolha a paleta do site. Sua escolha fica salva automaticamente no navegador.</p>
+        <p class="text-xs sm:text-sm text-white/70 mt-1">Escolha a paleta do cyber-estádio. Sua escolha fica salva automaticamente no navegador.</p>
       </div>
       <button onclick="switchMainTab('kits')" class="px-3.5 py-2 rounded-xl glass-sub text-xs font-bold text-white hover:bg-white/15 cursor-pointer">
         ← Voltar para Kits
@@ -860,18 +945,18 @@
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
       <button onclick="setTheme('vinho')" data-theme-btn="vinho" class="theme-card glass-card rounded-2xl p-4 text-left transition cursor-pointer">
         <div class="flex items-center justify-between mb-3">
-          <span class="font-display font-bold text-base text-white">1. Vinho &amp; Coral</span>
+          <span class="font-display font-bold text-base text-white">1. Cyber Red &amp; Vinho</span>
           <span class="text-[11px] px-2 py-0.5 rounded-full bg-rose-500/20 text-rose-300 font-semibold">Padrão</span>
         </div>
-        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #16070c, #3d1222, #f43f5e, #fbbf24);"></div>
+        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #0b0408, #2f0d1c, #f43f5e, #fbbf24);"></div>
       </button>
 
       <button onclick="setTheme('carbono')" data-theme-btn="carbono" class="theme-card glass-card rounded-2xl p-4 text-left transition cursor-pointer">
         <div class="flex items-center justify-between mb-3">
-          <span class="font-display font-bold text-base text-white">2. Preto, Branco &amp; Vermelho</span>
-          <span class="text-[11px] px-2 py-0.5 rounded-full bg-red-500/20 text-red-300 font-semibold">Cores ITK</span>
+          <span class="font-display font-bold text-base text-white">2. Carbono ITK</span>
+          <span class="text-[11px] px-2 py-0.5 rounded-full bg-red-500/20 text-red-300 font-semibold">Escudo ITK</span>
         </div>
-        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #09090b, #221114, #ef4444, #ffffff);"></div>
+        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #050507, #1e0d11, #ef4444, #38bdf8);"></div>
       </button>
 
       <button onclick="setTheme('azul')" data-theme-btn="azul" class="theme-card glass-card rounded-2xl p-4 text-left transition cursor-pointer">
@@ -879,7 +964,7 @@
           <span class="font-display font-bold text-base text-white">3. Azul Royal &amp; Ciano</span>
           <span class="text-[11px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-semibold">Estádio</span>
         </div>
-        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #040b1a, #0e2654, #0ea5e9, #38bdf8);"></div>
+        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #030814, #0c224d, #0ea5e9, #38bdf8);"></div>
       </button>
 
       <button onclick="setTheme('verde')" data-theme-btn="verde" class="theme-card glass-card rounded-2xl p-4 text-left transition cursor-pointer">
@@ -887,7 +972,7 @@
           <span class="font-display font-bold text-base text-white">4. Verde Esmeralda &amp; Ouro</span>
           <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-semibold">Gramado</span>
         </div>
-        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #04130c, #0f3b26, #10b981, #fbbf24);"></div>
+        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #030f09, #0c3320, #10b981, #fbbf24);"></div>
       </button>
 
       <button onclick="setTheme('roxo')" data-theme-btn="roxo" class="theme-card glass-card rounded-2xl p-4 text-left transition cursor-pointer">
@@ -895,12 +980,12 @@
           <span class="font-display font-bold text-base text-white">5. Roxo Neon &amp; Magenta</span>
           <span class="text-[11px] px-2 py-0.5 rounded-full bg-fuchsia-500/20 text-fuchsia-300 font-semibold">Cyber</span>
         </div>
-        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #0c0718, #2b1349, #c026d3, #f472b6);"></div>
+        <div class="h-10 rounded-xl" style="background: linear-gradient(90deg, #090514, #241040, #c026d3, #f472b6);"></div>
       </button>
 
       <button onclick="setTheme('claro')" data-theme-btn="claro" class="theme-card glass-card rounded-2xl p-4 text-left transition cursor-pointer">
         <div class="flex items-center justify-between mb-3">
-          <span class="font-display font-bold text-base text-white">6. Branco &amp; Azul Clássico</span>
+          <span class="font-display font-bold text-base text-white">6. Claro &amp; Azul Clássico</span>
           <span class="text-[11px] px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-500 font-semibold">Claro</span>
         </div>
         <div class="h-10 rounded-xl border border-slate-300" style="background: linear-gradient(90deg, #f8fafc, #dbeafe, #1d4ed8, #0284c7);"></div>
@@ -919,7 +1004,7 @@
             <div id="creditsCrestSlot" class="w-full h-full"></div>
           </div>
           <div>
-            <span class="text-xs uppercase tracking-widest accent-2-text font-bold">[ITK] International Top Kickers League • Na ITK nada é IMPOSSÍVEL!</span>
+            <span class="text-xs font-mono uppercase tracking-widest accent-2-text font-bold">[ITK] International Top Kickers League • Na ITK nada é IMPOSSÍVEL!</span>
             <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-0.5">Créditos &amp; Redes Oficiais da Liga</h2>
             <p class="text-xs sm:text-sm text-white/70 mt-1 max-w-2xl">
               Entre no grupo oficial do WhatsApp para participar dos campeonatos da <strong class="text-white">[ITK] International Top Kickers League</strong>, acompanhe os vídeos no TikTok e conheça a equipe responsável pelo projeto.
@@ -987,7 +1072,7 @@
       </div>
 
       <!-- Equipe e Colaboradores -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
         <!-- Card Theo -->
         <div class="glass-sub rounded-2xl p-5 flex flex-col justify-between space-y-4 border border-white/15 hover:border-amber-400/50 transition">
           <div class="flex items-center gap-3.5">
@@ -1038,7 +1123,32 @@
           </div>
         </div>
 
-        <!-- Card Em Breve / Próximos Colaboradores -->
+        <!-- Card Jean (Primeiro Juiz / Reff da Liga) -->
+        <div class="glass-sub rounded-2xl p-5 flex flex-col justify-between space-y-4 border border-sky-400/30 hover:border-sky-400/65 transition">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-700 text-white flex items-center justify-center font-display font-extrabold text-lg shrink-0 shadow">
+              JE
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="font-display font-extrabold text-lg text-white">jeanst001</h3>
+                <span class="text-[10px] uppercase tracking-wider font-extrabold px-2 py-0.5 rounded-full bg-sky-400/20 text-sky-300 border border-sky-400/40">
+                  Jean
+                </span>
+              </div>
+              <div class="text-xs text-sky-300 font-bold mt-0.5">🟨 Primeiro Juiz (Reff) da Liga</div>
+            </div>
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            Primeiro árbitro oficial (<strong class="text-white">Reff</strong>) da <strong class="text-white">[ITK] International Top Kickers League</strong>, responsável pela arbitragem, disciplina e organização das partidas da liga.
+          </p>
+          <div class="flex items-center justify-between pt-2 border-t border-white/10 text-[11px] text-white/60">
+            <span>Nick: <strong class="text-white">jeanst001</strong></span>
+            <button onclick="copyPureText('jeanst001')" class="text-sky-300 font-bold hover:underline cursor-pointer">Copiar nick</button>
+          </div>
+        </div>
+
+        <!-- Card Próximos Colaboradores & Backup -->
         <div class="glass-sub rounded-2xl p-5 flex flex-col justify-between space-y-4 border border-dashed border-white/25">
           <div class="flex items-center gap-3.5">
             <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center font-display font-extrabold text-xl accent-2-text shrink-0">
@@ -1048,15 +1158,15 @@
               <div class="flex items-center gap-2 flex-wrap">
                 <h3 class="font-display font-extrabold text-lg text-white">Próximos Colaboradores</h3>
               </div>
-              <div class="text-xs text-emerald-300 font-semibold mt-0.5">Em breve • Expansão ITK</div>
+              <div class="text-xs text-emerald-300 font-semibold mt-0.5">Staff, Reffs &amp; Backup</div>
             </div>
           </div>
           <p class="text-xs text-white/70 leading-relaxed">
-            Pela frente teremos novos kit makers, designers e colaboradores entrando nesta aba conforme a <strong class="text-white">[ITK] International Top Kickers League</strong> crescer!
+            Espaço reservado para novos árbitros, curadores de kits e colaboradores da <strong class="text-white">[ITK] International Top Kickers League</strong>. Exporte também o backup completo do site.
           </p>
           <div class="pt-2 border-t border-white/10 text-[11px] text-white/60 flex items-center justify-between">
-            <span>Vagas abertas para a equipe</span>
-            <span class="px-2 py-0.5 rounded-md bg-white/10 text-white font-semibold">Em breve</span>
+            <span>Deploy GitHub Pages</span>
+            <button onclick="exportUpdatedHtml()" class="px-3 py-1 rounded-md btn-accent text-white font-bold cursor-pointer">Baixar index.html</button>
           </div>
         </div>
       </div>
@@ -1064,7 +1174,83 @@
   </section>
 
   <!-- Rodapé -->
-  <footer class="mt-auto border-t border-white/10 bg-black/35 py-6">
+  <footer class="mt-auto border-t border-white/10 bg-black/45 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
+      <div class="text-center sm:text-left space-y-1">
+        <div><strong class="text-white font-display">[ITK] International Top Kickers League</strong> • ITK KITS - Kits TCS • <em>Na ITK nada é IMPOSSÍVEL!</em></div>
+        <div class="text-white/75">Créditos: <strong class="text-white">17elddjunior</strong> (Theo), <strong class="text-white">pietroisolaf</strong> (Pietro) e <strong class="text-white">jeanst001</strong> (Jean • 1º Juiz/Reff)</div>
+      </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="font-display font-extrabold text-lg text-white">17elddjunior</h3>
+                <span class="text-[10px] uppercase tracking-wider font-extrabold px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40">
+                  Theo
+                </span>
+              </div>
+              <div class="text-xs accent-2-text font-semibold mt-0.5">Fundador &amp; Curador de Kits</div>
+            </div>
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            Idealizador da <strong class="text-white">[ITK] International Top Kickers League</strong> e do catálogo <strong class="text-white">ITK KITS</strong>, responsável pela curadoria de uniformes e organização da liga.
+          </p>
+          <div class="flex items-center justify-between pt-2 border-t border-white/10 text-[11px] text-white/60">
+            <span>Nick / TikTok: <strong class="text-white">17elddjunior</strong></span>
+            <button onclick="copyPureText('17elddjunior')" class="accent-text font-bold hover:underline cursor-pointer">Copiar nick</button>
+          </div>
+        </div>
+
+        <!-- Card Pietro -->
+        <div class="glass-sub rounded-2xl p-5 flex flex-col justify-between space-y-4 border border-white/15 hover:border-amber-400/50 transition">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl btn-accent flex items-center justify-center font-display font-extrabold text-lg shrink-0 shadow">
+              PI
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="font-display font-extrabold text-lg text-white">pietroisolaf</h3>
+                <span class="text-[10px] uppercase tracking-wider font-extrabold px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40">
+                  Pietro
+                </span>
+              </div>
+              <div class="text-xs accent-2-text font-semibold mt-0.5">Fundador &amp; Curador de Kits</div>
+            </div>
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            Co-criador do projeto <strong class="text-white">ITK KITS</strong>, responsável pelo levantamento de IDs, validação visual dos uniformes e suporte da liga.
+          </p>
+          <div class="flex items-center justify-between pt-2 border-t border-white/10 text-[11px] text-white/60">
+            <span>Nick: <strong class="text-white">pietroisolaf</strong></span>
+            <button onclick="copyPureText('pietroisolaf')" class="accent-text font-bold hover:underline cursor-pointer">Copiar nick</button>
+          </div>
+        </div>
+
+        <!-- Card Exportação & Backup -->
+        <div class="glass-sub rounded-2xl p-5 flex flex-col justify-between space-y-4 border border-dashed border-white/25">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center font-display font-extrabold text-xl accent-2-text shrink-0">
+              ⬇
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="font-display font-extrabold text-lg text-white">Backup &amp; Deploy</h3>
+              </div>
+              <div class="text-xs text-emerald-300 font-semibold mt-0.5">Exportação Inteligente</div>
+            </div>
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            Baixe o <code class="text-amber-300">index.html</code> atualizado preservando suas fotos anexadas (<strong class="text-white">+ Foto</strong>), favoritos e o chaveamento completo da liga.
+          </p>
+          <div class="pt-2 border-t border-white/10 text-[11px] text-white/60 flex items-center justify-between">
+            <span>Pronto para GitHub Pages</span>
+            <button onclick="exportUpdatedHtml()" class="px-3 py-1 rounded-md btn-accent text-white font-bold cursor-pointer">Baixar index.html</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="mt-auto border-t border-white/10 bg-black/45 py-6">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
       <div class="text-center sm:text-left space-y-1">
         <div><strong class="text-white font-display">[ITK] International Top Kickers League</strong> • ITK KITS - Kits TCS • <em>Na ITK nada é IMPOSSÍVEL!</em></div>
@@ -1083,20 +1269,20 @@
   <!-- Input oculto para upload de foto -->
   <input id="photoUploadInput" type="file" accept="image/*" class="hidden" />
 
-  <!-- Modal de Detalhes do Kit -->
+  <!-- Modal de Detalhes do Kit (HOME / AWAY / GK HOME / GK AWAY) -->
   <div id="kitModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
     <div class="glass-card rounded-3xl max-w-lg w-full p-5 sm:p-6 shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto">
       <div class="flex items-start justify-between gap-3">
         <div>
-          <span id="modalKitCategory" class="text-[11px] uppercase tracking-wider accent-2-text font-bold"></span>
+          <span id="modalKitCategory" class="text-[11px] font-mono uppercase tracking-wider accent-2-text font-bold"></span>
           <h3 id="modalKitName" class="font-display text-2xl font-extrabold text-white"></h3>
         </div>
         <button onclick="closeKitModal()" class="p-2 rounded-xl glass-sub text-white/70 hover:text-white cursor-pointer">✕</button>
       </div>
 
-      <div id="modalVariantTabs" class="grid grid-cols-2 gap-2 bg-black/35 p-1 rounded-xl border border-white/10"></div>
+      <div id="modalVariantTabs" class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 bg-black/40 p-1 rounded-xl border border-white/10"></div>
 
-      <div id="modalPreviewBox" class="h-56 rounded-2xl bg-black/35 border border-white/10 flex items-center justify-center p-4 relative"></div>
+      <div id="modalPreviewBox" class="h-56 rounded-2xl bg-black/40 border border-white/10 flex items-center justify-center p-4 relative"></div>
 
       <div id="modalIdsContainer" class="space-y-2.5"></div>
 
@@ -1209,9 +1395,10 @@
 
   <script>
     /**
-     * Gera o SVG do escudo oficial da liga [ITK] International Top Kickers League:
-     * anel vermelho circular com efeito grunge em fundo preto, "ITK", bola vermelha estilizada ao centro,
-     * dois jogadores chutando nas laterais, título da liga e lema "Na ITK nada é IMPOSSÍVEL!".
+     * Escudo oficial da liga [ITK] International Top Kickers League:
+     * anel vermelho circular com efeito grunge em fundo preto, "ITK" no topo,
+     * bola vermelha estilizada ao centro, dois jogadores chutando nas laterais,
+     * título da liga e lema "Na ITK nada é IMPOSSÍVEL!".
      */
     function buildItkCrestSvgMarkup() {
       return `
@@ -1277,12 +1464,44 @@
     }
 
     // =========================================================
-    // PRÉVIA INTERATIVA EM <canvas>
+    // TELEMETRY CLOCK
+    // =========================================================
+    function startTelemetryClock() {
+      const clockEl = document.getElementById('telemetryClock');
+      if (!clockEl) return;
+      const tick = () => {
+        const now = new Date();
+        clockEl.textContent = now.toLocaleTimeString('pt-BR', { hour12: false });
+      };
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    // =========================================================
+    // PRÉVIA INTERATIVA HOLOGRÁFICA EM <canvas> COM PARTÍCULAS
     // =========================================================
     let canvasRafId = null;
     let canvasRunning = true;
     let canvasPointer = { x: 0.5, y: 0.5 };
     let canvasCrestImg = null;
+    let telemetryParticles = [];
+
+    function spawnTelemetryParticle(px, py) {
+      for (let i = 0; i < 2; i++) {
+        telemetryParticles.push({
+          x: px + (Math.random() - 0.5) * 14,
+          y: py + (Math.random() - 0.5) * 14,
+          vx: (Math.random() - 0.5) * 1.6,
+          vy: -0.4 - Math.random() * 1.4,
+          life: 1.0,
+          size: 1.8 + Math.random() * 2.4,
+          color: Math.random() > 0.35 ? '#ef4444' : '#38bdf8'
+        });
+      }
+      if (telemetryParticles.length > 70) {
+        telemetryParticles.splice(0, telemetryParticles.length - 70);
+      }
+    }
 
     function loadCanvasCrestBitmap() {
       try {
@@ -1304,7 +1523,7 @@
       const rect = canvas.getBoundingClientRect();
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const targetW = Math.max(320, Math.floor(rect.width * dpr));
-      const targetH = Math.max(180, Math.floor(rect.height * dpr));
+      const targetH = Math.max(190, Math.floor(rect.height * dpr));
       if (canvas.width !== targetW || canvas.height !== targetH) {
         canvas.width = targetW;
         canvas.height = targetH;
@@ -1319,65 +1538,133 @@
 
       const w = canvas.width;
       const h = canvas.height;
-      const pulse = Math.sin(now * 0.0022);
+      const pulse = Math.sin(now * 0.0024);
 
+      // Fundo cyber-estádio escuro
       const bgGrad = ctx.createLinearGradient(0, 0, w, h);
-      bgGrad.addColorStop(0, '#050507');
-      bgGrad.addColorStop(0.55, '#1d070d');
-      bgGrad.addColorStop(1, '#08080c');
+      bgGrad.addColorStop(0, '#040407');
+      bgGrad.addColorStop(0.55, '#1b060d');
+      bgGrad.addColorStop(1, '#070912');
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, w, h);
 
+      // Grade tática holográfica dentro do canvas
+      ctx.save();
+      ctx.strokeStyle = 'rgba(239, 68, 68, 0.09)';
+      ctx.lineWidth = 1;
+      const step = Math.max(24, Math.round(w / 28));
+      const offset = (now * 0.02) % step;
+      for (let gx = -step + offset; gx < w; gx += step) {
+        ctx.beginPath();
+        ctx.moveTo(gx, 0);
+        ctx.lineTo(gx, h);
+        ctx.stroke();
+      }
+      for (let gy = 0; gy < h; gy += step) {
+        ctx.beginPath();
+        ctx.moveTo(0, gy);
+        ctx.lineTo(w, gy);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // Holofote interativo reativo ao cursor/toque
       const lx = canvasPointer.x * w;
       const ly = canvasPointer.y * h;
-      const glow = ctx.createRadialGradient(lx, ly, 8, lx, ly, Math.max(w, h) * 0.44);
-      glow.addColorStop(0, 'rgba(239, 68, 68, 0.30)');
-      glow.addColorStop(0.55, 'rgba(225, 29, 72, 0.11)');
+      const glow = ctx.createRadialGradient(lx, ly, 8, lx, ly, Math.max(w, h) * 0.45);
+      glow.addColorStop(0, 'rgba(239, 68, 68, 0.34)');
+      glow.addColorStop(0.5, 'rgba(56, 189, 248, 0.10)');
       glow.addColorStop(1, 'rgba(0, 0, 0, 0)');
       ctx.fillStyle = glow;
       ctx.fillRect(0, 0, w, h);
 
-      // Anel decorativo pulsante
+      // Partículas de telemetria
+      for (let i = telemetryParticles.length - 1; i >= 0; i--) {
+        const p = telemetryParticles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.life -= 0.024;
+        if (p.life <= 0) {
+          telemetryParticles.splice(i, 1);
+          continue;
+        }
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // Anéis orbitais HUD ao redor do escudo
+      const crestCenterX = w * 0.16;
+      const crestCenterY = h * 0.5;
+      const baseRadius = Math.min(w, h) * 0.38;
+
       ctx.save();
-      ctx.strokeStyle = 'rgba(239, 68, 68, 0.20)';
-      ctx.lineWidth = Math.max(1.5, w * 0.002);
+      ctx.strokeStyle = 'rgba(239, 68, 68, 0.35)';
+      ctx.lineWidth = Math.max(1.5, w * 0.0022);
+      ctx.setLineDash([12, 8]);
       ctx.beginPath();
-      ctx.arc(w * 0.16, h * 0.5, Math.min(w, h) * (0.36 + pulse * 0.015), 0, Math.PI * 2);
+      ctx.arc(crestCenterX, crestCenterY, baseRadius + pulse * 3, now * 0.0008, now * 0.0008 + Math.PI * 2);
+      ctx.stroke();
+
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.24)';
+      ctx.setLineDash([6, 10]);
+      ctx.beginPath();
+      ctx.arc(crestCenterX, crestCenterY, baseRadius * 1.12, -now * 0.0006, -now * 0.0006 + Math.PI * 2);
       ctx.stroke();
       ctx.restore();
 
-      const crestSize = Math.min(h * 0.80, w * 0.25);
-      const crestX = w * 0.16 - crestSize * 0.5;
-      const crestY = (h - crestSize) * 0.5;
+      const crestSize = Math.min(h * 0.78, w * 0.24);
+      const crestX = crestCenterX - crestSize * 0.5;
+      const crestY = crestCenterY - crestSize * 0.5;
 
       if (canvasCrestImg) {
         ctx.save();
-        ctx.shadowColor = 'rgba(239, 68, 68, 0.45)';
-        ctx.shadowBlur = 16;
+        ctx.shadowColor = 'rgba(239, 68, 68, 0.55)';
+        ctx.shadowBlur = 18;
         ctx.drawImage(canvasCrestImg, crestX, crestY, crestSize, crestSize);
         ctx.restore();
       }
 
-      const textX = crestX + crestSize + Math.max(18, w * 0.035);
-      const maxTextW = Math.max(120, w - textX - 20);
+      // Tipografia HUD no banner
+      const textX = crestX + crestSize + Math.max(22, w * 0.04);
+      const maxTextW = Math.max(130, w - textX - 24);
       const scale = Math.max(0.72, Math.min(1.35, w / 920));
 
       ctx.save();
-      ctx.fillStyle = '#fbbf24';
-      ctx.font = `800 ${Math.round(12 * scale)}px "Plus Jakarta Sans", sans-serif`;
-      ctx.fillText('PRÉVIA AO VIVO • [ITK] INTERNATIONAL TOP KICKERS LEAGUE', textX, h * 0.27, maxTextW);
+      ctx.fillStyle = '#34d399';
+      ctx.font = `800 ${Math.round(11.5 * scale)}px "JetBrains Mono", monospace`;
+      ctx.fillText('● LIVE TELEMETRY • LINHA + GOLEIRO (GK) SYNCED', textX, h * 0.25, maxTextW);
 
       ctx.fillStyle = '#ffffff';
-      ctx.font = `800 ${Math.round(24 * scale)}px Outfit, sans-serif`;
-      ctx.fillText('[ITK] International Top Kickers League', textX, h * 0.48, maxTextW);
+      ctx.font = `900 ${Math.round(25 * scale)}px Outfit, sans-serif`;
+      ctx.fillText('[ITK] International Top Kickers League', textX, h * 0.46, maxTextW);
 
       ctx.fillStyle = '#ef4444';
-      ctx.font = `700 ${Math.round(16 * scale)}px Georgia, serif`;
-      ctx.fillText('“Na ITK nada é IMPOSSÍVEL!”', textX, h * 0.66, maxTextW);
+      ctx.font = `700 ${Math.round(16.5 * scale)}px Georgia, serif`;
+      ctx.fillText('“Na ITK nada é IMPOSSÍVEL!”', textX, h * 0.64, maxTextW);
 
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
-      ctx.font = `700 ${Math.round(12 * scale)}px "Plus Jakarta Sans", sans-serif`;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.84)';
+      ctx.font = `700 ${Math.round(12 * scale)}px "JetBrains Mono", monospace`;
       ctx.fillText('TikTok: @17elddjunior  •  https://theoconde.github.io/ITK-kits/', textX, h * 0.82, maxTextW);
+      ctx.restore();
+
+      // Cantoneiras HUD nos 4 cantos do canvas
+      const cornerLen = 14;
+      ctx.save();
+      ctx.strokeStyle = 'rgba(251, 191, 36, 0.65)';
+      ctx.lineWidth = 2;
+      // Top-left
+      ctx.beginPath(); ctx.moveTo(8, 8 + cornerLen); ctx.lineTo(8, 8); ctx.lineTo(8 + cornerLen, 8); ctx.stroke();
+      // Top-right
+      ctx.beginPath(); ctx.moveTo(w - 8 - cornerLen, 8); ctx.lineTo(w - 8, 8); ctx.lineTo(w - 8, 8 + cornerLen); ctx.stroke();
+      // Bottom-left
+      ctx.beginPath(); ctx.moveTo(8, h - 8 - cornerLen); ctx.lineTo(8, h - 8); ctx.lineTo(8 + cornerLen, h - 8); ctx.stroke();
+      // Bottom-right
+      ctx.beginPath(); ctx.moveTo(w - 8 - cornerLen, h - 8); ctx.lineTo(w - 8, h - 8); ctx.lineTo(w - 8, h - 8 - cornerLen); ctx.stroke();
       ctx.restore();
     }
 
@@ -1423,8 +1710,11 @@
 
       const setPointer = (clientX, clientY) => {
         const rect = canvas.getBoundingClientRect();
-        canvasPointer.x = Math.max(0, Math.min(1, (clientX - rect.left) / Math.max(1, rect.width)));
-        canvasPointer.y = Math.max(0, Math.min(1, (clientY - rect.top) / Math.max(1, rect.height)));
+        const nx = Math.max(0, Math.min(1, (clientX - rect.left) / Math.max(1, rect.width)));
+        const ny = Math.max(0, Math.min(1, (clientY - rect.top) / Math.max(1, rect.height)));
+        canvasPointer.x = nx;
+        canvasPointer.y = ny;
+        spawnTelemetryParticle(nx * canvas.width, ny * canvas.height);
         if (!canvasRunning) renderLeagueCanvas(performance.now());
       };
 
@@ -1446,17 +1736,131 @@
       canvasRafId = requestAnimationFrame(stepCanvasLoop);
     }
 
+    // =========================================================
+    // BANCO OFICIAL DE 36 TIMES / SELEÇÕES (LINHA + GK)
+    // =========================================================
     const KITS_DATA = [
       // BRASILEIRÃO
-      { id: 'flamengo-2026', name: 'Flamengo 2026', category: 'Brasileirão', colorTags: ['Vermelho', 'Preto'], featured: true, home: { shirt: '106510196020144', pants: '102514846792914' }, away: { shirt: '113833825650708', pants: '104034163937519' }, colors: ['#c8102e', '#111111', '#ffffff'], style: 'hoops' },
-      { id: 'flamengo-pcs', name: 'Flamengo PCs', category: 'Brasileirão', colorTags: ['Vermelho', 'Preto'], featured: false, home: { shirt: '136322899814810', pants: '13219001284' }, away: { shirt: '98704109713267', pants: '71003553556358' }, colors: ['#b91c1c', '#09090b', '#fbbf24'], style: 'hoops' },
-      { id: 'palmeiras-pcs', name: 'Palmeiras PCs', category: 'Brasileirão', colorTags: ['Verde', 'Branco'], featured: false, home: { shirt: '98885398220649', pants: '78550697878150' }, away: { shirt: '139084184463705', pants: '78550697878150' }, colors: ['#006437', '#ffffff', '#d4af37'], style: 'solid' },
-      { id: 'gremio-pcs', name: 'Grêmio PCs', category: 'Brasileirão', colorTags: ['Azul', 'Preto', 'Branco'], featured: false, home: { shirt: '85802231884029', pants: '14512188564' }, away: { shirt: '78436202114688', pants: '15957760239' }, colors: ['#0d80bf', '#111111', '#ffffff'], style: 'stripes' },
-      { id: 'corinthians-pcs', name: 'Corinthians PCs', category: 'Brasileirão', colorTags: ['Branco', 'Preto'], featured: false, home: { shirt: '102516311292608', pants: '84324284162076' }, away: { shirt: '102353797578530', pants: '9453242567701' }, colors: ['#ffffff', '#111111', '#d4af37'], style: 'solid' },
-      { id: 'fluminense-pcs', name: 'Fluminense PCs', category: 'Brasileirão', colorTags: ['Vermelho', 'Verde', 'Branco'], featured: false, home: { shirt: '112806639254030', pants: '108090153466176' }, away: { shirt: '108588055381072', pants: '119775183494470' }, colors: ['#7a1c32', '#006633', '#ffffff'], style: 'stripes' },
-      { id: 'ponte-preta', name: 'Ponte Preta', category: 'Brasileirão', colorTags: ['Branco', 'Preto'], featured: false, home: { shirt: '122861391565488', pants: '6445106180' }, away: null, colors: ['#ffffff', '#111111', '#111111'], style: 'sash' },
-      { id: 'ceara-pcs', name: 'Ceará PCs', category: 'Brasileirão', colorTags: ['Preto', 'Branco'], featured: false, home: { shirt: '110425819825315', pants: '114688042559666' }, away: { shirt: '138300187052262', pants: '' }, colors: ['#111111', '#ffffff', '#94a3b8'], style: 'stripes' },
-      { id: 'csa', name: 'CSA', category: 'Brasileirão', colorTags: ['Azul', 'Branco'], featured: false, home: { shirt: '5976112546', pants: '6445106180' }, away: null, colors: ['#003399', '#ffffff', '#003399'], style: 'stripes' },
+      {
+        id: 'flamengo-2026',
+        name: 'Flamengo 2026',
+        category: 'Brasileirão',
+        colorTags: ['Vermelho', 'Preto'],
+        featured: true,
+        home: { shirt: '106510196020144', pants: '102514846792914' },
+        away: { shirt: '113833825650708', pants: '104034163937519' },
+        gkHome: { shirt: '81572998599668', pants: '99619991683765' },
+        gkAway: { shirt: '81572998599668', pants: '99619991683765' },
+        colors: ['#c8102e', '#111111', '#ffffff'],
+        gkColors: ['#10b981', '#064e3b', '#fef08a'],
+        style: 'hoops'
+      },
+      {
+        id: 'flamengo-pcs',
+        name: 'Flamengo PCs',
+        category: 'Brasileirão',
+        colorTags: ['Vermelho', 'Preto'],
+        featured: false,
+        home: { shirt: '136322899814810', pants: '13219001284' },
+        away: { shirt: '987041097132', pants: '71003553556358' },
+        gkHome: { shirt: '81572998599668', pants: '99619991683765' },
+        gkAway: { shirt: '81572998599668', pants: '99619991683765' },
+        colors: ['#b91c1c', '#09090b', '#fbbf24'],
+        gkColors: ['#10b981', '#064e3b', '#fef08a'],
+        style: 'hoops'
+      },
+      {
+        id: 'palmeiras-pcs',
+        name: 'Palmeiras PCs',
+        category: 'Brasileirão',
+        colorTags: ['Verde', 'Branco'],
+        featured: false,
+        home: { shirt: '98885398220649', pants: '78550697878150' },
+        away: { shirt: '139084184463705', pants: '78550697878150' },
+        gkHome: { shirt: '8895953218', pants: '108401513167222' },
+        gkAway: { shirt: '8895953218', pants: '108401513167222' },
+        colors: ['#006437', '#ffffff', '#d4af37'],
+        gkColors: ['#0284c7', '#0f172a', '#facc15'],
+        style: 'solid'
+      },
+      {
+        id: 'gremio-pcs',
+        name: 'Grêmio PCs',
+        category: 'Brasileirão',
+        colorTags: ['Azul', 'Preto', 'Branco'],
+        featured: false,
+        home: { shirt: '85802231884029', pants: '14512188564' },
+        away: { shirt: '80231016625644', pants: '15957760239' },
+        gkHome: { shirt: '100278949661919', pants: '4979959426' },
+        gkAway: { shirt: '100278949661919', pants: '4979959426' },
+        colors: ['#0d80bf', '#111111', '#ffffff'],
+        gkColors: ['#f59e0b', '#111827', '#ffffff'],
+        style: 'stripes'
+      },
+      {
+        id: 'corinthians-pcs',
+        name: 'Corinthians PCs',
+        category: 'Brasileirão',
+        colorTags: ['Branco', 'Preto'],
+        featured: false,
+        home: { shirt: '102516311292608', pants: '84324284162076' },
+        away: { shirt: '102353797578530', pants: '9453242567701' },
+        gkHome: { shirt: '18815822339', pants: '121603606485045' },
+        gkAway: { shirt: '18815822339', pants: '121603606485045' },
+        colors: ['#ffffff', '#111111', '#d4af37'],
+        gkColors: ['#facc15', '#111111', '#ffffff'],
+        style: 'solid'
+      },
+      {
+        id: 'fluminense-pcs',
+        name: 'Fluminense PCs',
+        category: 'Brasileirão',
+        colorTags: ['Vermelho', 'Verde', 'Branco'],
+        featured: false,
+        home: { shirt: '112806639254030', pants: '108090153466176' },
+        away: { shirt: '108588055381072', pants: '119775183494470' },
+        gkHome: { shirt: '17497933877', pants: '99619991683765' },
+        gkAway: { shirt: '17497933877', pants: '99619991683765' },
+        colors: ['#7a1c32', '#006633', '#ffffff'],
+        gkColors: ['#06b6d4', '#0f172a', '#ffffff'],
+        style: 'stripes'
+      },
+      {
+        id: 'ponte-preta',
+        name: 'Ponte Preta',
+        category: 'Brasileirão',
+        colorTags: ['Branco', 'Preto'],
+        featured: false,
+        home: { shirt: '122861391565488', pants: '6445106180' },
+        away: null,
+        colors: ['#ffffff', '#111111', '#111111'],
+        style: 'sash'
+      },
+      {
+        id: 'ceara-pcs',
+        name: 'Ceará PCs',
+        category: 'Brasileirão',
+        colorTags: ['Preto', 'Branco'],
+        featured: false,
+        home: { shirt: '110425819825315', pants: '114688042559666' },
+        away: { shirt: '138300187052262', pants: '' },
+        gkHome: { shirt: '18933848634', pants: '99619991683765' },
+        gkAway: { shirt: '18933848634', pants: '99619991683765' },
+        colors: ['#111111', '#ffffff', '#94a3b8'],
+        gkColors: ['#8b5cf6', '#111827', '#fde047'],
+        style: 'stripes'
+      },
+      {
+        id: 'csa',
+        name: 'CSA',
+        category: 'Brasileirão',
+        colorTags: ['Azul', 'Branco'],
+        featured: false,
+        home: { shirt: '5976112546', pants: '6445106180' },
+        away: null,
+        colors: ['#003399', '#ffffff', '#003399'],
+        style: 'stripes'
+      },
       {
         id: 'santos-pcs',
         name: 'Santos PCs',
@@ -1465,7 +1869,10 @@
         featured: false,
         home: { shirt: '14052466039', pants: '17653353792', customRender: 'santos-home' },
         away: { shirt: '18742747687', pants: '91151766440767', customRender: 'santos-away' },
+        gkHome: { shirt: '17653349400', pants: '99619991683765' },
+        gkAway: { shirt: '17653349400', pants: '99619991683765' },
         colors: ['#ffffff', '#111111', '#d4af37'],
+        gkColors: ['#22c55e', '#052e16', '#ffffff'],
         style: 'stripes'
       },
       {
@@ -1476,7 +1883,10 @@
         featured: true,
         home: { shirt: '96340107744813', pants: '137298086557761', customRender: 'spfc-home' },
         away: { shirt: '107639513863624', pants: '18997414056', customRender: 'spfc-away' },
+        gkHome: { shirt: '10238309800', pants: '99619991683765' },
+        gkAway: { shirt: '10238309800', pants: '99619991683765' },
         colors: ['#ffffff', '#dc2626', '#111111'],
+        gkColors: ['#3b82f6', '#172554', '#facc15'],
         style: 'band'
       },
       {
@@ -1492,16 +1902,125 @@
       },
 
       // SUL-AMERICANOS
-      { id: 'river-plate-pcs', name: 'River Plate PCs', category: 'Sul-Americanos', colorTags: ['Branco', 'Vermelho', 'Preto'], featured: false, home: { shirt: '73690009900255', pants: '126464204298481' }, away: { shirt: '124051464022341', pants: '18997338721' }, colors: ['#ffffff', '#e11d48', '#111111'], style: 'sash' },
-      { id: 'boca-junior-pcs', name: 'Boca Júnior PCs', category: 'Sul-Americanos', colorTags: ['Azul', 'Amarelo'], featured: false, home: { shirt: '100219111991334', pants: '15134106993' }, away: { shirt: '78049059073052', pants: '138556038642912' }, colors: ['#00338d', '#facc15', '#00338d'], style: 'band' },
-      { id: 'atletico-nacional-pcs', name: 'Atlético Nacional PCs', category: 'Sul-Americanos', colorTags: ['Verde', 'Branco'], featured: false, home: { shirt: '94080898104939', pants: '91466040660344' }, away: { shirt: '90834865279196', pants: '127161725127462' }, colors: ['#00843d', '#ffffff', '#00843d'], style: 'stripes' },
-      { id: 'independiente-del-valle-pcs', name: 'Independiente del Valle PCs', category: 'Sul-Americanos', colorTags: ['Preto', 'Azul'], featured: false, home: { shirt: '104271398818750', pants: '91321960147976' }, away: { shirt: '83969591983568', pants: '17835860805' }, colors: ['#111827', '#1d4ed8', '#f472b6'], style: 'stripes' },
-      { id: 'olimpia-pcs', name: 'Olímpia PCs', category: 'Sul-Americanos', colorTags: ['Branco', 'Preto'], featured: false, home: { shirt: '14168975174', pants: '126150802670096' }, away: { shirt: '96151862863331', pants: '90182130160399' }, colors: ['#ffffff', '#111111', '#d4af37'], style: 'band' },
-      { id: 'torque', name: 'Torque', category: 'Sul-Americanos', colorTags: ['Azul', 'Branco'], featured: false, home: { shirt: '16631524703', pants: '914819435' }, away: { shirt: '16631535793', pants: '16631576105' }, colors: ['#6cabdd', '#ffffff', '#1c2c5b'], style: 'solid' },
-      { id: 'penarol-pcs', name: 'Peñarol PCs', category: 'Sul-Americanos', colorTags: ['Amarelo', 'Preto'], featured: false, home: { shirt: '103469739222773', pants: '139565000817340' }, away: { shirt: '85233190910702', pants: '92371918570032' }, colors: ['#facc15', '#111111', '#111111'], style: 'stripes' },
-      { id: 'alianza-lima', name: 'Alianza Lima', category: 'Sul-Americanos', colorTags: ['Azul', 'Branco'], featured: false, home: { shirt: '75740731615267', pants: '123399246727267' }, away: { shirt: '14138504397', pants: '115493159678503' }, colors: ['#0f172a', '#ffffff', '#d4af37'], style: 'stripes' },
-      { id: 'caracas', name: 'Caracas', category: 'Sul-Americanos', colorTags: ['Vermelho', 'Preto'], featured: false, home: { shirt: '14167917133', pants: '138006611244038' }, away: { shirt: '14167919516', pants: '18902374297' }, colors: ['#dc2626', '#111111', '#ffffff'], style: 'solid' },
-      { id: 'ldu-pcs', name: 'LDU PCs', category: 'Sul-Americanos', colorTags: ['Branco', 'Azul'], featured: false, home: { shirt: '109479940912907', pants: '13695373624' }, away: { shirt: '12579181942', pants: '6560933053' }, colors: ['#ffffff', '#1e3a8a', '#dc2626'], style: 'solid' },
+      {
+        id: 'river-plate-pcs',
+        name: 'River Plate PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Branco', 'Vermelho', 'Preto'],
+        featured: false,
+        home: { shirt: '73690009900255', pants: '126464204298481' },
+        away: { shirt: '124051464022341', pants: '18997338721' },
+        gkHome: { shirt: '98873510396211', pants: '99619991683765' },
+        gkAway: { shirt: '98873510396211', pants: '99619991683765' },
+        colors: ['#ffffff', '#e11d48', '#111111'],
+        gkColors: ['#14b8a6', '#111827', '#ffffff'],
+        style: 'sash'
+      },
+      {
+        id: 'boca-junior-pcs',
+        name: 'Boca Júnior PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Azul', 'Amarelo'],
+        featured: false,
+        home: { shirt: '100219111991334', pants: '15134106993' },
+        away: { shirt: '6055835250', pants: '138556038642912' },
+        gkHome: { shirt: '88185905567388', pants: '99619991683765' },
+        gkAway: { shirt: '88185905567388', pants: '99619991683765' },
+        colors: ['#00338d', '#facc15', '#00338d'],
+        gkColors: ['#f97316', '#0f172a', '#fef08a'],
+        style: 'band'
+      },
+      {
+        id: 'atletico-nacional-pcs',
+        name: 'Atlético Nacional PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Verde', 'Branco'],
+        featured: false,
+        home: { shirt: '94080898104939', pants: '91466040660344' },
+        away: { shirt: '90834865279196', pants: '127161725127462' },
+        colors: ['#00843d', '#ffffff', '#00843d'],
+        style: 'stripes'
+      },
+      {
+        id: 'independiente-del-valle-pcs',
+        name: 'Independiente del Valle PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Preto', 'Azul'],
+        featured: false,
+        home: { shirt: '104271398818750', pants: '91321960147976' },
+        away: { shirt: '83969591983568', pants: '17835860805' },
+        colors: ['#111827', '#1d4ed8', '#f472b6'],
+        style: 'stripes'
+      },
+      {
+        id: 'olimpia-pcs',
+        name: 'Olímpia PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Branco', 'Preto'],
+        featured: false,
+        home: { shirt: '138331623546390', pants: '126150802670096' },
+        away: { shirt: '96151862863331', pants: '90182130160399' },
+        colors: ['#ffffff', '#111111', '#d4af37'],
+        style: 'band'
+      },
+      {
+        id: 'torque',
+        name: 'Torque',
+        category: 'Sul-Americanos',
+        colorTags: ['Azul', 'Branco'],
+        featured: false,
+        home: { shirt: '16631524703', pants: '914819435' },
+        away: { shirt: '16631535793', pants: '16631576105' },
+        colors: ['#6cabdd', '#ffffff', '#1c2c5b'],
+        style: 'solid'
+      },
+      {
+        id: 'penarol-pcs',
+        name: 'Peñarol PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Amarelo', 'Preto'],
+        featured: false,
+        home: { shirt: '103469739222773', pants: '139565000817340' },
+        away: { shirt: '85233190910702', pants: '92371918570032' },
+        colors: ['#facc15', '#111111', '#111111'],
+        style: 'stripes'
+      },
+      {
+        id: 'alianza-lima',
+        name: 'Alianza Lima',
+        category: 'Sul-Americanos',
+        colorTags: ['Azul', 'Branco'],
+        featured: false,
+        home: { shirt: '75740731615267', pants: '123399246727267' },
+        away: { shirt: '14138504397', pants: '115493159678503' },
+        colors: ['#0f172a', '#ffffff', '#d4af37'],
+        style: 'stripes'
+      },
+      {
+        id: 'caracas',
+        name: 'Caracas',
+        category: 'Sul-Americanos',
+        colorTags: ['Vermelho', 'Preto'],
+        featured: false,
+        home: { shirt: '14167917133', pants: '138006611244038' },
+        away: { shirt: '14167919516', pants: '18902374297' },
+        colors: ['#dc2626', '#111111', '#ffffff'],
+        style: 'solid'
+      },
+      {
+        id: 'ldu-pcs',
+        name: 'LDU PCs',
+        category: 'Sul-Americanos',
+        colorTags: ['Branco', 'Azul'],
+        featured: false,
+        home: { shirt: '109479940912907', pants: '13695373624' },
+        away: { shirt: '12579181942', pants: '6560933053' },
+        gkHome: { shirt: '17834880827', pants: '99619991683765' },
+        gkAway: { shirt: '17834880827', pants: '99619991683765' },
+        colors: ['#ffffff', '#1e3a8a', '#dc2626'],
+        gkColors: ['#eab308', '#0f172a', '#ffffff'],
+        style: 'solid'
+      },
       {
         id: 'barcelona-sc',
         name: 'Barcelona SC',
@@ -1559,8 +2078,28 @@
         colors: ['#dc2626', '#1e3a8a', '#ffffff'],
         style: 'cross'
       },
-      { id: 'brasil', name: 'Brasil', category: 'Seleções', colorTags: ['Amarelo', 'Verde', 'Azul'], featured: false, home: { shirt: '74934267892087', pants: '79279329682075' }, away: { shirt: '99733525070790', pants: '138179536931110' }, colors: ['#facc15', '#15803d', '#1d4ed8'], style: 'solid' },
-      { id: 'franca', name: 'França', category: 'Seleções', colorTags: ['Azul', 'Branco', 'Vermelho'], featured: false, home: { shirt: '87371771189616', pants: '97793355513991' }, away: { shirt: '79410208581663', pants: '70739817101733' }, colors: ['#1e3a8a', '#ffffff', '#dc2626'], style: 'solid' },
+      {
+        id: 'brasil',
+        name: 'Brasil',
+        category: 'Seleções',
+        colorTags: ['Amarelo', 'Verde', 'Azul'],
+        featured: false,
+        home: { shirt: '74934267892087', pants: '79279329682075' },
+        away: { shirt: '99733525070790', pants: '138179536931110' },
+        colors: ['#facc15', '#15803d', '#1d4ed8'],
+        style: 'solid'
+      },
+      {
+        id: 'franca',
+        name: 'França',
+        category: 'Seleções',
+        colorTags: ['Azul', 'Branco', 'Vermelho'],
+        featured: false,
+        home: { shirt: '87371771189616', pants: '97793355513991' },
+        away: { shirt: '79410208581663', pants: '70739817101733' },
+        colors: ['#1e3a8a', '#ffffff', '#dc2626'],
+        style: 'solid'
+      },
       {
         id: 'espanha',
         name: 'Espanha',
@@ -1640,9 +2179,9 @@
       }
     ];
 
-    const PHOTO_STORAGE_KEY = 'itk_kits_photos_v8';
-    const FAV_STORAGE_KEY = 'itk_kits_favs_v8';
-    const THEME_STORAGE_KEY = 'itk_kits_theme_v8';
+    const PHOTO_STORAGE_KEY = 'itk_kits_photos_v9';
+    const FAV_STORAGE_KEY = 'itk_kits_favs_v9';
+    const THEME_STORAGE_KEY = 'itk_kits_theme_v9';
     const LEAGUE_STORAGE_KEY = 'itk_kits_league_v1';
     const LEAGUE_PIN_CODE = '280515';
     const LEAGUE_PIN_SESSION_KEY = 'itk_kits_league_unlocked_v1';
@@ -1664,6 +2203,10 @@
     let quizStreak = 0;
     let currentQuizKit = null;
     let quizAnswered = false;
+
+    function kitHasGk(kit) {
+      return Boolean((kit.gkHome && kit.gkHome.shirt) || (kit.gkAway && kit.gkAway.shirt));
+    }
 
     function isLeagueUnlocked() {
       try {
@@ -1901,6 +2444,7 @@
       return Boolean(homeMissing || awayMissing);
     }
 
+    // Formatação oficial de comandos de Linha (:HomeKit ... :awaykit ...)
     function formatKitCommand(kit) {
       const parts = [];
       if (kit.home && kit.home.shirt) {
@@ -1914,9 +2458,30 @@
       return parts.join(' ').trim();
     }
 
+    // Formatação oficial de comandos de Goleiro (:gkhomekit ... :gkawaykit ...)
+    function formatGkPackCommand(kit) {
+      const parts = [];
+      if (kit.gkHome && kit.gkHome.shirt) {
+        const g1 = [kit.gkHome.shirt, kit.gkHome.pants].filter(Boolean).join(' ');
+        parts.push(`:gkhomekit ${g1}`);
+      }
+      if (kit.gkAway && kit.gkAway.shirt) {
+        const g2 = [kit.gkAway.shirt, kit.gkAway.pants].filter(Boolean).join(' ');
+        parts.push(`:gkawaykit ${g2}`);
+      }
+      return parts.join(' ').trim();
+    }
+
+    // Formatação individual por variante
     function formatSingleVariantCommand(variant, data) {
       if (!data || !data.shirt) return '';
-      const prefix = variant === 'away' ? ':awaykit' : ':HomeKit';
+      const prefixMap = {
+        home: ':HomeKit',
+        away: ':awaykit',
+        gkHome: ':gkhomekit',
+        gkAway: ':gkawaykit'
+      };
+      const prefix = prefixMap[variant] || ':HomeKit';
       const ids = [data.shirt, data.pants].filter(Boolean).join(' ');
       return `${prefix} ${ids}`.trim();
     }
@@ -1928,9 +2493,43 @@
         return `<img src="${uploaded}" alt="${kit.name} ${variant.toUpperCase()}" class="max-h-full max-w-full object-contain rounded-xl shadow-lg" />`;
       }
 
+      const sizeCls = compact ? 'w-20 h-24' : 'w-32 h-40';
+
+      // Renderização especial para uniformes de Goleiro (GK HOME / GK AWAY) com luvas de goleiro e distintivo GK
+      if (variant === 'gkHome' || variant === 'gkAway') {
+        const gkPalette = kit.gkColors || ['#10b981', '#064e3b', '#facc15'];
+        const [g1, g2, g3] = variant === 'gkAway'
+          ? [gkPalette[1] || '#0f172a', gkPalette[0] || '#10b981', gkPalette[2] || '#facc15']
+          : gkPalette;
+
+        return `
+          <svg viewBox="0 0 120 145" class="${sizeCls} drop-shadow-[0_8px_12px_rgba(0,0,0,0.65)]">
+            <!-- Mangas longas de goleiro -->
+            <rect x="7" y="10" width="21" height="47" rx="5" fill="${g1}" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+            <rect x="92" y="10" width="21" height="47" rx="5" fill="${g1}" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+
+            <!-- Luvas de Goleiro -->
+            <rect x="6" y="54" width="23" height="11" rx="4" fill="#ffffff" stroke="${g3}" stroke-width="1.8" />
+            <rect x="91" y="54" width="23" height="11" rx="4" fill="#ffffff" stroke="${g3}" stroke-width="1.8" />
+
+            <!-- Camisa GK com detalhe geométrico -->
+            <rect x="31" y="10" width="58" height="54" rx="6" fill="${g1}" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+            <polygon points="31,26 89,16 89,32 31,42" fill="${g2}" opacity="0.55" />
+            <circle cx="74" cy="23" r="4.5" fill="${g3}" stroke="#050505" stroke-width="1" />
+            <rect x="38" y="20" width="18" height="10" rx="2.5" fill="rgba(0,0,0,0.55)" />
+            <text x="47" y="27.5" text-anchor="middle" fill="#6ee7b7" font-size="7" font-weight="900" font-family="JetBrains Mono, monospace">GK</text>
+
+            <!-- Short GK -->
+            <rect x="31" y="68" width="27" height="67" rx="5" fill="${g2}" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
+            <rect x="62" y="68" width="27" height="67" rx="5" fill="${g2}" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
+            <rect x="31" y="127" width="27" height="4" fill="${g3}" />
+            <rect x="62" y="127" width="27" height="4" fill="${g3}" />
+          </svg>
+        `;
+      }
+
       const vData = variant === 'away' && kit.away ? kit.away : kit.home;
       const customRender = vData?.customRender || null;
-      const sizeCls = compact ? 'w-20 h-24' : 'w-32 h-40';
 
       if (customRender === 'italia-home') {
         return `
@@ -2354,53 +2953,77 @@
 
     function setHeroVariant(variant) {
       heroVariant = variant;
-      const btnHome = document.getElementById('heroBtnHome');
-      const btnAway = document.getElementById('heroBtnAway');
-      if (variant === 'home') {
-        btnHome.className = 'px-3 py-1 rounded-lg text-xs font-bold btn-accent cursor-pointer';
-        btnAway.className = 'px-3 py-1 rounded-lg text-xs font-bold text-white/70 hover:text-white cursor-pointer';
-      } else {
-        btnAway.className = 'px-3 py-1 rounded-lg text-xs font-bold btn-accent cursor-pointer';
-        btnHome.className = 'px-3 py-1 rounded-lg text-xs font-bold text-white/70 hover:text-white cursor-pointer';
-      }
+      const map = {
+        home: document.getElementById('heroBtnHome'),
+        away: document.getElementById('heroBtnAway'),
+        gkHome: document.getElementById('heroBtnGkHome'),
+        gkAway: document.getElementById('heroBtnGkAway')
+      };
+
+      Object.keys(map).forEach(k => {
+        const el = map[k];
+        if (!el) return;
+        if (k === variant) {
+          el.className = 'px-2.5 py-1 rounded-lg text-[11px] font-extrabold btn-accent cursor-pointer';
+        } else if (k.startsWith('gk')) {
+          el.className = 'px-2.5 py-1 rounded-lg text-[11px] font-bold text-emerald-300/80 hover:text-emerald-200 cursor-pointer';
+        } else {
+          el.className = 'px-2.5 py-1 rounded-lg text-[11px] font-bold text-white/70 hover:text-white cursor-pointer';
+        }
+      });
+
       renderHeroFeatured();
     }
 
     function renderHeroFeatured() {
       const kit = KITS_DATA[0];
-      const activeData = heroVariant === 'away' && kit.away ? kit.away : kit.home;
-      const vLabel = heroVariant === 'away' && kit.away ? 'AWAY' : 'HOME';
+      const activeData = kit[heroVariant] || kit.home;
+      const labelMap = { home: 'HOME', away: 'AWAY', gkHome: 'GK HOME', gkAway: 'GK AWAY' };
+      const vLabel = labelMap[heroVariant] || 'HOME';
       const fullKitCmd = formatKitCommand(kit);
+      const gkPackCmd = formatGkPackCommand(kit);
 
       document.getElementById('heroKitTitle').textContent = `${kit.name} (${vLabel})`;
       document.getElementById('heroKitPreviewBox').innerHTML = renderKitPreview(kit, heroVariant, false);
 
       document.getElementById('heroIdsBox').innerHTML = `
-        <div class="flex items-center justify-between bg-black/35 border border-white/10 rounded-xl px-3.5 py-2.5">
-          <div>
-            <div class="text-[10px] uppercase text-white/55 font-bold">Camisa ID</div>
-            <div class="font-mono text-sm text-white">${activeData.shirt}</div>
+        <div class="grid grid-cols-2 gap-2">
+          <div class="flex items-center justify-between bg-black/40 border border-white/10 rounded-xl px-3 py-2">
+            <div class="min-w-0">
+              <div class="text-[9px] uppercase text-white/55 font-bold">Camisa ID</div>
+              <div class="font-mono text-xs text-white truncate">${activeData.shirt}</div>
+            </div>
+            <button onclick="copyPureText('${activeData.shirt}')" class="px-2.5 py-1 rounded-lg btn-accent text-[11px] font-bold cursor-pointer shrink-0 ml-1">
+              Copiar
+            </button>
           </div>
-          <button onclick="copyPureText('${activeData.shirt}')" class="px-3 py-1.5 rounded-lg btn-accent text-xs font-bold cursor-pointer">
-            Copiar
-          </button>
-        </div>
-        <div class="flex items-center justify-between bg-black/35 border border-white/10 rounded-xl px-3.5 py-2.5">
-          <div>
-            <div class="text-[10px] uppercase text-white/55 font-bold">Short ID</div>
-            <div class="font-mono text-sm text-white">${activeData.pants}</div>
+          <div class="flex items-center justify-between bg-black/40 border border-white/10 rounded-xl px-3 py-2">
+            <div class="min-w-0">
+              <div class="text-[9px] uppercase text-white/55 font-bold">Short ID</div>
+              <div class="font-mono text-xs text-white truncate">${activeData.pants}</div>
+            </div>
+            <button onclick="copyPureText('${activeData.pants}')" class="px-2.5 py-1 rounded-lg btn-accent text-[11px] font-bold cursor-pointer shrink-0 ml-1">
+              Copiar
+            </button>
           </div>
-          <button onclick="copyPureText('${activeData.pants}')" class="px-3 py-1.5 rounded-lg btn-accent text-xs font-bold cursor-pointer">
-            Copiar
-          </button>
         </div>
-        <button onclick="copyPureText('${fullKitCmd}')" class="w-full py-2.5 rounded-xl glass-sub hover:bg-white/15 text-[11px] sm:text-xs font-mono font-bold text-amber-300 cursor-pointer truncate px-3">
-          Copiar: ${fullKitCmd}
+        <button onclick="copyPureText('${fullKitCmd}')" class="w-full py-2 rounded-xl glass-sub hover:bg-white/15 text-[11px] font-mono font-bold text-amber-300 cursor-pointer truncate px-3">
+          Linha: ${fullKitCmd}
         </button>
+        ${gkPackCmd ? `
+          <button onclick="copyPureText('${gkPackCmd}')" class="w-full py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/35 hover:bg-emerald-500/30 text-[11px] font-mono font-extrabold text-emerald-300 cursor-pointer truncate px-3">
+            🧤 GK: ${gkPackCmd}
+          </button>
+        ` : ''}
       `;
 
       const missingTotal = KITS_DATA.filter(kitHasMissingPhoto).length;
-      document.getElementById('heroStatsBadge').textContent = `${KITS_DATA.length} times/seleções • ${missingTotal} aguardando foto`;
+      const gkTotal = KITS_DATA.filter(kitHasGk).length;
+      document.getElementById('heroStatsBadge').textContent = `${KITS_DATA.length} times/seleções • ${gkTotal} com uniformes de goleiro (GK) • ${missingTotal} aguardando foto`;
+      const telMetrics = document.getElementById('telemetryMetrics');
+      if (telMetrics) {
+        telMetrics.textContent = `${KITS_DATA.length} CLUBES • ${gkTotal} KITS GK ATIVOS • SYNC OK`;
+      }
     }
 
     function renderFeaturedSection() {
@@ -2409,20 +3032,24 @@
       grid.innerHTML = featured.map(kit => {
         const isFav = favorites.includes(kit.id);
         const fullKitCmd = formatKitCommand(kit);
+        const gkPackCmd = formatGkPackCommand(kit);
         return `
           <div class="glass-card rounded-2xl p-4 flex flex-col justify-between hover:border-white/25 transition">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full glass-sub accent-2-text">${kit.category}</span>
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full glass-sub accent-2-text">${kit.category}</span>
+                  ${kitHasGk(kit) ? `<span class="text-[10px] font-mono font-extrabold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">🧤 GK</span>` : ''}
+                </div>
                 <button onclick="toggleFavorite('${kit.id}')" class="text-base ${isFav ? 'text-amber-400' : 'text-white/35 hover:text-white'} cursor-pointer" title="Favoritar">★</button>
               </div>
-              <div class="h-36 rounded-xl bg-black/30 border border-white/10 flex items-center justify-center mb-3">
+              <div class="h-36 rounded-xl bg-black/35 border border-white/10 flex items-center justify-center mb-3">
                 ${renderKitPreview(kit, 'home', true)}
               </div>
               <h3 class="font-display font-bold text-lg text-white">${kit.name}</h3>
             </div>
             <div class="space-y-2 mt-3">
-              <div class="flex items-center gap-2">
+              <div class="flex items-center gap-1.5">
                 <button onclick="openKitModal('${kit.id}', 'home')" class="flex-1 py-1.5 rounded-lg btn-accent text-xs font-bold cursor-pointer">
                   HOME
                 </button>
@@ -2431,10 +3058,20 @@
                     AWAY
                   </button>
                 ` : ''}
+                ${kitHasGk(kit) ? `
+                  <button onclick="openKitModal('${kit.id}', 'gkHome')" class="px-2.5 py-1.5 rounded-lg bg-emerald-500/20 border border-emerald-400/40 hover:bg-emerald-500/30 text-xs font-extrabold text-emerald-300 cursor-pointer" title="Ver kits de goleiro">
+                    🧤 GK
+                  </button>
+                ` : ''}
               </div>
-              <button onclick="copyPureText('${fullKitCmd}')" class="w-full py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-[10px] font-mono font-bold text-amber-300 truncate px-2 cursor-pointer" title="Copiar comando completo">
+              <button onclick="copyPureText('${fullKitCmd}')" class="w-full py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-[10px] font-mono font-bold text-amber-300 truncate px-2 cursor-pointer" title="Copiar comando completo de linha">
                 ${fullKitCmd}
               </button>
+              ${gkPackCmd ? `
+                <button onclick="copyPureText('${gkPackCmd}')" class="w-full py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/30 text-[10px] font-mono font-extrabold text-emerald-300 truncate px-2 cursor-pointer" title="Copiar comando completo de goleiro">
+                  🧤 ${gkPackCmd}
+                </button>
+              ` : ''}
             </div>
           </div>
         `;
@@ -2462,8 +3099,9 @@
                 <button onclick="triggerPhotoUpload('${kit.id}', 'home')" class="text-[10px] text-white/45 hover:text-amber-300 cursor-pointer" title="Enviar foto">+ Foto</button>
               </div>
             `}
-            <div onclick="openKitModal('${kit.id}', 'home')" class="h-28 rounded-xl bg-black/30 flex items-center justify-center cursor-pointer">
+            <div onclick="openKitModal('${kit.id}', 'home')" class="h-28 rounded-xl bg-black/35 flex items-center justify-center cursor-pointer relative">
               ${renderKitPreview(kit, 'home', true)}
+              ${kitHasGk(kit) ? `<span class="absolute bottom-1.5 right-1.5 text-[9px] font-mono font-extrabold px-1.5 py-0.5 rounded bg-emerald-500/25 text-emerald-300 border border-emerald-400/40">🧤 GK</span>` : ''}
             </div>
             <div class="mt-2.5 space-y-1.5">
               <div class="flex items-center justify-between gap-1">
@@ -2494,6 +3132,12 @@
         if (kit.away && kit.away.shirt) {
           options.push({ key: `${kit.id}|away`, label: `${kit.name} (AWAY)` });
         }
+        if (kit.gkHome && kit.gkHome.shirt) {
+          options.push({ key: `${kit.id}|gkHome`, label: `${kit.name} (🧤 GK HOME)` });
+        }
+        if (kit.gkAway && kit.gkAway.shirt) {
+          options.push({ key: `${kit.id}|gkAway`, label: `${kit.name} (🧤 GK AWAY)` });
+        }
       });
 
       const htmlOpts = options.map(o => `<option value="${o.key}">${o.label}</option>`).join('');
@@ -2516,13 +3160,17 @@
 
       const shirtId = (sKit[sVar] || sKit.home).shirt;
       const pantsId = (pKit[pVar] || pKit.home).pants || (pKit.home.pants || '');
-      const combinedCmd = `:HomeKit ${[shirtId, pantsId].filter(Boolean).join(' ')}`.trim();
+      const idsJoined = [shirtId, pantsId].filter(Boolean).join(' ');
+      const combinedCmd = `:HomeKit ${idsJoined}`.trim();
+      const combinedGkCmd = `:gkhomekit ${idsJoined}`.trim();
+
+      const varLabelMap = { home: 'HOME', away: 'AWAY', gkHome: 'GK HOME', gkAway: 'GK AWAY' };
 
       document.getElementById('mixerShirtPreview').innerHTML = renderKitPreview(sKit, sVar, true);
-      document.getElementById('mixerShirtLabel').textContent = `${sKit.name} (${sVar.toUpperCase()})`;
+      document.getElementById('mixerShirtLabel').textContent = `${sKit.name} (${varLabelMap[sVar] || sVar})`;
 
       document.getElementById('mixerPantsPreview').innerHTML = renderKitPreview(pKit, pVar, true);
-      document.getElementById('mixerPantsLabel').textContent = `${pKit.name} (${pVar.toUpperCase()})`;
+      document.getElementById('mixerPantsLabel').textContent = `${pKit.name} (${varLabelMap[pVar] || pVar})`;
 
       document.getElementById('mixerIdsSummary').innerHTML = `
         <div class="flex items-center justify-between bg-black/35 border border-white/10 rounded-xl px-3 py-2 text-xs">
@@ -2540,6 +3188,12 @@
       const copyBtn = document.getElementById('mixerCopyBothBtn');
       copyBtn.textContent = `Copiar ${combinedCmd}`;
       copyBtn.onclick = () => copyPureText(combinedCmd);
+
+      const copyGkBtn = document.getElementById('mixerCopyGkBtn');
+      if (copyGkBtn) {
+        copyGkBtn.textContent = `Copiar ${combinedGkCmd}`;
+        copyGkBtn.onclick = () => copyPureText(combinedGkCmd);
+      }
     }
 
     function randomizeKitMixer() {
@@ -2555,10 +3209,11 @@
       KITS_DATA.forEach(kit => {
         if (kit.home) options.push({ kit, variant: 'home', label: 'HOME', data: kit.home });
         if (kit.away) options.push({ kit, variant: 'away', label: 'AWAY', data: kit.away });
+        if (kit.gkHome) options.push({ kit, variant: 'gkHome', label: '🧤 GK HOME', data: kit.gkHome });
       });
 
       const pick = options[Math.floor(Math.random() * options.length)];
-      const fullKitCmd = formatKitCommand(pick.kit);
+      const singleCmd = formatSingleVariantCommand(pick.variant, pick.data);
       const box = document.getElementById('rouletteResultBox');
       box.classList.remove('animate-spin-result');
       void box.offsetWidth;
@@ -2570,14 +3225,14 @@
             ${renderKitPreview(pick.kit, pick.variant, true)}
           </div>
           <div class="flex-1 min-w-0 space-y-2 w-full">
-            <div class="flex items-center gap-2">
+            <div class="flex items-center gap-2 flex-wrap">
               <span class="font-display font-extrabold text-xl text-white truncate">${pick.kit.name}</span>
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded-md btn-accent">${pick.label}</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-md ${pick.variant.startsWith('gk') ? 'bg-emerald-500 text-slate-950' : 'btn-accent'}">${pick.label}</span>
             </div>
             <div class="text-xs text-white/75 font-mono">Camisa: <strong class="text-white">${pick.data.shirt}</strong></div>
             ${pick.data.pants ? `<div class="text-xs text-white/75 font-mono">Short: <strong class="text-white">${pick.data.pants}</strong></div>` : ''}
-            <button onclick="copyPureText('${fullKitCmd}')" class="mt-1 px-3.5 py-1.5 rounded-lg glass-sub hover:bg-white/15 text-[11px] font-mono font-bold text-amber-300 cursor-pointer truncate max-w-full">
-              Copiar: ${fullKitCmd}
+            <button onclick="copyPureText('${singleCmd}')" class="mt-1 px-3.5 py-1.5 rounded-lg glass-sub hover:bg-white/15 text-[11px] font-mono font-bold text-amber-300 cursor-pointer truncate max-w-full">
+              Copiar: ${singleCmd}
             </button>
           </div>
         </div>
@@ -2635,7 +3290,8 @@
     }
 
     const CATEGORY_TITLES = {
-      'Todos': 'Todos os Kits',
+      'Todos': 'Todos os Kits (Linha & Goleiro)',
+      'Com GK': 'Kits Completos com Goleiro (GK)',
       'Brasileirão': 'Kits do Brasileirão',
       'Sul-Americanos': 'Kits Sul-Americanos',
       'Seleções': 'Kits de Seleções',
@@ -2649,8 +3305,12 @@
       document.querySelectorAll('.cat-filter').forEach(btn => {
         if (btn.dataset.cat === cat) {
           btn.className = 'cat-filter px-4 py-2 rounded-xl text-xs font-bold btn-accent whitespace-nowrap cursor-pointer';
+        } else if (btn.dataset.cat === 'Com GK') {
+          btn.className = 'cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-emerald-300 hover:bg-white/15 whitespace-nowrap flex items-center gap-1.5 cursor-pointer';
+        } else if (btn.dataset.cat === 'Sem foto') {
+          btn.className = 'cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-amber-300 hover:bg-white/15 whitespace-nowrap flex items-center gap-1.5 cursor-pointer';
         } else {
-          btn.className = 'cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-white/85 hover:text-white whitespace-nowrap cursor-pointer';
+          btn.className = 'cat-filter px-4 py-2 rounded-xl text-xs font-bold glass-sub text-white/85 hover:text-white whitespace-nowrap flex items-center gap-1.5 cursor-pointer';
         }
       });
       renderCatalog();
@@ -2675,10 +3335,14 @@
       const query = searchText.trim().toLowerCase();
 
       const missingCount = KITS_DATA.filter(kitHasMissingPhoto).length;
+      const gkCount = KITS_DATA.filter(kitHasGk).length;
       document.getElementById('missingTabBadge').textContent = missingCount;
       document.getElementById('favCountBadge').textContent = favorites.length;
+      const gkBadgeEl = document.getElementById('gkCountBadge');
+      if (gkBadgeEl) gkBadgeEl.textContent = gkCount;
 
       const filtered = KITS_DATA.filter(kit => {
+        if (currentCategory === 'Com GK' && !kitHasGk(kit)) return false;
         if (currentCategory === 'Brasileirão' && kit.category !== 'Brasileirão') return false;
         if (currentCategory === 'Sul-Americanos' && kit.category !== 'Sul-Americanos') return false;
         if (currentCategory === 'Seleções' && kit.category !== 'Seleções') return false;
@@ -2692,9 +3356,12 @@
         if (query) {
           const allIds = [
             kit.home?.shirt, kit.home?.pants,
-            kit.away?.shirt, kit.away?.pants
+            kit.away?.shirt, kit.away?.pants,
+            kit.gkHome?.shirt, kit.gkHome?.pants,
+            kit.gkAway?.shirt, kit.gkAway?.pants
           ].filter(Boolean).join(' ');
-          const hay = `${kit.name} ${kit.category} ${allIds}`.toLowerCase();
+          const gkHint = kitHasGk(kit) ? 'gk goleiro gkhomekit gkawaykit' : '';
+          const hay = `${kit.name} ${kit.category} ${gkHint} ${allIds}`.toLowerCase();
           if (!hay.includes(query)) return false;
         }
         return true;
@@ -2710,22 +3377,30 @@
       grid.innerHTML = filtered.map(kit => {
         const isFav = favorites.includes(kit.id);
         const missing = kitHasMissingPhoto(kit);
+        const hasGk = kitHasGk(kit);
         const homeCmd = formatSingleVariantCommand('home', kit.home);
         const awayCmd = kit.away ? formatSingleVariantCommand('away', kit.away) : '';
         const fullKitCmd = formatKitCommand(kit);
+        const gkPackCmd = formatGkPackCommand(kit);
 
         return `
-          <div class="glass-card rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:-translate-y-0.5 transition">
-            <div class="flex items-center gap-3 min-w-0">
-              <div onclick="openKitModal('${kit.id}', 'home')" class="w-14 h-16 rounded-xl bg-gradient-to-b from-white/10 to-black/45 border border-white/10 flex items-center justify-center shrink-0 cursor-pointer hover:border-amber-300/50 transition">
+          <div class="glass-card rounded-2xl p-3.5 flex flex-col justify-between gap-3 hover:-translate-y-0.5 transition">
+            <div class="flex items-start gap-3 min-w-0">
+              <div onclick="openKitModal('${kit.id}', 'home')" class="w-14 h-16 rounded-xl bg-gradient-to-b from-white/10 to-black/50 border border-white/10 flex items-center justify-center shrink-0 cursor-pointer hover:border-amber-300/50 transition">
                 ${renderKitPreview(kit, 'home', true)}
               </div>
-              <div class="min-w-0">
-                <div class="flex items-center gap-1.5 flex-wrap">
-                  <h3 class="font-display font-bold text-base text-white truncate">${kit.name}</h3>
-                  ${missing ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/40">Sem foto</span>` : ''}
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center justify-between gap-1">
+                  <div class="flex items-center gap-1.5 flex-wrap min-w-0">
+                    <h3 class="font-display font-bold text-base text-white truncate">${kit.name}</h3>
+                    ${hasGk ? `<span class="text-[9.5px] font-mono font-extrabold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">🧤 GK</span>` : ''}
+                    ${missing ? `<span class="text-[9.5px] font-bold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-400/40">Sem foto</span>` : ''}
+                  </div>
+                  <button onclick="toggleFavorite('${kit.id}')" class="text-sm ${isFav ? 'text-amber-400' : 'text-white/40 hover:text-white'} cursor-pointer shrink-0" title="Favoritar">★</button>
                 </div>
-                <div class="text-xs text-white/60 mb-1.5">${kit.category}</div>
+                <div class="text-[11px] text-white/60 mb-1.5">${kit.category}</div>
+
+                <!-- Pílulas de cópia rápida 1-clique -->
                 <div class="flex items-center gap-1.5 flex-wrap">
                   <button onclick="copyPureText('${homeCmd}')" class="px-2 py-0.5 rounded-md bg-white/10 hover:bg-white/20 text-[10px] font-mono font-bold text-amber-300 transition cursor-pointer" title="Copiar comando HomeKit">
                     ${homeCmd}
@@ -2735,27 +3410,38 @@
                       ${awayCmd}
                     </button>
                   ` : ''}
-                  <button onclick="copyPureText('${fullKitCmd}')" class="px-2 py-0.5 rounded-md bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/30 text-[10px] font-mono font-extrabold text-emerald-300 transition cursor-pointer" title="Copiar comando completo Home + Away">
-                    Copiar Tudo
-                  </button>
                 </div>
               </div>
             </div>
 
-            <div class="flex items-center gap-1.5 shrink-0 flex-wrap justify-end">
-              <button onclick="openKitModal('${kit.id}', 'home')" class="px-3 py-1.5 rounded-lg btn-accent text-xs font-bold cursor-pointer">
-                HOME
-              </button>
-              ${kit.away ? `
-                <button onclick="openKitModal('${kit.id}', 'away')" class="px-3 py-1.5 rounded-lg glass-sub hover:bg-white/15 text-xs font-bold text-white cursor-pointer">
-                  AWAY
+            <!-- Barra Inferior de Ações e Comandos Completos (Linha + GK) -->
+            <div class="flex flex-wrap items-center justify-between gap-1.5 pt-2 border-t border-white/10">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button onclick="copyPureText('${fullKitCmd}')" class="px-2.5 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/30 text-[10px] font-mono font-extrabold text-amber-300 transition cursor-pointer" title="Copiar comando completo de Linha">
+                  📋 Linha
                 </button>
-              ` : `
-                <span class="px-2 py-1.5 rounded-lg bg-white/5 text-[10px] text-white/35 font-semibold">S/ AWAY</span>
-              `}
-              <button onclick="toggleFavorite('${kit.id}')" class="p-1.5 rounded-lg glass-sub ${isFav ? 'text-amber-400' : 'text-white/40 hover:text-white'} cursor-pointer" title="Favoritar">
-                ★
-              </button>
+                ${gkPackCmd ? `
+                  <button onclick="copyPureText('${gkPackCmd}')" class="px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-[10px] font-mono font-extrabold text-emerald-300 transition cursor-pointer" title="Copiar :gkhomekit e :gkawaykit">
+                    🧤 Copiar GK
+                  </button>
+                ` : ''}
+              </div>
+
+              <div class="flex items-center gap-1 shrink-0">
+                <button onclick="openKitModal('${kit.id}', 'home')" class="px-2.5 py-1 rounded-lg btn-accent text-[11px] font-bold cursor-pointer">
+                  HOME
+                </button>
+                ${kit.away ? `
+                  <button onclick="openKitModal('${kit.id}', 'away')" class="px-2.5 py-1 rounded-lg glass-sub hover:bg-white/15 text-[11px] font-bold text-white cursor-pointer">
+                    AWAY
+                  </button>
+                ` : ''}
+                ${hasGk ? `
+                  <button onclick="openKitModal('${kit.id}', 'gkHome')" class="px-2 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/40 hover:bg-emerald-500/30 text-[11px] font-extrabold text-emerald-300 cursor-pointer" title="Abrir Kits de Goleiro">
+                    GK
+                  </button>
+                ` : ''}
+              </div>
             </div>
           </div>
         `;
@@ -2779,9 +3465,9 @@
       const kit = KITS_DATA.find(k => k.id === kitId);
       if (!kit) return;
       activeModalKitId = kitId;
-      activeModalVariant = (variant === 'away' && kit.away) ? 'away' : 'home';
+      activeModalVariant = kit[variant] ? variant : 'home';
 
-      document.getElementById('modalKitCategory').textContent = kit.category;
+      document.getElementById('modalKitCategory').textContent = `${kit.category}${kitHasGk(kit) ? ' • LINHA + GOLEIRO (GK)' : ''}`;
       document.getElementById('modalKitName').textContent = kit.name;
 
       document.getElementById('modalVariantTabs').innerHTML = `
@@ -2793,8 +3479,26 @@
             AWAY
           </button>
         ` : `
-          <button disabled class="py-2 rounded-lg text-xs font-bold text-white/30 cursor-not-allowed">
-            AWAY (Sem uniforme)
+          <button disabled class="py-2 rounded-lg text-[11px] font-bold text-white/30 cursor-not-allowed">
+            S/ AWAY
+          </button>
+        `}
+        ${kit.gkHome ? `
+          <button onclick="switchModalVariant('gkHome')" class="py-2 rounded-lg text-xs font-extrabold ${activeModalVariant === 'gkHome' ? 'btn-accent' : 'text-emerald-300 hover:bg-white/10'} cursor-pointer">
+            🧤 GK HOME
+          </button>
+        ` : `
+          <button disabled class="py-2 rounded-lg text-[11px] font-bold text-white/30 cursor-not-allowed">
+            S/ GK1
+          </button>
+        `}
+        ${kit.gkAway ? `
+          <button onclick="switchModalVariant('gkAway')" class="py-2 rounded-lg text-xs font-extrabold ${activeModalVariant === 'gkAway' ? 'btn-accent' : 'text-emerald-300 hover:bg-white/10'} cursor-pointer">
+            🧤 GK AWAY
+          </button>
+        ` : `
+          <button disabled class="py-2 rounded-lg text-[11px] font-bold text-white/30 cursor-not-allowed">
+            S/ GK2
           </button>
         `}
       `;
@@ -2802,6 +3506,7 @@
       const currentData = kit[activeModalVariant];
       const missingFlag = isVariantMissingPhoto(kit, activeModalVariant);
       const fullKitCmd = formatKitCommand(kit);
+      const gkPackCmd = formatGkPackCommand(kit);
       const variantCmd = formatSingleVariantCommand(activeModalVariant, currentData);
 
       document.getElementById('modalPreviewBox').innerHTML = `
@@ -2814,7 +3519,7 @@
       `;
 
       document.getElementById('modalIdsContainer').innerHTML = `
-        <div class="flex items-center justify-between bg-black/35 border border-white/10 rounded-xl px-3.5 py-2.5">
+        <div class="flex items-center justify-between bg-black/40 border border-white/10 rounded-xl px-3.5 py-2.5">
           <div>
             <div class="text-[10px] uppercase text-white/55 font-bold">Camisa ID</div>
             <div class="font-mono text-sm text-white">${currentData.shirt}</div>
@@ -2825,7 +3530,7 @@
         </div>
 
         ${currentData.pants ? `
-          <div class="flex items-center justify-between bg-black/35 border border-white/10 rounded-xl px-3.5 py-2.5">
+          <div class="flex items-center justify-between bg-black/40 border border-white/10 rounded-xl px-3.5 py-2.5">
             <div>
               <div class="text-[10px] uppercase text-white/55 font-bold">Short ID</div>
               <div class="font-mono text-sm text-white">${currentData.pants}</div>
@@ -2840,9 +3545,15 @@
           Copiar ${variantCmd}
         </button>
 
-        <button onclick="copyPureText('${fullKitCmd}')" class="w-full py-2.5 rounded-xl glass-sub hover:bg-white/15 text-xs font-mono font-extrabold text-amber-300 cursor-pointer">
-          Copiar Kit Completo (${fullKitCmd})
+        <button onclick="copyPureText('${fullKitCmd}')" class="w-full py-2.5 rounded-xl glass-sub hover:bg-white/15 text-xs font-mono font-extrabold text-amber-300 cursor-pointer truncate px-3">
+          Copiar Linha (${fullKitCmd})
         </button>
+
+        ${gkPackCmd ? `
+          <button onclick="copyPureText('${gkPackCmd}')" class="w-full py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/40 hover:bg-emerald-500/30 text-xs font-mono font-extrabold text-emerald-300 cursor-pointer truncate px-3">
+            🧤 Copiar GK Completo (${gkPackCmd})
+          </button>
+        ` : ''}
       `;
 
       const isFav = favorites.includes(kit.id);
@@ -3236,30 +3947,33 @@
         m.scoreB = '';
         m.penWinner = '';
       });
-      leagueState.knockout.qf = createDefaultLeagueState().knockout.qf;
-      leagueState.knockout.sf = createDefaultLeagueState().knockout.sf;
-      leagueState.knockout.final = createDefaultLeagueState().knockout.final;
 
+      ['qf', 'sf', 'final'].forEach(stage => {
+        leagueState.knockout[stage].forEach(m => {
+          m.teamA = '';
+          m.teamB = '';
+          m.scoreA = '';
+          m.scoreB = '';
+          m.penWinner = '';
+        });
+      });
+
+      syncKnockoutProgression();
       saveLeagueState();
       switchLeagueSubTab('matamata');
-      showToast('Classificados enviados para as Oitavas de Final!');
+      showToast('Classificados enviados para o mata-mata!');
     }
 
-    function getTeamById(teamId) {
-      return leagueState.teams.find(t => t.id === teamId) || null;
-    }
-
-    function getMatchWinnerId(match) {
-      if (!match.teamA && !match.teamB) return '';
+    function getKnockoutMatchWinner(match) {
+      if (!match) return '';
       if (match.teamA && !match.teamB) return match.teamA;
-      if (!match.teamA && match.teamB) return match.teamB;
-
-      const hasA = match.scoreA !== '' && match.scoreA !== null;
-      const hasB = match.scoreB !== '' && match.scoreB !== null;
-      if (!hasA || !hasB) return '';
+      if (match.teamB && !match.teamA) return match.teamB;
+      if (!match.teamA || !match.teamB) return '';
+      if (match.scoreA === '' || match.scoreB === '' || match.scoreA === null || match.scoreB === null) return '';
 
       const sa = Number(match.scoreA);
       const sb = Number(match.scoreB);
+      if (Number.isNaN(sa) || Number.isNaN(sb)) return '';
       if (sa > sb) return match.teamA;
       if (sb > sa) return match.teamB;
       if (match.penWinner === 'A') return match.teamA;
@@ -3267,72 +3981,134 @@
       return '';
     }
 
-    function propagateKnockoutWinners() {
+    function syncKnockoutProgression() {
       const ko = leagueState.knockout;
+
       for (let i = 0; i < 4; i++) {
-        const wA = getMatchWinnerId(ko.r16[i * 2]);
-        const wB = getMatchWinnerId(ko.r16[i * 2 + 1]);
-        if (wA) ko.qf[i].teamA = wA;
-        if (wB) ko.qf[i].teamB = wB;
+        const w1 = getKnockoutMatchWinner(ko.r16[i * 2]);
+        const w2 = getKnockoutMatchWinner(ko.r16[i * 2 + 1]);
+        if (ko.qf[i].teamA !== w1) {
+          ko.qf[i].teamA = w1;
+          ko.qf[i].scoreA = '';
+          ko.qf[i].scoreB = '';
+          ko.qf[i].penWinner = '';
+        }
+        if (ko.qf[i].teamB !== w2) {
+          ko.qf[i].teamB = w2;
+          ko.qf[i].scoreA = '';
+          ko.qf[i].scoreB = '';
+          ko.qf[i].penWinner = '';
+        }
       }
+
       for (let i = 0; i < 2; i++) {
-        const wA = getMatchWinnerId(ko.qf[i * 2]);
-        const wB = getMatchWinnerId(ko.qf[i * 2 + 1]);
-        if (wA) ko.sf[i].teamA = wA;
-        if (wB) ko.sf[i].teamB = wB;
+        const w1 = getKnockoutMatchWinner(ko.qf[i * 2]);
+        const w2 = getKnockoutMatchWinner(ko.qf[i * 2 + 1]);
+        if (ko.sf[i].teamA !== w1) {
+          ko.sf[i].teamA = w1;
+          ko.sf[i].scoreA = '';
+          ko.sf[i].scoreB = '';
+          ko.sf[i].penWinner = '';
+        }
+        if (ko.sf[i].teamB !== w2) {
+          ko.sf[i].teamB = w2;
+          ko.sf[i].scoreA = '';
+          ko.sf[i].scoreB = '';
+          ko.sf[i].penWinner = '';
+        }
       }
-      const fA = getMatchWinnerId(ko.sf[0]);
-      const fB = getMatchWinnerId(ko.sf[1]);
-      if (fA) ko.final[0].teamA = fA;
-      if (fB) ko.final[0].teamB = fB;
+
+      const fw1 = getKnockoutMatchWinner(ko.sf[0]);
+      const fw2 = getKnockoutMatchWinner(ko.sf[1]);
+      if (ko.final[0].teamA !== fw1) {
+        ko.final[0].teamA = fw1;
+        ko.final[0].scoreA = '';
+        ko.final[0].scoreB = '';
+        ko.final[0].penWinner = '';
+      }
+      if (ko.final[0].teamB !== fw2) {
+        ko.final[0].teamB = fw2;
+        ko.final[0].scoreA = '';
+        ko.final[0].scoreB = '';
+        ko.final[0].penWinner = '';
+      }
     }
 
-    function updateKnockoutMatch(stage, idx, field, value) {
+    function updateKnockoutTeam(stage, idx, side, teamId) {
       const m = leagueState.knockout[stage]?.[idx];
       if (!m) return;
-
-      if (field === 'scoreA' || field === 'scoreB') {
-        m[field] = value === '' ? '' : Math.max(0, parseInt(value, 10) || 0);
-        if (m.scoreA !== m.scoreB) m.penWinner = '';
-      } else {
-        m[field] = value;
-      }
-
-      propagateKnockoutWinners();
+      if (side === 'A') m.teamA = teamId;
+      else m.teamB = teamId;
+      m.scoreA = '';
+      m.scoreB = '';
+      m.penWinner = '';
+      syncKnockoutProgression();
       saveLeagueState();
       renderKnockoutStage();
     }
 
-    function advanceKnockoutMatch(stage, idx) {
+    function updateKnockoutScore(stage, idx, side, rawVal) {
       const m = leagueState.knockout[stage]?.[idx];
       if (!m) return;
-      const winId = getMatchWinnerId(m);
-      if (!winId) {
-        showToast('Defina o placar (ou escolha o vencedor nos pênaltis se empatar).');
-        return;
-      }
-      propagateKnockoutWinners();
+      const clean = rawVal === '' ? '' : Math.max(0, parseInt(rawVal, 10) || 0);
+      if (side === 'A') m.scoreA = clean;
+      else m.scoreB = clean;
+      if (m.scoreA !== m.scoreB) m.penWinner = '';
+      syncKnockoutProgression();
       saveLeagueState();
       renderKnockoutStage();
-      const winTeam = getTeamById(winId);
-      showToast(`${winTeam ? winTeam.name : 'Time'} avançou de fase!`);
     }
 
-    function renderMiniCrestForTeam(team) {
-      if (!team || !team.kitId) {
-        return `<span class="w-6 h-6 rounded-lg bg-white/10 text-[10px] font-extrabold flex items-center justify-center text-amber-300 shrink-0">⚽</span>`;
+    function setKnockoutPenWinner(stage, idx, side) {
+      const m = leagueState.knockout[stage]?.[idx];
+      if (!m) return;
+      m.penWinner = side;
+      syncKnockoutProgression();
+      saveLeagueState();
+      renderKnockoutStage();
+    }
+
+    function getLeagueTeamById(id) {
+      return leagueState.teams.find(t => t.id === id) || null;
+    }
+
+    function renderMiniTeamCrest(team) {
+      if (!team) {
+        return `<span class="w-6 h-6 rounded-lg bg-white/10 inline-flex items-center justify-center text-[10px] font-bold text-white/40 shrink-0">?</span>`;
       }
-      const kit = KITS_DATA.find(k => k.id === team.kitId);
-      if (!kit) return '';
-      const [c1, c2] = kit.colors;
-      return `<span class="w-6 h-6 rounded-lg border border-white/25 shrink-0" style="background: linear-gradient(135deg, ${c1} 50%, ${c2} 50%);"></span>`;
+      const kit = team.kitId ? KITS_DATA.find(k => k.id === team.kitId) : null;
+      if (kit) {
+        const [c1, c2] = kit.colors || ['#ef4444', '#111111'];
+        return `<span class="w-6 h-6 rounded-lg border border-white/25 inline-block shrink-0 shadow" style="background: linear-gradient(135deg, ${c1} 52%, ${c2} 52%);"></span>`;
+      }
+      const initials = team.name.slice(0, 2).toUpperCase();
+      return `<span class="w-6 h-6 rounded-lg btn-accent inline-flex items-center justify-center text-[10px] font-extrabold shrink-0">${initials}</span>`;
     }
 
-    function renderTeamsRegistrationStage() {
-      const grid = document.getElementById('leagueTeamsByGroupGrid');
-      if (!grid) return;
+    function renderLeagueAll() {
+      const badge = document.getElementById('leagueTeamsCountBadge');
+      if (badge) badge.textContent = leagueState.teams.length;
 
-      grid.innerHTML = ['A', 'B', 'C', 'D'].map(g => {
+      const summary = document.getElementById('leagueStatusSummary');
+      if (summary) {
+        const totalGroupGames = ['A', 'B', 'C', 'D'].reduce((acc, g) => acc + (leagueState.groupMatches[g]?.length || 0), 0);
+        const playedGroupGames = ['A', 'B', 'C', 'D'].reduce(
+          (acc, g) => acc + (leagueState.groupMatches[g] || []).filter(m => m.scoreA !== '' && m.scoreB !== '').length,
+          0
+        );
+        summary.textContent = `${leagueState.teams.length} times inscritos • ${playedGroupGames}/${totalGroupGames} jogos de grupo finalizados`;
+      }
+
+      renderLeagueTeamsSetup();
+      renderGroupsStage();
+      renderKnockoutStage();
+    }
+
+    function renderLeagueTeamsSetup() {
+      const container = document.getElementById('leagueTeamsByGroupGrid');
+      if (!container) return;
+
+      container.innerHTML = ['A', 'B', 'C', 'D'].map(g => {
         const gTeams = leagueState.teams.filter(t => t.group === g);
         return `
           <div class="glass-card rounded-2xl p-4 space-y-3">
@@ -3340,22 +4116,23 @@
               <span class="font-display font-extrabold text-base text-white">Grupo ${g}</span>
               <span class="text-[11px] font-bold px-2 py-0.5 rounded-full glass-sub accent-2-text">${gTeams.length} times</span>
             </div>
+
             ${gTeams.length === 0 ? `
-              <div class="py-6 text-center text-xs text-white/45">Nenhum time neste grupo.</div>
+              <div class="py-6 text-center text-xs text-white/45">Nenhum time no Grupo ${g}</div>
             ` : `
               <div class="space-y-2">
-                ${gTeams.map((t, i) => `
+                ${gTeams.map((t, idx) => `
                   <div class="flex items-center justify-between gap-2 bg-black/35 border border-white/10 rounded-xl px-2.5 py-2">
                     <div class="flex items-center gap-2 min-w-0">
-                      <span class="text-[10px] font-bold text-white/45">${i + 1}.</span>
-                      ${renderMiniCrestForTeam(t)}
+                      <span class="text-[10px] font-mono text-white/45 w-3">${idx + 1}.</span>
+                      ${renderMiniTeamCrest(t)}
                       <span class="text-xs font-bold text-white truncate">${t.name}</span>
                     </div>
                     <div class="flex items-center gap-1 shrink-0">
-                      <select onchange="changeLeagueTeamGroup('${t.id}', this.value)" class="bg-black/50 border border-white/15 rounded-md text-[10px] text-white px-1 py-0.5 cursor-pointer" title="Mover de grupo">
+                      <select onchange="changeLeagueTeamGroup('${t.id}', this.value)" class="bg-white/10 text-[10px] font-bold text-white rounded-md px-1.5 py-1 border border-white/10 cursor-pointer" title="Mover de grupo">
                         ${['A', 'B', 'C', 'D'].map(opt => `<option value="${opt}" ${opt === g ? 'selected' : ''}>${opt}</option>`).join('')}
                       </select>
-                      <button onclick="removeLeagueTeam('${t.id}')" class="text-xs text-rose-400 hover:text-rose-300 px-1 cursor-pointer" title="Remover">✕</button>
+                      <button onclick="removeLeagueTeam('${t.id}')" class="px-1.5 py-1 rounded-md bg-rose-500/20 hover:bg-rose-500/35 text-[10px] font-bold text-rose-300 cursor-pointer" title="Remover">✕</button>
                     </div>
                   </div>
                 `).join('')}
@@ -3376,48 +4153,49 @@
 
         return `
           <div class="glass-card rounded-3xl p-4 sm:p-5 space-y-4">
-            <div class="flex items-center justify-between">
-              <h3 class="font-display font-extrabold text-xl text-white">Grupo ${g}</h3>
-              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full glass-sub accent-2-text">${standings.length} times • ${matches.length} jogos</span>
+            <div class="flex items-center justify-between border-b border-white/10 pb-2.5">
+              <div class="flex items-center gap-2">
+                <span class="w-8 h-8 rounded-xl btn-accent flex items-center justify-center font-display font-extrabold text-sm">${g}</span>
+                <h3 class="font-display font-extrabold text-lg text-white">Grupo ${g}</h3>
+              </div>
+              <span class="text-[11px] text-white/60 font-semibold">Top 2 classificam direto</span>
             </div>
 
             <!-- Tabela de Classificação -->
-            <div class="overflow-x-auto rounded-2xl border border-white/10 bg-black/35">
+            <div class="overflow-x-auto">
               <table class="w-full text-left text-xs">
-                <thead class="bg-white/5 text-[10px] uppercase text-white/60">
-                  <tr>
-                    <th class="py-2 px-2.5">#</th>
-                    <th class="py-2 px-2">Time</th>
-                    <th class="py-2 px-1.5 text-center">P</th>
+                <thead>
+                  <tr class="text-[10px] uppercase tracking-wider text-white/55 border-b border-white/10">
+                    <th class="py-2 pr-2">#</th>
+                    <th class="py-2 pr-2">Time</th>
+                    <th class="py-2 px-1.5 text-center font-extrabold text-white">P</th>
                     <th class="py-2 px-1.5 text-center">J</th>
                     <th class="py-2 px-1.5 text-center">V</th>
                     <th class="py-2 px-1.5 text-center">E</th>
                     <th class="py-2 px-1.5 text-center">D</th>
-                    <th class="py-2 px-1.5 text-center">GP</th>
-                    <th class="py-2 px-1.5 text-center">GC</th>
-                    <th class="py-2 px-2 text-center">SG</th>
+                    <th class="py-2 pl-1.5 text-center">SG</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-white/10">
                   ${standings.length === 0 ? `
-                    <tr><td colspan="10" class="py-4 text-center text-white/45">Adicione times ao Grupo ${g}.</td></tr>
-                  ` : standings.map((r, idx) => {
-                    const qualified = idx < 2;
+                    <tr><td colspan="8" class="py-4 text-center text-white/45">Sem times neste grupo.</td></tr>
+                  ` : standings.map((row, pos) => {
+                    const isQualifying = pos < 2;
                     return `
-                      <tr class="${qualified ? 'bg-emerald-500/10' : ''}">
-                        <td class="py-2 px-2.5 font-extrabold ${qualified ? 'text-emerald-300' : 'text-white/55'}">${idx + 1}º</td>
-                        <td class="py-2 px-2 font-bold text-white flex items-center gap-1.5">
-                          ${renderMiniCrestForTeam(r.team)}
-                          <span class="truncate max-w-[130px]">${r.team.name}</span>
+                      <tr class="${isQualifying ? 'bg-emerald-500/10' : ''}">
+                        <td class="py-2 pr-2 font-mono font-bold ${isQualifying ? 'text-emerald-300' : 'text-white/50'}">${pos + 1}º</td>
+                        <td class="py-2 pr-2">
+                          <div class="flex items-center gap-2 min-w-0">
+                            ${renderMiniTeamCrest(row.team)}
+                            <span class="font-bold text-white truncate max-w-[140px]">${row.team.name}</span>
+                          </div>
                         </td>
-                        <td class="py-2 px-1.5 text-center font-extrabold text-amber-300">${r.pts}</td>
-                        <td class="py-2 px-1.5 text-center text-white/80">${r.j}</td>
-                        <td class="py-2 px-1.5 text-center text-white/80">${r.v}</td>
-                        <td class="py-2 px-1.5 text-center text-white/80">${r.e}</td>
-                        <td class="py-2 px-1.5 text-center text-white/80">${r.d}</td>
-                        <td class="py-2 px-1.5 text-center text-white/70">${r.gp}</td>
-                        <td class="py-2 px-1.5 text-center text-white/70">${r.gc}</td>
-                        <td class="py-2 px-2 text-center font-bold ${r.sg > 0 ? 'text-emerald-300' : r.sg < 0 ? 'text-rose-300' : 'text-white/70'}">${r.sg > 0 ? '+' + r.sg : r.sg}</td>
+                        <td class="py-2 px-1.5 text-center font-extrabold text-amber-300">${row.pts}</td>
+                        <td class="py-2 px-1.5 text-center text-white/80">${row.j}</td>
+                        <td class="py-2 px-1.5 text-center text-emerald-300">${row.v}</td>
+                        <td class="py-2 px-1.5 text-center text-white/75">${row.e}</td>
+                        <td class="py-2 px-1.5 text-center text-rose-300">${row.d}</td>
+                        <td class="py-2 pl-1.5 text-center font-mono text-white/85">${row.sg > 0 ? '+' + row.sg : row.sg}</td>
                       </tr>
                     `;
                   }).join('')}
@@ -3425,30 +4203,31 @@
               </table>
             </div>
 
-            <!-- Confrontos do Grupo -->
-            <div class="space-y-2">
-              <div class="text-[11px] uppercase tracking-wider font-bold text-white/60">Confrontos do Grupo ${g}</div>
+            <!-- Jogos do Grupo -->
+            <div class="space-y-2 pt-1">
+              <div class="text-[11px] uppercase tracking-wider font-bold text-white/60">Partidas do Grupo ${g}</div>
               ${matches.length === 0 ? `
-                <div class="text-xs text-white/45">Adicione ao menos 2 times neste grupo para gerar os confrontos.</div>
+                <div class="text-xs text-white/45 bg-black/25 rounded-xl p-3 text-center">Adicione pelo menos 2 times no Grupo ${g} para gerar os confrontos.</div>
               ` : matches.map(m => {
-                const tA = getTeamById(m.teamA);
-                const tB = getTeamById(m.teamB);
+                const tA = getLeagueTeamById(m.teamA);
+                const tB = getLeagueTeamById(m.teamB);
+                if (!tA || !tB) return '';
                 return `
                   <div class="flex items-center justify-between gap-2 bg-black/35 border border-white/10 rounded-xl px-3 py-2 text-xs">
                     <div class="flex items-center gap-1.5 flex-1 min-w-0 justify-end text-right">
-                      <span class="font-bold text-white truncate">${tA ? tA.name : 'Time A'}</span>
-                      ${renderMiniCrestForTeam(tA)}
+                      <span class="font-bold text-white truncate">${tA.name}</span>
+                      ${renderMiniTeamCrest(tA)}
                     </div>
 
                     <div class="flex items-center gap-1 shrink-0">
-                      <input type="number" min="0" value="${m.scoreA}" onchange="updateGroupMatchScore('${g}', '${m.id}', 'A', this.value)" class="w-11 py-1 text-center rounded-lg bg-white/10 border border-white/15 font-extrabold text-white focus:outline-none focus:border-amber-400" placeholder="-" />
-                      <span class="text-white/50 font-bold">x</span>
-                      <input type="number" min="0" value="${m.scoreB}" onchange="updateGroupMatchScore('${g}', '${m.id}', 'B', this.value)" class="w-11 py-1 text-center rounded-lg bg-white/10 border border-white/15 font-extrabold text-white focus:outline-none focus:border-amber-400" placeholder="-" />
+                      <input type="number" min="0" value="${m.scoreA}" onchange="updateGroupMatchScore('${g}', '${m.id}', 'A', this.value)" placeholder="-" class="w-10 py-1 text-center rounded-lg bg-white/10 border border-white/15 font-mono font-extrabold text-white focus:outline-none focus:border-amber-400" />
+                      <span class="text-white/45 font-bold">x</span>
+                      <input type="number" min="0" value="${m.scoreB}" onchange="updateGroupMatchScore('${g}', '${m.id}', 'B', this.value)" placeholder="-" class="w-10 py-1 text-center rounded-lg bg-white/10 border border-white/15 font-mono font-extrabold text-white focus:outline-none focus:border-amber-400" />
                     </div>
 
                     <div class="flex items-center gap-1.5 flex-1 min-w-0">
-                      ${renderMiniCrestForTeam(tB)}
-                      <span class="font-bold text-white truncate">${tB ? tB.name : 'Time B'}</span>
+                      ${renderMiniTeamCrest(tB)}
+                      <span class="font-bold text-white truncate">${tB.name}</span>
                     </div>
                   </div>
                 `;
@@ -3459,53 +4238,57 @@
       }).join('');
     }
 
-    function renderBracketCard(stage, idx, match) {
-      const winnerId = getMatchWinnerId(match);
-      const isTieWithScores =
-        match.teamA && match.teamB &&
-        match.scoreA !== '' && match.scoreB !== '' &&
-        Number(match.scoreA) === Number(match.scoreB);
+    function renderKnockoutMatchCard(stage, idx, match) {
+      const tA = getLeagueTeamById(match.teamA);
+      const tB = getLeagueTeamById(match.teamB);
+      const winnerId = getKnockoutMatchWinner(match);
+      const isDrawWithScores = match.teamA && match.teamB && match.scoreA !== '' && match.scoreB !== '' && Number(match.scoreA) === Number(match.scoreB);
 
-      const teamOptions = (selectedId) =>
-        `<option value="">-- Selecionar time --</option>` +
-        leagueState.teams.map(t => `<option value="${t.id}" ${t.id === selectedId ? 'selected' : ''}>${t.name}</option>`).join('');
+      const teamOptionsHtml = (selectedId) => {
+        return `<option value="">-- A definir --</option>` +
+          leagueState.teams.map(t => `<option value="${t.id}" ${t.id === selectedId ? 'selected' : ''}>${t.name} (Grp ${t.group})</option>`).join('');
+      };
+
+      const isFinal = stage === 'final';
 
       return `
-        <div class="glass-card rounded-2xl p-3.5 space-y-2.5 ${stage === 'final' ? 'border-amber-400/50' : ''}">
-          <div class="flex items-center justify-between text-[10px] uppercase tracking-wider font-extrabold text-white/55">
+        <div class="glass-card rounded-2xl p-3.5 space-y-2.5 ${isFinal ? 'border border-amber-400/50 shadow-xl' : ''}">
+          <div class="flex items-center justify-between text-[10px] uppercase tracking-wider font-bold text-white/55">
             <span>${match.label}</span>
-            ${winnerId ? `<span class="text-emerald-300">✓ Definido</span>` : `<span>Em aberto</span>`}
+            ${winnerId ? `<span class="text-emerald-300">Avança: ${getLeagueTeamById(winnerId)?.name || ''}</span>` : ''}
           </div>
 
           <!-- Time A -->
-          <div class="flex items-center gap-1.5 ${winnerId && winnerId === match.teamA ? 'bg-emerald-500/15 border border-emerald-400/40 rounded-xl p-1' : ''}">
-            <select onchange="updateKnockoutMatch('${stage}', ${idx}, 'teamA', this.value)" class="flex-1 min-w-0 px-2 py-1.5 rounded-lg bg-black/45 border border-white/15 text-xs font-bold text-white focus:outline-none">
-              ${teamOptions(match.teamA)}
-            </select>
-            <input type="number" min="0" value="${match.scoreA}" onchange="updateKnockoutMatch('${stage}', ${idx}, 'scoreA', this.value)" class="w-11 py-1.5 text-center rounded-lg bg-white/10 border border-white/15 text-xs font-extrabold text-white focus:outline-none" placeholder="-" />
+          <div class="flex items-center justify-between gap-2 rounded-xl px-2.5 py-1.5 border ${winnerId && winnerId === match.teamA ? 'bg-emerald-500/15 border-emerald-400/45' : 'bg-black/35 border-white/10'}">
+            <div class="flex items-center gap-2 flex-1 min-w-0">
+              ${renderMiniTeamCrest(tA)}
+              <select onchange="updateKnockoutTeam('${stage}', ${idx}, 'A', this.value)" class="w-full bg-transparent text-xs font-bold text-white focus:outline-none truncate cursor-pointer">
+                ${teamOptionsHtml(match.teamA)}
+              </select>
+            </div>
+            <input type="number" min="0" value="${match.scoreA}" onchange="updateKnockoutScore('${stage}', ${idx}, 'A', this.value)" placeholder="-" class="w-10 py-1 text-center rounded-lg bg-white/10 border border-white/15 font-mono text-xs font-extrabold text-white focus:outline-none focus:border-amber-400 shrink-0" />
           </div>
 
           <!-- Time B -->
-          <div class="flex items-center gap-1.5 ${winnerId && winnerId === match.teamB ? 'bg-emerald-500/15 border border-emerald-400/40 rounded-xl p-1' : ''}">
-            <select onchange="updateKnockoutMatch('${stage}', ${idx}, 'teamB', this.value)" class="flex-1 min-w-0 px-2 py-1.5 rounded-lg bg-black/45 border border-white/15 text-xs font-bold text-white focus:outline-none">
-              ${teamOptions(match.teamB)}
-            </select>
-            <input type="number" min="0" value="${match.scoreB}" onchange="updateKnockoutMatch('${stage}', ${idx}, 'scoreB', this.value)" class="w-11 py-1.5 text-center rounded-lg bg-white/10 border border-white/15 text-xs font-extrabold text-white focus:outline-none" placeholder="-" />
+          <div class="flex items-center justify-between gap-2 rounded-xl px-2.5 py-1.5 border ${winnerId && winnerId === match.teamB ? 'bg-emerald-500/15 border-emerald-400/45' : 'bg-black/35 border-white/10'}">
+            <div class="flex items-center gap-2 flex-1 min-w-0">
+              ${renderMiniTeamCrest(tB)}
+              <select onchange="updateKnockoutTeam('${stage}', ${idx}, 'B', this.value)" class="w-full bg-transparent text-xs font-bold text-white focus:outline-none truncate cursor-pointer">
+                ${teamOptionsHtml(match.teamB)}
+              </select>
+            </div>
+            <input type="number" min="0" value="${match.scoreB}" onchange="updateKnockoutScore('${stage}', ${idx}, 'B', this.value)" placeholder="-" class="w-10 py-1 text-center rounded-lg bg-white/10 border border-white/15 font-mono text-xs font-extrabold text-white focus:outline-none focus:border-amber-400 shrink-0" />
           </div>
 
-          ${isTieWithScores ? `
-            <div class="flex items-center justify-between gap-1 bg-amber-500/15 border border-amber-400/35 rounded-xl px-2 py-1.5 text-[10px]">
-              <span class="font-bold text-amber-300">Pênaltis:</span>
+          ${isDrawWithScores ? `
+            <div class="flex items-center justify-between gap-1.5 pt-1 text-[11px]">
+              <span class="text-amber-300 font-bold">Empate! Pênaltis:</span>
               <div class="flex items-center gap-1">
-                <button onclick="updateKnockoutMatch('${stage}', ${idx}, 'penWinner', 'A')" class="px-2 py-0.5 rounded ${match.penWinner === 'A' ? 'btn-accent font-extrabold' : 'bg-white/10 text-white'} cursor-pointer">Time 1</button>
-                <button onclick="updateKnockoutMatch('${stage}', ${idx}, 'penWinner', 'B')" class="px-2 py-0.5 rounded ${match.penWinner === 'B' ? 'btn-accent font-extrabold' : 'bg-white/10 text-white'} cursor-pointer">Time 2</button>
+                <button onclick="setKnockoutPenWinner('${stage}', ${idx}, 'A')" class="px-2 py-0.5 rounded-md font-bold cursor-pointer ${match.penWinner === 'A' ? 'btn-accent' : 'glass-sub text-white/80'}">${tA?.name.slice(0, 10) || 'A'}</button>
+                <button onclick="setKnockoutPenWinner('${stage}', ${idx}, 'B')" class="px-2 py-0.5 rounded-md font-bold cursor-pointer ${match.penWinner === 'B' ? 'btn-accent' : 'glass-sub text-white/80'}">${tB?.name.slice(0, 10) || 'B'}</button>
               </div>
             </div>
           ` : ''}
-
-          <button onclick="advanceKnockoutMatch('${stage}', ${idx})" class="w-full py-1.5 rounded-xl glass-sub hover:bg-white/15 text-[11px] font-extrabold text-amber-300 cursor-pointer">
-            ${stage === 'final' ? '🏆 Coroar Campeão' : 'Avançar Vencedor →'}
-          </button>
         </div>
       `;
     }
@@ -3515,45 +4298,32 @@
       const colR16 = document.getElementById('bracketColRound16');
       const colQf = document.getElementById('bracketColQuarters');
       const colSf = document.getElementById('bracketColSemis');
-      const colFn = document.getElementById('bracketColFinal');
-      if (!colR16 || !colQf || !colSf || !colFn) return;
+      const colFinal = document.getElementById('bracketColFinal');
+      if (!colR16 || !colQf || !colSf || !colFinal) return;
 
-      colR16.innerHTML = ko.r16.map((m, i) => renderBracketCard('r16', i, m)).join('');
-      colQf.innerHTML = ko.qf.map((m, i) => renderBracketCard('qf', i, m)).join('');
-      colSf.innerHTML = ko.sf.map((m, i) => renderBracketCard('sf', i, m)).join('');
-      colFn.innerHTML = ko.final.map((m, i) => renderBracketCard('final', i, m)).join('');
+      colR16.innerHTML = ko.r16.map((m, i) => renderKnockoutMatchCard('r16', i, m)).join('');
+      colQf.innerHTML = ko.qf.map((m, i) => renderKnockoutMatchCard('qf', i, m)).join('');
+      colSf.innerHTML = ko.sf.map((m, i) => renderKnockoutMatchCard('sf', i, m)).join('');
+      colFinal.innerHTML = ko.final.map((m, i) => renderKnockoutMatchCard('final', i, m)).join('');
 
-      const finalMatch = ko.final[0];
-      const champId = finalMatch ? getMatchWinnerId(finalMatch) : '';
-      const champTeam = champId ? getTeamById(champId) : null;
-      const champTitle = document.getElementById('leagueChampionName');
-      const champSub = document.getElementById('leagueChampionSub');
-      if (champTitle && champSub) {
-        if (champTeam) {
-          champTitle.textContent = champTeam.name;
-          champSub.textContent = `Grande Campeão da [ITK] International Top Kickers League! (${finalMatch.scoreA} x ${finalMatch.scoreB})`;
+      const championId = getKnockoutMatchWinner(ko.final[0]);
+      const champion = getLeagueTeamById(championId);
+      const champNameEl = document.getElementById('leagueChampionName');
+      const champSubEl = document.getElementById('leagueChampionSub');
+      if (champNameEl && champSubEl) {
+        if (champion) {
+          champNameEl.textContent = `🏆 ${champion.name} — CAMPEÃO DA ITK!`;
+          champSubEl.textContent = 'Na ITK nada é IMPOSSÍVEL! Parabéns ao grande campeão da [ITK] International Top Kickers League.';
         } else {
-          champTitle.textContent = 'Aguardando Grande Final...';
-          champSub.textContent = 'Preencha os confrontos das Oitavas, Quartas, Semifinal e Final abaixo.';
+          champNameEl.textContent = 'Aguardando Grande Final...';
+          champSubEl.textContent = 'Preencha os confrontos das Oitavas, Quartas, Semifinal e Final abaixo.';
         }
       }
     }
 
-    function renderLeagueAll() {
-      const countBadge = document.getElementById('leagueTeamsCountBadge');
-      const summaryEl = document.getElementById('leagueStatusSummary');
-      if (countBadge) countBadge.textContent = leagueState.teams.length;
-      if (summaryEl) {
-        summaryEl.textContent = `${leagueState.teams.length} times inscritos • Grupos A, B, C e D + Mata-Mata completo`;
-      }
-      renderTeamsRegistrationStage();
-      renderGroupsStage();
-      renderKnockoutStage();
-    }
-
     function copyLeagueSummaryWhatsApp() {
       const lines = [
-        '🏆 *[ITK] INTERNATIONAL TOP KICKERS LEAGUE*',
+        '🏆 *[ITK] International Top Kickers League*',
         '_Na ITK nada é IMPOSSÍVEL!_',
         ''
       ];
@@ -3563,49 +4333,33 @@
         if (st.length > 0) {
           lines.push(`*GRUPO ${g}*`);
           st.forEach((r, i) => {
-            lines.push(`${i + 1}º ${r.team.name} — ${r.pts} pts (${r.j}J | SG ${r.sg >= 0 ? '+' + r.sg : r.sg})`);
+            lines.push(`${i + 1}º ${r.team.name} — ${r.pts} pts (${r.j}J, SG ${r.sg >= 0 ? '+' + r.sg : r.sg})`);
           });
           lines.push('');
         }
       });
 
-      const formatKoStage = (title, list) => {
-        const active = list.filter(m => m.teamA || m.teamB);
-        if (active.length === 0) return;
-        lines.push(`*${title}*`);
-        active.forEach(m => {
-          const a = getTeamById(m.teamA)?.name || 'A definir';
-          const b = getTeamById(m.teamB)?.name || 'A definir';
-          const sc = (m.scoreA !== '' && m.scoreB !== '') ? `${m.scoreA} x ${m.scoreB}` : 'vs';
-          lines.push(`• ${a} ${sc} ${b}`);
-        });
+      const championId = getKnockoutMatchWinner(leagueState.knockout.final[0]);
+      const champion = getLeagueTeamById(championId);
+      if (champion) {
+        lines.push(`👑 *CAMPEÃO:* ${champion.name}`);
         lines.push('');
-      };
-
-      formatKoStage('OITAVAS DE FINAL', leagueState.knockout.r16);
-      formatKoStage('QUARTAS DE FINAL', leagueState.knockout.qf);
-      formatKoStage('SEMIFINAL', leagueState.knockout.sf);
-      formatKoStage('GRANDE FINAL', leagueState.knockout.final);
-
-      const champId = getMatchWinnerId(leagueState.knockout.final[0]);
-      if (champId) {
-        lines.push(`👑 *CAMPEÃO ITK:* ${getTeamById(champId)?.name}`);
       }
 
+      lines.push('🔗 Hub Oficial: https://theoconde.github.io/ITK-kits/');
       copyPureText(lines.join('\n'));
     }
 
-    window.addEventListener('DOMContentLoaded', () => {
-      mountCrestSlots();
-      loadState();
-      updateLeagueLockBadge();
-      renderAllSections();
-      initLeagueManager();
-      initLeagueCanvas();
-      initKitMixer();
-      spinRoulette();
-      setupQuizRound();
-    });
+    // Inicialização completa
+    mountCrestSlots();
+    startTelemetryClock();
+    loadState();
+    updateLeagueLockBadge();
+    renderAllSections();
+    initKitMixer();
+    initLeagueManager();
+    setupQuizRound();
+    initLeagueCanvas();
   </script>
 </body>
 </html>
