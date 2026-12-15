@@ -5,115 +5,132 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>🎅🏻🎄𝒘𝒇𝒄+| 𝑭𝑬𝑫𝑬𝑹𝑨𝑻𝑰𝑶𝑵 𝑳𝑬𝑨𝑮𝑲𝑬+| 𝑾𝑪𝑻𝑴 / 𝑆¹²🌍🇧🇷🎁</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700;800&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-main: #0f172a;
-      --bg-card: rgba(30, 41, 59, 0.88);
-      --bg-header: linear-gradient(135deg, #7f1d1d 0%, #14532d 50%, #7f1d1d 100%);
+      --bg-main: #090d16;
+      --bg-card: rgba(15, 23, 42, 0.85);
+      --bg-header: linear-gradient(135deg, #7f1d1d 0%, #064e3b 50%, #7f1d1d 100%);
       --accent: #ef4444;
+      --accent-glow: rgba(239, 68, 68, 0.45);
       --accent-secondary: #22c55e;
       --gold: #fbbf24;
       --text-main: #f8fafc;
-      --text-muted: #cbd5e1;
       --border-color: rgba(251, 191, 36, 0.35);
+      --grid-color: rgba(251, 191, 36, 0.06);
     }
 
-    /* TEMA 1: NATALINO (Padrão) */
+    /* TEMA 1: NATALINO TECH */
     body[data-theme="natal"] {
-      --bg-main: #18090c;
-      --bg-card: rgba(45, 14, 20, 0.9);
-      --bg-header: linear-gradient(135deg, #991b1b 0%, #166534 50%, #7f1d1d 100%);
+      --bg-main: #120609;
+      --bg-card: rgba(34, 11, 17, 0.88);
+      --bg-header: linear-gradient(135deg, #991b1b 0%, #065f46 50%, #7f1d1d 100%);
       --accent: #ef4444;
+      --accent-glow: rgba(239, 68, 68, 0.5);
       --accent-secondary: #22c55e;
       --gold: #fbbf24;
       --text-main: #fffbeb;
-      --text-muted: #fde68a;
       --border-color: rgba(251, 191, 36, 0.45);
+      --grid-color: rgba(251, 191, 36, 0.06);
     }
 
-    /* TEMA 2: VERÃO */
+    /* TEMA 2: VERÃO CYBER */
     body[data-theme="verao"] {
-      --bg-main: #082f49;
-      --bg-card: rgba(12, 74, 110, 0.9);
+      --bg-main: #041e30;
+      --bg-card: rgba(8, 51, 78, 0.88);
       --bg-header: linear-gradient(135deg, #f59e0b 0%, #0284c7 55%, #06b6d4 100%);
       --accent: #f97316;
+      --accent-glow: rgba(249, 115, 22, 0.5);
       --accent-secondary: #38bdf8;
       --gold: #fde047;
       --text-main: #ffffff;
-      --text-muted: #bae6fd;
-      --border-color: rgba(253, 224, 71, 0.5);
+      --border-color: rgba(56, 189, 248, 0.45);
+      --grid-color: rgba(56, 189, 248, 0.07);
     }
 
-    /* TEMA 3: NOITE / NEON */
+    /* TEMA 3: NOITE NEON */
     body[data-theme="neon"] {
-      --bg-main: #05050a;
-      --bg-card: rgba(17, 17, 34, 0.94);
-      --bg-header: linear-gradient(135deg, #1e1b4b 0%, #090d16 50%, #311042 100%);
+      --bg-main: #03040a;
+      --bg-card: rgba(12, 14, 28, 0.92);
+      --bg-header: linear-gradient(135deg, #1e1b4b 0%, #090d16 50%, #3b0764 100%);
       --accent: #00f5d4;
+      --accent-glow: rgba(0, 245, 212, 0.5);
       --accent-secondary: #a855f7;
       --gold: #f43f5e;
       --text-main: #f8fafc;
-      --text-muted: #94a3b8;
       --border-color: rgba(0, 245, 212, 0.45);
+      --grid-color: rgba(0, 245, 212, 0.07);
     }
 
     /* TEMA 4: COPA OURO */
     body[data-theme="copa"] {
-      --bg-main: #09090b;
-      --bg-card: rgba(24, 24, 27, 0.92);
+      --bg-main: #08080a;
+      --bg-card: rgba(20, 20, 24, 0.92);
       --bg-header: linear-gradient(135deg, #18181b 0%, #b45309 50%, #18181b 100%);
       --accent: #eab308;
+      --accent-glow: rgba(234, 179, 8, 0.5);
       --accent-secondary: #f59e0b;
       --gold: #fef08a;
       --text-main: #ffffff;
-      --text-muted: #d4d4d8;
       --border-color: rgba(234, 179, 8, 0.55);
+      --grid-color: rgba(234, 179, 8, 0.06);
     }
 
-    /* TEMA 5: GRAMADO CLÁSSICO */
+    /* TEMA 5: GRAMADO FUTURISTA */
     body[data-theme="gramado"] {
-      --bg-main: #052e16;
-      --bg-card: rgba(6, 78, 59, 0.9);
+      --bg-main: #031f10;
+      --bg-card: rgba(5, 58, 43, 0.88);
       --bg-header: linear-gradient(135deg, #15803d 0%, #065f46 50%, #14532d 100%);
       --accent: #4ade80;
+      --accent-glow: rgba(74, 222, 128, 0.45);
       --accent-secondary: #ffffff;
       --gold: #facc15;
       --text-main: #f0fdf4;
-      --text-muted: #bbf7d0;
       --border-color: rgba(74, 222, 128, 0.45);
+      --grid-color: rgba(74, 222, 128, 0.06);
     }
 
     body {
       font-family: 'Inter', sans-serif;
       background-color: var(--bg-main);
+      background-image:
+        linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+      background-size: 36px 36px;
       color: var(--text-main);
       transition: background-color 0.35s ease, color 0.35s ease;
       min-height: 100vh;
       overflow-x: hidden;
     }
 
+    .font-tech { font-family: 'Orbitron', sans-serif; }
+    .font-code { font-family: 'JetBrains Mono', monospace; }
+
     .league-header {
       background: var(--bg-header);
       border-bottom: 2px solid var(--border-color);
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.55);
       transition: background 0.4s ease;
     }
 
     .themed-card {
       background: var(--bg-card);
       border: 1px solid var(--border-color);
-      backdrop-filter: blur(10px);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
       transition: all 0.25s ease;
     }
 
     .themed-card:hover {
       border-color: var(--gold);
+      box-shadow: 0 0 22px var(--accent-glow);
     }
 
     .btn-accent {
       background-color: var(--accent);
       color: #fff;
       font-weight: 800;
+      box-shadow: 0 4px 18px var(--accent-glow);
       transition: filter 0.2s ease, transform 0.15s ease;
     }
     body[data-theme="neon"] .btn-accent,
@@ -121,14 +138,10 @@
     body[data-theme="copa"] .btn-accent {
       color: #05050a;
     }
-    .btn-accent:hover {
-      filter: brightness(1.12);
-    }
-    .btn-accent:active {
-      transform: scale(0.97);
-    }
+    .btn-accent:hover { filter: brightness(1.12); }
+    .btn-accent:active { transform: scale(0.97); }
 
-    /* Efeito Neve sutil apenas no tema natalino */
+    /* Neve sutil no tema natalino */
     .snow-container {
       pointer-events: none;
       position: fixed;
@@ -137,42 +150,28 @@
       overflow: hidden;
       display: none;
     }
-    body[data-theme="natal"] .snow-container {
-      display: block;
-    }
+    body[data-theme="natal"] .snow-container { display: block; }
     .snowflake {
       position: absolute;
       top: -10px;
-      color: rgba(255, 255, 255, 0.5);
+      color: rgba(255, 255, 255, 0.45);
       user-select: none;
       animation: fall linear infinite;
     }
     @keyframes fall {
-      to {
-        transform: translateY(105vh) rotate(360deg);
-      }
+      to { transform: translateY(105vh) rotate(360deg); }
     }
 
-    /* Boneco estilo Roblox apenas roupa */
+    /* Manequim estilo Roblox (somente roupa) */
     .roblox-rig {
-      filter: drop-shadow(0 8px 12px rgba(0,0,0,0.45));
+      filter: drop-shadow(0 8px 14px rgba(0,0,0,0.5));
       transition: transform 0.3s ease;
     }
-    .themed-card:hover .roblox-rig {
-      transform: scale(1.06);
-    }
+    .themed-card:hover .roblox-rig { transform: scale(1.06); }
 
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: rgba(0, 0, 0, 0.25);
-    }
-    ::-webkit-scrollbar-thumb {
-      background: var(--accent);
-      border-radius: 9999px;
-    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.35); }
+    ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 9999px; }
   </style>
 </head>
 <body data-theme="natal">
@@ -180,53 +179,54 @@
   <!-- Flocos de Neve (Ativo no Tema Natalino) -->
   <div class="snow-container" id="snowContainer"></div>
 
-  <!-- Toast / Notificação Flutuante -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl shadow-2xl border border-amber-400/50 bg-slate-900/95 text-white font-semibold text-sm transition-all">
-    <span id="toastIcon">✅</span>
+  <!-- Notificação Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl shadow-2xl border border-amber-400/60 bg-slate-950/95 text-white font-semibold text-sm">
+    <span id="toastIcon">⚡</span>
     <span id="toastMsg">Ação concluída!</span>
   </div>
 
-  <!-- Modal de Acesso Rápido ADM (PIN 280515) -->
-  <div id="admLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
-    <div class="themed-card rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl border-2 border-amber-400/60">
-      <div class="w-14 h-14 rounded-2xl bg-amber-400/20 border border-amber-400/50 flex items-center justify-center text-3xl mx-auto mb-3">
-        🛡️
+  <!-- Modal Exclusivo de Acesso ADM (PIN 280515) -->
+  <div id="admLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
+    <div class="themed-card rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl border-2 border-amber-400">
+      <div class="w-16 h-16 rounded-2xl bg-amber-400/20 border border-amber-400 flex items-center justify-center text-3xl mx-auto mb-3 shadow-lg shadow-amber-400/20">
+        ⚡
       </div>
-      <h3 class="text-xl font-black">Painel Exclusivo do ADM</h3>
-      <p class="text-xs opacity-80 mt-1">
-        Digite o PIN oficial para liberar a caixa privada de pedidos de Owner e o Chaveamento S¹².
+      <h3 class="text-xl font-tech font-black tracking-wide text-amber-300">ACESSO EXCLUSIVO ADM</h3>
+      <p class="text-xs opacity-80 mt-1.5">
+        Insira o PIN mestre da <strong>WFC+ S¹²</strong> para ativar o Painel ADM, abrir Campeonatos, aprovar Owners e editar o Chaveamento.
       </p>
       <form onsubmit="verifyGlobalAdminPin(event)" class="mt-5 space-y-3">
-        <input type="password" id="globalAdmPinInput" maxlength="6" inputmode="numeric" placeholder="••••••" class="w-full text-center tracking-[0.5em] text-2xl font-black py-3 px-4 rounded-2xl bg-slate-950 border border-white/25 text-amber-400 focus:outline-none focus:border-amber-400">
-        <p id="globalAdmPinError" class="text-xs font-bold text-red-400 hidden">❌ PIN incorreto!</p>
+        <input type="password" id="globalAdmPinInput" maxlength="6" inputmode="numeric" placeholder="••••••" class="w-full text-center tracking-[0.5em] text-2xl font-code font-black py-3 px-4 rounded-2xl bg-slate-950 border border-amber-400/50 text-amber-400 focus:outline-none focus:border-amber-300">
+        <p id="globalAdmPinError" class="text-xs font-bold text-red-400 hidden">❌ PIN inválido! Acesso negado.</p>
         <div class="flex gap-2 pt-1">
           <button type="button" onclick="closeAdmModal()" class="flex-1 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold">Cancelar</button>
-          <button type="submit" class="flex-1 py-3 rounded-xl btn-accent text-xs uppercase tracking-wider">🔓 Entrar ADM</button>
+          <button type="submit" class="flex-1 py-3 rounded-xl btn-accent text-xs uppercase tracking-wider">🔓 Desbloquear</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Barra Superior: Seletor de Temas, Status Online, Modo ADM e WhatsApp -->
-  <div class="bg-black/50 border-b border-white/10 px-4 py-2.5 sticky top-0 z-30 backdrop-blur-md">
+  <!-- Barra Superior Tecnológica: Temas + Telemetria ADM Online + WhatsApp -->
+  <div class="bg-black/70 border-b border-white/10 px-4 py-2.5 sticky top-0 z-30 backdrop-blur-xl">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2.5">
-      <!-- Temas -->
+      <!-- Seletor de Temas -->
       <div class="flex items-center gap-1.5 flex-wrap">
-        <span class="text-[11px] font-extrabold uppercase tracking-wider opacity-80 mr-1">🎨 Tema:</span>
-        <button onclick="setTheme('natal')" data-theme-btn="natal" class="theme-pill px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/25 bg-red-700 text-white shadow">🎄 Natalino</button>
-        <button onclick="setTheme('verao')" data-theme-btn="verao" class="theme-pill px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-sky-600/40 hover:bg-sky-600 text-white">☀️ Verão</button>
-        <button onclick="setTheme('neon')" data-theme-btn="neon" class="theme-pill px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-purple-900/40 hover:bg-purple-700 text-white">⚡ Noite Neon</button>
-        <button onclick="setTheme('copa')" data-theme-btn="copa" class="theme-pill px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-amber-600/40 hover:bg-amber-600 text-white">🏆 Copa Ouro</button>
-        <button onclick="setTheme('gramado')" data-theme-btn="gramado" class="theme-pill px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-emerald-700/40 hover:bg-emerald-600 text-white">⚽ Gramado</button>
+        <span class="text-[11px] font-tech font-bold uppercase tracking-wider opacity-80 mr-1">🎨 TEMA:</span>
+        <button onclick="setTheme('natal')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/25 bg-red-700 text-white shadow">🎄 Natalino</button>
+        <button onclick="setTheme('verao')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-sky-600/40 hover:bg-sky-600 text-white">☀️ Verão</button>
+        <button onclick="setTheme('neon')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-purple-900/40 hover:bg-purple-700 text-white">⚡ Noite Neon</button>
+        <button onclick="setTheme('copa')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-amber-600/40 hover:bg-amber-600 text-white">🏆 Copa Ouro</button>
+        <button onclick="setTheme('gramado')" class="px-2.5 py-1 rounded-full text-[11px] font-bold border border-white/20 bg-emerald-700/40 hover:bg-emerald-600 text-white">⚽ Gramado</button>
       </div>
 
-      <!-- Status Online + Modo ADM + WhatsApp -->
+      <!-- Status ADM Online ao Vivo + Botão Modo ADM + WhatsApp -->
       <div class="flex items-center gap-2 flex-wrap">
-        <span id="topOnlineBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-[11px] font-extrabold">
-          🟢 Conectando...
+        <span id="admPresenceBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800/90 text-slate-300 border border-white/15 text-[11px] font-extrabold">
+          <span class="w-2 h-2 rounded-full bg-slate-400"></span>
+          <span>ADM Offline</span>
         </span>
 
-        <button id="topAdmBtn" onclick="handleTopAdmClick()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-amber-400 hover:text-slate-950 border border-amber-400/40 text-amber-300 text-[11px] font-extrabold transition">
+        <button id="topAdmBtn" onclick="handleTopAdmClick()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 hover:bg-amber-400 hover:text-slate-950 border border-amber-400/50 text-amber-300 text-[11px] font-extrabold transition">
           <span>🔒 Modo ADM</span>
           <span id="topAdmPendingBadge" class="hidden px-1.5 py-0.2 rounded-full bg-red-600 text-white text-[10px] font-black animate-bounce">0</span>
         </button>
@@ -239,10 +239,10 @@
   </div>
 
   <!-- Cabeçalho Principal -->
-  <header class="league-header py-7 px-4 shadow-xl">
+  <header class="league-header py-7 px-4">
     <div class="max-w-7xl mx-auto text-center">
-      <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-black/35 border border-white/20 text-xs font-bold uppercase tracking-widest mb-3">
-        <span>TEMPORADA S¹²</span>
+      <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-black/45 border border-white/20 text-xs font-tech font-bold uppercase tracking-widest mb-3">
+        <span class="text-emerald-400">● SYSTEM ONLINE</span>
         <span>•</span>
         <span id="seasonBadge">EDIÇÃO ESPECIAL DE NATAL 🎄</span>
       </div>
@@ -250,39 +250,48 @@
         🎅🏻🎄𝒘𝒇𝒄+| 𝑭𝑬𝑫𝑬𝑹𝑨𝑻𝑰𝑶𝑵 𝑳𝑬𝑨𝑮𝑲𝑬+| 𝑾𝑪𝑻𝑴 / 𝑆¹²🌍🇧🇷🎁
       </h1>
       <p class="mt-2.5 text-sm sm:text-base opacity-90 max-w-2xl mx-auto font-medium">
-        Portal Oficial da Liga: Mercado da Bola & Empréstimos Online, Solicitação de Owner (Dono), Catálogo de Uniformes (IDs) e Chaveamento Oficial.
+        Plataforma Oficial da Liga: Mercado da Bola & Empréstimos, Campeonatos Oficiais, Comandos <code class="font-code text-amber-300">:HomeKit</code> / <code class="font-code text-sky-300">:awaykit</code> e Diretoria.
       </p>
 
-      <!-- Navegação Principal (6 Abas) -->
+      <!-- Navegação Principal -->
       <nav class="mt-6 flex flex-wrap justify-center gap-2 sm:gap-2.5">
-        <button onclick="switchTab('mercado')" id="tab-mercado" class="nav-btn relative flex items-center gap-2 px-4 sm:px-5 py-3 rounded-2xl font-extrabold text-xs sm:text-sm bg-amber-400 text-slate-950 shadow-lg shadow-amber-500/30 ring-2 ring-white transition transform hover:scale-105">
+        <button onclick="switchTab('mercado')" id="tab-mercado" class="nav-btn relative flex items-center gap-2 px-4 py-3 rounded-2xl font-extrabold text-xs sm:text-sm bg-amber-400 text-slate-950 shadow-lg shadow-amber-500/30 ring-2 ring-white transition transform hover:scale-105">
           <span class="relative flex h-2.5 w-2.5">
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-600 opacity-75"></span>
             <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-red-600"></span>
           </span>
-          <span>🚨 Mercado da Bola & Empréstimos</span>
+          <span>🚨 Mercado da Bola</span>
         </button>
 
-        <button onclick="switchTab('donos')" id="tab-donos" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/35 hover:bg-black/55 border border-amber-400/40 text-amber-300 transition">
+        <button onclick="switchTab('campeonatos')" id="tab-campeonatos" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/45 hover:bg-black/65 border border-sky-400/50 text-sky-300 transition">
+          <span>🏆 Campeonatos</span>
+        </button>
+
+        <button onclick="switchTab('donos')" id="tab-donos" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/45 hover:bg-black/65 border border-amber-400/40 text-amber-300 transition">
           <span>👑 Donos dos Times</span>
-          <span id="navAdmPendingBadge" class="hidden px-2 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-black">0</span>
         </button>
 
-        <button onclick="switchTab('uniformes')" id="tab-uniformes" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/35 hover:bg-black/55 border border-white/20 transition">
-          <span>👕 Uniformes & IDs</span>
+        <button onclick="switchTab('uniformes')" id="tab-uniformes" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/45 hover:bg-black/65 border border-white/20 transition">
+          <span>👕 Uniformes & Kits</span>
         </button>
 
-        <button onclick="switchTab('times')" id="tab-times" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/35 hover:bg-black/55 border border-white/20 transition">
+        <button onclick="switchTab('times')" id="tab-times" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/45 hover:bg-black/65 border border-white/20 transition">
           <span>🛡️ Lista de Times</span>
         </button>
 
-        <button onclick="switchTab('chaveamento')" id="tab-chaveamento" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/35 hover:bg-black/55 border border-white/20 transition">
+        <button onclick="switchTab('chaveamento')" id="tab-chaveamento" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-black/45 hover:bg-black/65 border border-white/20 transition">
           <span id="navBracketIcon">🔒</span>
-          <span>Chaveamento (PIN)</span>
+          <span>Chaveamento</span>
         </button>
 
         <button onclick="switchTab('whatsapp')" id="tab-whatsapp" class="nav-btn flex items-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-xs sm:text-sm bg-emerald-600/85 hover:bg-emerald-500 border border-emerald-300/40 text-white transition">
-          <span>💬 Entrar na Liga (WhatsApp)</span>
+          <span>💬 WhatsApp</span>
+        </button>
+
+        <!-- ABA EXCLUSIVA DO ADM (APARECE APENAS QUANDO DESBLOQUEADA COM PIN 280515) -->
+        <button onclick="switchTab('admin')" id="tab-admin" class="hidden nav-btn items-center gap-1.5 px-4 py-3 rounded-2xl font-tech font-black text-xs sm:text-sm bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-slate-950 shadow-lg shadow-amber-400/40 ring-2 ring-white transition transform hover:scale-105">
+          <span>⚡ PAINEL ADM</span>
+          <span id="navAdmPendingBadge" class="hidden px-2 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-black">0</span>
         </button>
       </nav>
     </div>
@@ -292,11 +301,10 @@
   <main class="max-w-7xl mx-auto px-4 py-8">
 
     <!-- ========================================================= -->
-    <!-- ABA 1: MERCADO DA BOLA & EMPRÉSTIMOS (100% ONLINE)        -->
+    <!-- ABA 1: MERCADO DA BOLA & EMPRÉSTIMOS (ONLINE)             -->
     <!-- ========================================================= -->
     <section id="section-mercado" class="space-y-8">
-      <!-- Banner Destaque Mercado -->
-      <div class="themed-card rounded-3xl p-6 sm:p-8 border-2 border-amber-400/60 shadow-2xl relative overflow-hidden">
+      <div class="themed-card rounded-3xl p-6 sm:p-8 border-2 border-amber-400/60 relative overflow-hidden">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div>
             <div class="flex flex-wrap items-center gap-2 mb-2">
@@ -308,21 +316,21 @@
               </span>
             </div>
             <h2 class="text-2xl sm:text-3xl font-black">Central Online de Negociações, Compras & Empréstimos</h2>
-            <p class="text-sm sm:text-base opacity-85 mt-1 max-w-2xl">
-              Exclusivo para clubes e dirigentes da <strong>WFC+ S¹²</strong>. Envie propostas reais de compra definitiva ou empréstimo entre times da liga — tudo atualizado ao vivo para todos!
+            <p class="text-sm opacity-85 mt-1 max-w-2xl">
+              Exclusivo para clubes e dirigentes oficiais da <strong>WFC+ S¹²</strong>. Envie propostas reais de compra definitiva ou empréstimo — atualizado em tempo real.
             </p>
           </div>
           <div class="grid grid-cols-3 gap-3 text-center shrink-0">
-            <div class="bg-black/35 rounded-2xl p-3 border border-white/10">
-              <div id="statTotalOffers" class="text-2xl font-black text-amber-400">0</div>
+            <div class="bg-black/45 rounded-2xl p-3 border border-white/10">
+              <div id="statTotalOffers" class="text-2xl font-tech font-black text-amber-400">0</div>
               <div class="text-[11px] uppercase font-bold opacity-75">Propostas</div>
             </div>
-            <div class="bg-black/35 rounded-2xl p-3 border border-white/10">
-              <div id="statAcceptedOffers" class="text-2xl font-black text-emerald-400">0</div>
+            <div class="bg-black/45 rounded-2xl p-3 border border-white/10">
+              <div id="statAcceptedOffers" class="text-2xl font-tech font-black text-emerald-400">0</div>
               <div class="text-[11px] uppercase font-bold opacity-75">Aceitas</div>
             </div>
-            <div class="bg-black/35 rounded-2xl p-3 border border-white/10">
-              <div id="statLoanOffers" class="text-2xl font-black text-sky-400">0</div>
+            <div class="bg-black/45 rounded-2xl p-3 border border-white/10">
+              <div id="statLoanOffers" class="text-2xl font-tech font-black text-sky-400">0</div>
               <div class="text-[11px] uppercase font-bold opacity-75">Empréstimos</div>
             </div>
           </div>
@@ -332,13 +340,11 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
         <!-- Formulário de Nova Proposta -->
         <div class="lg:col-span-5">
-          <div class="themed-card rounded-3xl p-6 shadow-xl sticky top-16">
+          <div class="themed-card rounded-3xl p-6 sticky top-16">
             <div class="flex items-center justify-between mb-4">
-              <h3 class="text-xl font-black flex items-center gap-2">
-                <span>✍️ Enviar Oferta Oficial</span>
-              </h3>
+              <h3 class="text-xl font-black">✍️ Enviar Oferta Oficial</h3>
               <button type="button" onclick="switchTab('times')" class="text-xs font-extrabold text-amber-400 hover:underline">
-                Ver Lista de Times ➔
+                Ver Times ➔
               </button>
             </div>
 
@@ -348,13 +354,13 @@
                 <div class="grid grid-cols-2 gap-2">
                   <label class="cursor-pointer">
                     <input type="radio" name="dealType" value="Compra Definitiva" checked class="peer sr-only" onchange="toggleLoanDuration()">
-                    <div class="text-center py-2.5 px-3 rounded-xl border border-white/20 bg-black/30 peer-checked:bg-amber-400 peer-checked:text-slate-950 font-extrabold text-xs transition">
+                    <div class="text-center py-2.5 px-3 rounded-xl border border-white/20 bg-black/40 peer-checked:bg-amber-400 peer-checked:text-slate-950 font-extrabold text-xs transition">
                       💰 Compra Definitiva
                     </div>
                   </label>
                   <label class="cursor-pointer">
                     <input type="radio" name="dealType" value="Empréstimo" class="peer sr-only" onchange="toggleLoanDuration()">
-                    <div class="text-center py-2.5 px-3 rounded-xl border border-white/20 bg-black/30 peer-checked:bg-sky-400 peer-checked:text-slate-950 font-extrabold text-xs transition">
+                    <div class="text-center py-2.5 px-3 rounded-xl border border-white/20 bg-black/40 peer-checked:bg-sky-400 peer-checked:text-slate-950 font-extrabold text-xs transition">
                       🔄 Empréstimo
                     </div>
                   </label>
@@ -363,18 +369,18 @@
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Clube Comprador / Interessado</label>
-                  <select id="buyerTeam" onchange="updateMarketOwnersPreview()" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Clube Interessado</label>
+                  <select id="buyerTeam" onchange="updateMarketOwnersPreview()" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
                   </select>
-                  <div id="buyerOwnerBadge" class="mt-1.5 text-[11px] font-bold text-amber-300 bg-black/35 px-2.5 py-1 rounded-lg border border-white/10">
+                  <div id="buyerOwnerBadge" class="mt-1.5 text-[11px] font-bold text-amber-300 bg-black/45 px-2.5 py-1 rounded-lg border border-white/10">
                     🟢 Livre / Sem Dono
                   </div>
                 </div>
                 <div>
-                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Clube Vendedor / Atual</label>
-                  <select id="sellerTeam" onchange="updateMarketOwnersPreview()" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Clube Atual</label>
+                  <select id="sellerTeam" onchange="updateMarketOwnersPreview()" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
                   </select>
-                  <div id="sellerOwnerBadge" class="mt-1.5 text-[11px] font-bold text-sky-300 bg-black/35 px-2.5 py-1 rounded-lg border border-white/10">
+                  <div id="sellerOwnerBadge" class="mt-1.5 text-[11px] font-bold text-sky-300 bg-black/45 px-2.5 py-1 rounded-lg border border-white/10">
                     🟢 Livre / Sem Dono
                   </div>
                 </div>
@@ -383,30 +389,30 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div class="sm:col-span-2">
                   <label class="block text-xs font-bold uppercase mb-1 opacity-85">Nick do Jogador (Roblox)</label>
-                  <input type="text" id="playerName" required placeholder="Nick exato no Roblox" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                  <input type="text" id="playerName" required placeholder="Nick exato no Roblox" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
                 </div>
                 <div>
                   <label class="block text-xs font-bold uppercase mb-1 opacity-85">Posição</label>
-                  <select id="playerPos" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
-                    <option value="GK">GK (Goleiro)</option>
-                    <option value="ZAG">ZAG (Zagueiro)</option>
-                    <option value="LAT">LAT (Lateral)</option>
-                    <option value="VOL">VOL (Volante)</option>
-                    <option value="MEI">MEI (Meia)</option>
-                    <option value="Ponta">Ponta (PE/PD)</option>
-                    <option value="ATA" selected>ATA (Atacante)</option>
+                  <select id="playerPos" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                    <option value="GK">GK</option>
+                    <option value="ZAG">ZAG</option>
+                    <option value="LAT">LAT</option>
+                    <option value="VOL">VOL</option>
+                    <option value="MEI">MEI</option>
+                    <option value="Ponta">Ponta</option>
+                    <option value="ATA" selected>ATA</option>
                   </select>
                 </div>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Valor / Termos da Oferta</label>
-                  <input type="text" id="offerAmount" required placeholder="Ex: $ 15M / Troca / Livre" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Valor / Termos</label>
+                  <input type="text" id="offerAmount" required placeholder="Ex: $ 15M / Troca" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
                 </div>
                 <div id="loanDurationBox" class="hidden">
-                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Duração do Empréstimo</label>
-                  <select id="loanDuration" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                  <label class="block text-xs font-bold uppercase mb-1 opacity-85">Duração</label>
+                  <select id="loanDuration" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
                     <option value="1 Temporada">1 Temporada</option>
                     <option value="Até o fim da S12">Até o fim da S12</option>
                     <option value="Meia Temporada">Meia Temporada</option>
@@ -416,39 +422,35 @@
               </div>
 
               <div>
-                <label class="block text-xs font-bold uppercase mb-1 opacity-85">Assinatura do Dirigente & Cláusulas</label>
-                <input type="text" id="offerNotes" required placeholder="Ex: Owner @SeuNick — Salário pago 100%" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                <label class="block text-xs font-bold uppercase mb-1 opacity-85">Assinatura do Dirigente</label>
+                <input type="text" id="offerNotes" required placeholder="Ex: Owner @SeuNick — Salário 100%" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
               </div>
 
-              <button type="submit" id="submitOfferBtn" class="w-full py-3.5 rounded-2xl btn-accent text-sm sm:text-base uppercase tracking-wider shadow-lg">
+              <button type="submit" id="submitOfferBtn" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider">
                 🚀 Publicar Proposta Online
               </button>
             </form>
           </div>
         </div>
 
-        <!-- Mural Ao Vivo de Transferências & Empréstimos -->
+        <!-- Mural Online -->
         <div class="lg:col-span-7 space-y-4">
           <div class="themed-card rounded-3xl p-4 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="text-lg sm:text-xl font-black flex items-center gap-2">
-                <span>📡 Mural Online do Mercado</span>
-              </h3>
+              <h3 class="text-lg sm:text-xl font-black">📡 Mural Online do Mercado</h3>
               <div class="w-full sm:w-56">
-                <input type="text" id="offerSearchInput" oninput="renderOffers()" placeholder="🔍 Buscar jogador ou clube..." class="w-full px-3 py-1.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-xs font-semibold focus:outline-none focus:border-amber-400">
+                <input type="text" id="offerSearchInput" oninput="renderOffers()" placeholder="🔍 Buscar jogador ou clube..." class="w-full px-3 py-1.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-xs font-semibold focus:outline-none focus:border-amber-400">
               </div>
             </div>
 
-            <!-- Filtros por Tipo e Status -->
             <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10">
               <div class="flex flex-wrap gap-1.5">
                 <button onclick="filterOffersType('all')" id="filter-type-all" class="offer-type-btn px-3 py-1 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950">Todas</button>
                 <button onclick="filterOffersType('Compra Definitiva')" id="filter-type-compra" class="offer-type-btn px-3 py-1 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20">💰 Compras</button>
                 <button onclick="filterOffersType('Empréstimo')" id="filter-type-emprestimo" class="offer-type-btn px-3 py-1 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20">🔄 Empréstimos</button>
               </div>
-
               <div class="flex flex-wrap gap-1.5">
-                <button onclick="filterOffersStatus('all')" id="filter-status-all" class="offer-status-btn px-2.5 py-1 rounded-xl text-[11px] font-extrabold bg-white/25 text-white">Todos Status</button>
+                <button onclick="filterOffersStatus('all')" id="filter-status-all" class="offer-status-btn px-2.5 py-1 rounded-xl text-[11px] font-extrabold bg-white/25 text-white">Todos</button>
                 <button onclick="filterOffersStatus('Pendente')" id="filter-status-Pendente" class="offer-status-btn px-2.5 py-1 rounded-xl text-[11px] font-bold bg-white/10 hover:bg-white/20">⏳ Negociando</button>
                 <button onclick="filterOffersStatus('Aceita')" id="filter-status-Aceita" class="offer-status-btn px-2.5 py-1 rounded-xl text-[11px] font-bold bg-white/10 hover:bg-white/20">✅ Aceitas</button>
                 <button onclick="filterOffersStatus('Recusada')" id="filter-status-Recusada" class="offer-status-btn px-2.5 py-1 rounded-xl text-[11px] font-bold bg-white/10 hover:bg-white/20">❌ Recusadas</button>
@@ -456,182 +458,193 @@
             </div>
           </div>
 
-          <div id="offersFeed" class="space-y-4">
-            <!-- Começa 100% limpo (zero propostas fictícias) e atualiza online em tempo real -->
-          </div>
+          <div id="offersFeed" class="space-y-4"></div>
         </div>
       </div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- ABA 2: DONOS DOS TIMES (COM APROVAÇÃO EXCLUSIVA DO ADM)   -->
+    <!-- ABA 2: CAMPEONATOS (SÓ ADM ABRE + PEDIDO DE OWNER)        -->
+    <!-- ========================================================= -->
+    <section id="section-campeonatos" class="hidden space-y-6">
+      <div class="themed-card rounded-3xl p-6 sm:p-8 border-2 border-sky-400/50">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-400/20 text-sky-300 border border-sky-400/40 text-xs font-tech font-bold uppercase tracking-wider mb-2">
+              🏆 COMPETIÇÕES OFICIAIS WFC+ S¹²
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-black">Campeonatos & Copas da Liga</h2>
+            <p class="text-sm opacity-85 mt-1 max-w-2xl">
+              Confira os torneios abertos pelo ADM, veja de qual fase começam e peça para ser <strong>Owner (Dono)</strong> de um time participante!
+            </p>
+          </div>
+          <div id="champAdmQuickAction">
+            <button onclick="openAdmModal()" class="px-4 py-2.5 rounded-2xl bg-amber-400/20 hover:bg-amber-400 hover:text-slate-950 border border-amber-400/50 text-amber-300 font-extrabold text-xs transition">
+              🔒 Área ADM (Abrir Campeonato)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULÁRIO DE ABERTURA DE CAMPEONATO (VISÍVEL SOMENTE QUANDO isAdminUnlocked === true) -->
+      <div id="admCreateChampionshipBox" class="hidden themed-card rounded-3xl p-6 border-2 border-amber-400 bg-amber-950/20 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-3">
+          <div>
+            <h3 class="text-lg sm:text-xl font-tech font-black text-amber-300">⚡ ABRIR NOVO CAMPEONATO (EXCLUSIVO ADM)</h3>
+            <p class="text-xs opacity-80">Defina o nome do torneio, a fase inicial e selecione os times participantes.</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black">MODO ADM</span>
+        </div>
+
+        <form onsubmit="createChampionship(event)" class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="md:col-span-2">
+              <label class="block text-xs font-bold uppercase mb-1 opacity-85">Nome do Campeonato *</label>
+              <input type="text" id="champNameInput" required placeholder="Ex: Copa Libertadores WFC S¹² / Champions WFC" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-white/25 text-white text-sm font-bold focus:outline-none focus:border-amber-400">
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1 opacity-85">Fase Inicial *</label>
+              <select id="champStartStageSelect" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-white/25 text-amber-300 text-sm font-extrabold focus:outline-none focus:border-amber-400">
+                <option value="Fase de Grupos">📊 Fase de Grupos</option>
+                <option value="Oitavas de Final">⚔️ Oitavas de Final</option>
+                <option value="Quartas de Final">🔥 Quartas de Final</option>
+                <option value="Semifinal">⚡ Semifinal</option>
+                <option value="Final Única">👑 Final Única</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Seletor de Times Participantes -->
+          <div class="bg-black/40 rounded-2xl p-4 border border-white/15 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <label class="text-xs font-extrabold uppercase text-sky-300">
+                🛡️ Selecione os Times Participantes (<span id="selectedChampTeamsCount" class="text-amber-400">0</span> selecionados)
+              </label>
+              <div class="flex flex-wrap gap-1.5">
+                <button type="button" onclick="quickSelectChampCategory('sulamericana')" class="px-2.5 py-1 rounded-lg bg-emerald-600/30 hover:bg-emerald-600 text-[11px] font-bold">+ Sul-Americana</button>
+                <button type="button" onclick="quickSelectChampCategory('selecoes')" class="px-2.5 py-1 rounded-lg bg-sky-600/30 hover:bg-sky-600 text-[11px] font-bold">+ Seleções</button>
+                <button type="button" onclick="quickSelectChampCategory('internacionais')" class="px-2.5 py-1 rounded-lg bg-amber-600/30 hover:bg-amber-600 text-[11px] font-bold">+ Internacionais</button>
+                <button type="button" onclick="clearChampTeamSelection()" class="px-2.5 py-1 rounded-lg bg-red-600/30 hover:bg-red-600 text-[11px] font-bold">Limpar</button>
+              </div>
+            </div>
+
+            <div id="champTeamsCheckboxGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 max-h-56 overflow-y-auto pr-1">
+              <!-- Checkboxes gerados via JS -->
+            </div>
+          </div>
+
+          <button type="submit" id="createChampBtn" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider">
+            🏆 Abrir Campeonato Oficialmente
+          </button>
+        </form>
+      </div>
+
+      <!-- Lista de Campeonatos Abertos -->
+      <div id="championshipsList" class="space-y-6">
+        <!-- Renderizado em tempo real via JS -->
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ABA 3: DONOS DOS TIMES (GERAL DA LIGA)                    -->
     <!-- ========================================================= -->
     <section id="section-donos" class="hidden space-y-6">
-      <!-- Cabeçalho e Contadores -->
-      <div class="themed-card rounded-3xl p-6 sm:p-8 border-2 border-amber-400/50 shadow-xl">
+      <div class="themed-card rounded-3xl p-6 sm:p-8 border-2 border-amber-400/50">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div>
             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40 text-xs font-black uppercase tracking-wider mb-2">
               👑 DIRETORIA & OWNERS WFC+ S¹²
             </span>
-            <h2 class="text-2xl sm:text-3xl font-black">Donos Oficiais dos Times & Solicitação de Owner</h2>
+            <h2 class="text-2xl sm:text-3xl font-black">Donos Oficiais dos Times</h2>
             <p class="text-sm opacity-85 mt-1 max-w-2xl">
-              Escolha um time livre para enviar seu pedido de <strong>Owner (Dono)</strong>. Seu pedido vai direto para o ADM da liga aprovar e oficializar seu nome no clube!
+              Escolha um time livre para enviar seu pedido de <strong>Owner (Dono)</strong>. Seu pedido vai direto para o Painel ADM aprovar!
             </p>
           </div>
           <div class="grid grid-cols-3 gap-3 text-center shrink-0">
-            <div class="bg-black/35 rounded-2xl p-3 border border-white/10">
-              <div id="statTotalTeamsOwners" class="text-2xl font-black text-white">0</div>
+            <div class="bg-black/45 rounded-2xl p-3 border border-white/10">
+              <div id="statTotalTeamsOwners" class="text-2xl font-tech font-black text-white">0</div>
               <div class="text-[11px] uppercase font-bold opacity-75">Total Times</div>
             </div>
-            <div class="bg-black/35 rounded-2xl p-3 border border-emerald-400/30">
-              <div id="statOccupiedTeams" class="text-2xl font-black text-emerald-400">0</div>
+            <div class="bg-black/45 rounded-2xl p-3 border border-emerald-400/30">
+              <div id="statOccupiedTeams" class="text-2xl font-tech font-black text-emerald-400">0</div>
               <div class="text-[11px] uppercase font-bold opacity-75">Com Dono</div>
             </div>
-            <div class="bg-black/35 rounded-2xl p-3 border border-amber-400/30">
-              <div id="statFreeTeams" class="text-2xl font-black text-amber-400">0</div>
-              <div class="text-[11px] uppercase font-bold opacity-75">Times Livres</div>
+            <div class="bg-black/45 rounded-2xl p-3 border border-amber-400/30">
+              <div id="statFreeTeams" class="text-2xl font-tech font-black text-amber-400">0</div>
+              <div class="text-[11px] uppercase font-bold opacity-75">Livres</div>
             </div>
           </div>
         </div>
-      </div>
-
-      <!-- CAIXA PRIVADA DO ADM (VISÍVEL SOMENTE APÓS DESBLOQUEAR COM PIN 280515) -->
-      <div id="admPrivateOwnerBox" class="hidden themed-card rounded-3xl p-6 border-2 border-red-500/70 bg-red-950/30 shadow-2xl space-y-5">
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-4">
-          <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-red-600/30 border border-red-400/50 flex items-center justify-center text-2xl">
-              📥
-            </div>
-            <div>
-              <div class="flex items-center gap-2">
-                <h3 class="text-lg sm:text-xl font-black text-amber-300">Caixa Privada do ADM — Pedidos de Owner</h3>
-                <span id="admInboxCountBadge" class="px-2.5 py-0.5 rounded-full bg-red-600 text-white text-xs font-black">0</span>
-              </div>
-              <p class="text-xs opacity-80">Apenas você (ADM) vê estes pedidos em tempo real. Aprove para oficializar ou recuse.</p>
-            </div>
-          </div>
-          <button onclick="lockGlobalAdmin()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold">
-            🔒 Sair do Modo ADM
-          </button>
-        </div>
-
-        <!-- Lista de Pedidos Recebidos em Tempo Real -->
-        <div id="admPendingRequestsList" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-          <!-- Renderizado via JS apenas quando isAdminUnlocked === true -->
-        </div>
-
-        <!-- Controle Manual Direto do ADM (Cadastrar / Editar / Liberar qualquer time) -->
-        <div class="pt-4 border-t border-white/15">
-          <h4 class="text-sm font-black text-emerald-300 mb-3">🛠️ Controle Manual do ADM (Definir ou Remover Dono Diretamente)</h4>
-          <form onsubmit="admDirectSaveOwner(event)" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
-            <select id="admDirectTeamSelect" onchange="loadAdmDirectOwnerForm()" class="px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/20 text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-amber-400">
-            </select>
-            <input type="text" id="admDirectOwnerName" required placeholder="Nick do Dono Oficial" class="px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/20 text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-amber-400">
-            <input type="text" id="admDirectOwnerContact" placeholder="WhatsApp / Contato (opcional)" class="px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/20 text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-amber-400">
-            <div class="flex gap-2">
-              <button type="submit" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">
-                ✅ Salvar
-              </button>
-              <button type="button" onclick="admDirectRemoveOwner()" class="py-2.5 px-3 rounded-xl bg-red-600/80 hover:bg-red-600 text-white font-extrabold text-xs" title="Remover dono e deixar livre">
-                🗑️ Liberar
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
-
-      <!-- Barra discreta para o ADM desbloquear caso esteja bloqueado -->
-      <div id="admUnlockPromptBar" class="themed-card rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-3 border border-white/15">
-        <div class="text-xs opacity-80">
-          🔐 <strong>É o ADM da liga?</strong> Desbloqueie com o PIN para ver os pedidos de Owner que chegaram para você.
-        </div>
-        <button onclick="openAdmModal()" class="px-3.5 py-1.5 rounded-xl bg-amber-400/20 hover:bg-amber-400 hover:text-slate-950 border border-amber-400/50 text-amber-300 font-extrabold text-xs transition">
-          🔓 Desbloquear Painel ADM
-        </button>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <!-- Formulário Público: Pedir para ser Owner (Dono) de um Time -->
+        <!-- Formulário Público: Pedir Owner -->
         <div class="lg:col-span-4">
-          <div class="themed-card rounded-3xl p-6 shadow-xl sticky top-16 border border-amber-400/40">
-            <h3 class="text-xl font-black mb-1 flex items-center gap-2">
-              <span>🙋‍♂️ Pedir para ser Owner (Dono)</span>
-            </h3>
+          <div class="themed-card rounded-3xl p-6 sticky top-16 border border-amber-400/40">
+            <h3 class="text-xl font-black mb-1">🙋‍♂️ Pedir para ser Owner</h3>
             <p class="text-xs opacity-75 mb-4">
-              Selecione um time livre abaixo. Seu pedido será enviado diretamente ao ADM da WFC+ S¹².
+              Selecione um time livre. O pedido vai direto para a fila privada do ADM.
             </p>
 
-            <form id="ownerRequestForm" onsubmit="submitOwnerRequest(event)" class="space-y-4">
+            <form id="ownerRequestForm" onsubmit="submitOwnerRequest(event, 'Liga Geral')" class="space-y-4">
               <div>
                 <label class="block text-xs font-bold uppercase mb-1 opacity-85">Time Livre Desejado</label>
-                <select id="requestOwnerTeamSelect" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
-                  <!-- Preenchido apenas com times livres -->
+                <select id="requestOwnerTeamSelect" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
                 </select>
               </div>
 
               <div>
                 <label class="block text-xs font-bold uppercase mb-1 opacity-85">Seu Nick no Roblox *</label>
-                <input type="text" id="requestOwnerNick" required placeholder="Ex: NeymarJr_WFC" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                <input type="text" id="requestOwnerNick" required placeholder="Ex: NeymarJr_WFC" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
               </div>
 
               <div>
                 <label class="block text-xs font-bold uppercase mb-1 opacity-85">WhatsApp / Contato (Opcional)</label>
-                <input type="text" id="requestOwnerContact" placeholder="Ex: (11) 99999-9999 ou @user" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+                <input type="text" id="requestOwnerContact" placeholder="Ex: (11) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
               </div>
 
-              <button type="submit" id="submitOwnerReqBtn" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider shadow-lg">
-                📩 Enviar Pedido de Owner ao ADM
+              <button type="submit" id="submitOwnerReqBtn" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider">
+                📩 Enviar Pedido ao ADM
               </button>
             </form>
           </div>
         </div>
 
-        <!-- Diretório Público de Donos & Times Livres -->
+        <!-- Diretório Público -->
         <div class="lg:col-span-8 space-y-4">
           <div class="themed-card rounded-3xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div class="flex flex-wrap gap-2">
-              <button onclick="setOwnerStatusFilter('todos')" id="ofilter-todos" class="owner-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950">
-                📋 Todos
-              </button>
-              <button onclick="setOwnerStatusFilter('ocupados')" id="ofilter-ocupados" class="owner-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-white/20">
-                👑 Com Dono
-              </button>
-              <button onclick="setOwnerStatusFilter('livres')" id="ofilter-livres" class="owner-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-white/20">
-                🟢 Livres
-              </button>
+              <button onclick="setOwnerStatusFilter('todos')" id="ofilter-todos" class="owner-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950">📋 Todos</button>
+              <button onclick="setOwnerStatusFilter('ocupados')" id="ofilter-ocupados" class="owner-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-white/20">👑 Com Dono</button>
+              <button onclick="setOwnerStatusFilter('livres')" id="ofilter-livres" class="owner-filter-btn px-3.5 py-2 rounded-xl text-xs font-extrabold bg-white/10 hover:bg-white/20">🟢 Livres</button>
             </div>
             <div class="w-full sm:w-64">
-              <input type="text" id="ownerSearchInput" oninput="renderOwnersDirectory()" placeholder="🔍 Buscar time ou dono..." class="w-full px-3.5 py-2 rounded-xl bg-slate-900/90 border border-white/20 text-white text-xs font-semibold focus:outline-none focus:border-amber-400">
+              <input type="text" id="ownerSearchInput" oninput="renderOwnersDirectory()" placeholder="🔍 Buscar time ou dono..." class="w-full px-3.5 py-2 rounded-xl bg-slate-950/90 border border-white/20 text-white text-xs font-semibold focus:outline-none focus:border-amber-400">
             </div>
           </div>
 
-          <div id="ownersDirectoryGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            <!-- Cards públicos dos Donos dos Times gerados via JS -->
-          </div>
+          <div id="ownersDirectoryGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
         </div>
       </div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- ABA 3: UNIFORMES & IDs (BONECO ESTILO ROBLOX SÓ A ROUPA)  -->
+    <!-- ABA 4: UNIFORMES & KITS (:HomeKit / :awaykit)             -->
     <!-- ========================================================= -->
     <section id="section-uniformes" class="hidden space-y-6">
-      <div class="themed-card rounded-3xl p-6 shadow-xl">
+      <div class="themed-card rounded-3xl p-6">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
-            <h2 class="text-2xl sm:text-3xl font-black">👕 Catálogo Oficial de Uniformes & IDs</h2>
+            <h2 class="text-2xl sm:text-3xl font-black">👕 Catálogo de Uniformes & Comandos</h2>
             <p class="text-sm opacity-85 mt-1">
-              Visualização estilo manequim Roblox <strong>somente roupa</strong> (camisa e calção) com IDs oficiais prontos para copiar com 1 clique.
+              Manequim estilo Roblox (somente roupa) com comandos prontos <code class="font-code text-amber-300">:HomeKit id camisa id calça</code> e <code class="font-code text-sky-300">:awaykit id camisa id calça</code>.
             </p>
           </div>
-
           <div class="w-full md:w-72">
-            <input type="text" id="teamSearch" oninput="renderKits()" placeholder="🔍 Buscar time ou seleção..." class="w-full px-4 py-2.5 rounded-2xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+            <input type="text" id="teamSearch" oninput="renderKits()" placeholder="🔍 Buscar time ou seleção..." class="w-full px-4 py-2.5 rounded-2xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
           </div>
         </div>
 
-        <!-- Sub-abas de Categorias -->
         <div class="mt-5 flex flex-wrap gap-2.5 border-t border-white/10 pt-5">
           <button onclick="setKitCategory('todos')" id="cat-todos" class="kit-cat-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-amber-400 text-slate-950 shadow">
             📋 Todos (<span id="count-todos">0</span>)
@@ -643,30 +656,26 @@
             🏳️ Seleções (<span id="count-selecoes">0</span>)
           </button>
           <button onclick="setKitCategory('internacionais')" id="cat-internacionais" class="kit-cat-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white/10 hover:bg-white/20">
-            🌍 Times Internacionais (<span id="count-internacionais">0</span>)
+            🌍 Internacionais (<span id="count-internacionais">0</span>)
           </button>
         </div>
       </div>
 
-      <!-- Grid de Uniformes -->
-      <div id="kitsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
-      </div>
+      <div id="kitsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- ABA 4: LISTA OFICIAL DE TIMES DA LIGA                     -->
+    <!-- ABA 5: LISTA OFICIAL DE TIMES                             -->
     <!-- ========================================================= -->
     <section id="section-times" class="hidden space-y-6">
-      <div class="themed-card rounded-3xl p-6 shadow-xl">
+      <div class="themed-card rounded-3xl p-6">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <h2 class="text-2xl sm:text-3xl font-black">🛡️ Lista Oficial de Times — WFC+ S¹²</h2>
-            <p class="text-sm opacity-85 mt-1">
-              Todos os clubes participantes separados por região, status de disponibilidade e atalhos para negociar ou pedir Owner.
-            </p>
+            <p class="text-sm opacity-85 mt-1">Todos os clubes participantes separados por categoria e disponibilidade.</p>
           </div>
           <div class="w-full sm:w-64">
-            <input type="text" id="teamListSearch" oninput="renderTeamsList()" placeholder="🔍 Filtrar time ou dono..." class="w-full px-4 py-2.5 rounded-2xl bg-slate-900/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
+            <input type="text" id="teamListSearch" oninput="renderTeamsList()" placeholder="🔍 Filtrar time ou dono..." class="w-full px-4 py-2.5 rounded-2xl bg-slate-950/90 border border-white/20 text-white text-sm font-semibold focus:outline-none focus:border-amber-400">
           </div>
         </div>
 
@@ -685,7 +694,6 @@
               🌍 Internacionais (<span id="tcount-internacionais">0</span>)
             </button>
           </div>
-
           <div class="flex gap-1.5">
             <button onclick="setTeamListAvail('all')" id="tavail-all" class="tavail-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white/25">Todos</button>
             <button onclick="setTeamListAvail('free')" id="tavail-free" class="tavail-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20">🟢 Livres</button>
@@ -694,62 +702,54 @@
         </div>
       </div>
 
-      <div id="officialTeamsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-      </div>
+      <div id="officialTeamsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- ABA 5: CHAVEAMENTO PROTEGIDO POR PIN (280515)             -->
+    <!-- ABA 6: CHAVEAMENTO PROTEGIDO POR PIN (280515)             -->
     <!-- ========================================================= -->
     <section id="section-chaveamento" class="hidden">
-      <!-- Tela de Bloqueio PIN -->
-      <div id="pinLockScreen" class="max-w-md mx-auto themed-card rounded-3xl p-8 text-center shadow-2xl my-8">
+      <div id="pinLockScreen" class="max-w-md mx-auto themed-card rounded-3xl p-8 text-center my-8">
         <div class="w-16 h-16 rounded-2xl bg-amber-400/20 border border-amber-400/50 flex items-center justify-center text-3xl mx-auto mb-4">
           🔐
         </div>
         <h2 class="text-2xl font-black">Área Restrita — Chaveamento</h2>
         <p class="text-sm opacity-80 mt-2">
-          Digite o PIN oficial da organização para editar e gerenciar o chaveamento da temporada S¹².
+          Digite o PIN oficial do ADM para liberar e editar o chaveamento da temporada S¹².
         </p>
 
         <form onsubmit="verifyPin(event)" class="mt-6 space-y-4">
-          <input type="password" id="pinInput" maxlength="6" inputmode="numeric" placeholder="••••••" class="w-full text-center tracking-[0.5em] text-2xl font-black py-3.5 px-4 rounded-2xl bg-slate-900 border border-white/25 text-amber-400 focus:outline-none focus:border-amber-400">
+          <input type="password" id="pinInput" maxlength="6" inputmode="numeric" placeholder="••••••" class="w-full text-center tracking-[0.5em] text-2xl font-code font-black py-3.5 px-4 rounded-2xl bg-slate-950 border border-white/25 text-amber-400 focus:outline-none focus:border-amber-400">
           <p id="pinError" class="text-xs font-bold text-red-400 hidden">❌ PIN incorreto! Tente novamente.</p>
-          <button type="submit" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider shadow-lg">
+          <button type="submit" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider">
             🔓 Desbloquear Chaveamento
           </button>
         </form>
       </div>
 
-      <!-- Conteúdo Desbloqueado do Chaveamento -->
       <div id="bracketUnlocked" class="hidden space-y-6">
         <div class="themed-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
           <div>
             <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-extrabold">🔓 MODO ADM AUTORIZADO (PIN 280515)</span>
             <h2 class="text-2xl sm:text-3xl font-black mt-2">🏆 Chaveamento Oficial Mata-Mata S¹²</h2>
-            <p class="text-xs sm:text-sm opacity-80">Edite os nomes dos times, placares ou avance os vencedores com 1 clique — salvo online em tempo real.</p>
+            <p class="text-xs sm:text-sm opacity-80">Edite os nomes, placares e avance os vencedores online em tempo real.</p>
           </div>
           <div class="flex gap-2">
             <button onclick="resetBracket()" class="px-4 py-2 rounded-xl bg-red-600/80 hover:bg-red-600 text-xs font-bold text-white">Resetar Chave</button>
-            <button onclick="lockGlobalAdmin()" class="px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold">🔒 Bloquear ADM</button>
+            <button onclick="lockGlobalAdmin()" class="px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold">🔒 Sair do ADM</button>
           </div>
         </div>
 
         <div class="overflow-x-auto pb-4">
           <div class="min-w-[900px] grid grid-cols-3 gap-8 items-center">
-            <!-- QUARTAS DE FINAL -->
             <div class="space-y-4">
               <h3 class="text-center font-black uppercase tracking-wider text-sm text-amber-400">Quartas de Final</h3>
               <div id="bracket-qf" class="space-y-4"></div>
             </div>
-
-            <!-- SEMIFINAIS -->
             <div class="space-y-12">
               <h3 class="text-center font-black uppercase tracking-wider text-sm text-amber-400">Semifinais</h3>
               <div id="bracket-sf" class="space-y-16"></div>
             </div>
-
-            <!-- GRANDE FINAL -->
             <div class="space-y-4">
               <h3 class="text-center font-black uppercase tracking-wider text-sm text-amber-400">👑 Grande Final S¹²</h3>
               <div id="bracket-final"></div>
@@ -760,25 +760,24 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- ABA 6: ENTRAR NA LIGA (GRUPO DO WHATSAPP)                 -->
+    <!-- ABA 7: ENTRAR NA LIGA (GRUPO DO WHATSAPP)                 -->
     <!-- ========================================================= -->
     <section id="section-whatsapp" class="hidden">
       <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Card Link Direto Grupo -->
-        <div class="themed-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xl border-2 border-emerald-400/40">
+        <div class="themed-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border-2 border-emerald-400/40">
           <div>
             <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-3xl mb-4">
               💬
             </div>
             <h2 class="text-2xl font-black">Grupo Oficial da WFC no WhatsApp</h2>
             <p class="text-sm opacity-85 mt-2 leading-relaxed">
-              Entre agora no grupo oficial da <strong>🎅🏻🎄𝒘𝒇𝒄+| 𝑭𝑬𝑫𝑬𝑹𝑨𝑻𝑰𝑶𝑵 𝑳𝑬𝑨𝑮𝑲𝑬+| 𝑾𝑪𝑻𝑴 / 𝑆¹²🌍🇧🇷🎁</strong> para participar das partidas, assinar contrato no Mercado da Bola ou assumir um time!
+              Entre agora no grupo oficial da <strong>🎅🏻🎄𝒘𝒇𝒄+| 𝑭𝑬𝑫𝑬𝑹𝑨𝑻𝑰𝑶𝑵 𝑳𝑬𝑨𝑮𝑲𝑬+| 𝑾𝑪𝑻𝑴 / 𝑆¹²🌍🇧🇷🎁</strong> para participar das partidas, negociar jogadores e disputar os campeonatos!
             </p>
 
-            <div class="mt-5 p-4 rounded-2xl bg-black/35 border border-white/10 space-y-2">
+            <div class="mt-5 p-4 rounded-2xl bg-black/45 border border-white/10 space-y-2">
               <label class="block text-[11px] font-bold uppercase tracking-wider opacity-75">Link Oficial de Convite WFC+</label>
               <div class="flex gap-2">
-                <input type="url" id="waGroupLink" value="https://chat.whatsapp.com/GRcIDTMhuZ7LrEu4Xu2PVg" readonly class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/20 text-xs font-semibold text-emerald-300 focus:outline-none">
+                <input type="url" value="https://chat.whatsapp.com/GRcIDTMhuZ7LrEu4Xu2PVg" readonly class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-white/20 text-xs font-code text-emerald-300 focus:outline-none">
                 <button onclick="copyText('https://chat.whatsapp.com/GRcIDTMhuZ7LrEu4Xu2PVg', 'Link oficial da WFC copiado!')" class="px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold shrink-0">Copiar</button>
               </div>
             </div>
@@ -788,57 +787,54 @@
             <a href="https://chat.whatsapp.com/GRcIDTMhuZ7LrEu4Xu2PVg" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-4 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-base shadow-lg shadow-emerald-500/25 transition transform hover:scale-[1.02]">
               📲 ENTRAR NO GRUPO DA WFC AGORA
             </a>
-            <p class="text-[11px] text-center opacity-70">Link oficial verificado da liga • Respeite as regras ao entrar.</p>
           </div>
         </div>
 
-        <!-- Gerador de Ficha Rápida de Entrada -->
-        <div class="themed-card rounded-3xl p-6 sm:p-8 shadow-xl">
+        <div class="themed-card rounded-3xl p-6 sm:p-8">
           <h3 class="text-xl font-black mb-1">📋 Gerar Ficha Rápida de Entrada</h3>
-          <p class="text-xs opacity-80 mb-4">Preencha seus dados para gerar sua ficha formatada e colar direto no grupo do WhatsApp.</p>
+          <p class="text-xs opacity-80 mb-4">Preencha seus dados para gerar sua ficha pronta e colar no grupo.</p>
 
           <div class="space-y-3">
             <div>
               <label class="block text-xs font-bold uppercase mb-1">Nick Roblox *</label>
-              <input type="text" id="regNick" placeholder="Ex: NeymarJr_WFC" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
+              <input type="text" id="regNick" placeholder="Ex: NeymarJr_WFC" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
             </div>
             <div class="grid grid-cols-2 gap-3">
               <div>
                 <label class="block text-xs font-bold uppercase mb-1">Posição Principal</label>
-                <select id="regPosMain" class="w-full px-3 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
-                  <option value="ATA">ATA (Atacante)</option>
-                  <option value="Ponta">Ponta (PE/PD)</option>
-                  <option value="MEI">MEI (Meia)</option>
-                  <option value="VOL">VOL (Volante)</option>
-                  <option value="ZAG">ZAG (Zagueiro)</option>
-                  <option value="LAT">LAT (Lateral)</option>
-                  <option value="GK">GK (Goleiro)</option>
+                <select id="regPosMain" class="w-full px-3 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
+                  <option value="ATA">ATA</option>
+                  <option value="Ponta">Ponta</option>
+                  <option value="MEI">MEI</option>
+                  <option value="VOL">VOL</option>
+                  <option value="ZAG">ZAG</option>
+                  <option value="LAT">LAT</option>
+                  <option value="GK">GK</option>
                 </select>
               </div>
               <div>
                 <label class="block text-xs font-bold uppercase mb-1">Posição Secundária</label>
-                <select id="regPosSec" class="w-full px-3 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
+                <select id="regPosSec" class="w-full px-3 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
                   <option value="Nenhuma">Nenhuma</option>
-                  <option value="MEI">MEI (Meia)</option>
-                  <option value="ATA">ATA (Atacante)</option>
-                  <option value="Ponta">Ponta (PE/PD)</option>
-                  <option value="VOL">VOL (Volante)</option>
-                  <option value="ZAG">ZAG (Zagueiro)</option>
-                  <option value="LAT">LAT (Lateral)</option>
-                  <option value="GK">GK (Goleiro)</option>
+                  <option value="MEI">MEI</option>
+                  <option value="ATA">ATA</option>
+                  <option value="Ponta">Ponta</option>
+                  <option value="VOL">VOL</option>
+                  <option value="ZAG">ZAG</option>
+                  <option value="LAT">LAT</option>
+                  <option value="GK">GK</option>
                 </select>
               </div>
             </div>
             <div>
               <label class="block text-xs font-bold uppercase mb-1">Plataforma</label>
-              <select id="regPlatform" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
+              <select id="regPlatform" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-white/20 text-sm font-semibold focus:outline-none focus:border-amber-400">
                 <option value="Mobile 📱">Mobile 📱</option>
                 <option value="PC 💻">PC 💻</option>
                 <option value="Console 🎮">Console 🎮</option>
               </select>
             </div>
-
-            <button onclick="copyRegistrationCard()" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider mt-2 shadow-lg">
+            <button onclick="copyRegistrationCard()" class="w-full py-3.5 rounded-2xl btn-accent text-sm uppercase tracking-wider mt-2">
               📋 Copiar Ficha Pronta para WhatsApp
             </button>
           </div>
@@ -846,12 +842,63 @@
       </div>
     </section>
 
+    <!-- ========================================================= -->
+    <!-- ABA 8: PAINEL ADM EXCLUSIVO (SÓ APARECE COM PIN 280515)    -->
+    <!-- ========================================================= -->
+    <section id="section-admin" class="hidden space-y-6">
+      <div class="themed-card rounded-3xl p-6 sm:p-8 border-2 border-amber-400 bg-gradient-to-r from-amber-950/40 via-slate-950/80 to-red-950/40">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/50 text-xs font-tech font-black uppercase mb-2">
+              🟢 ADM ONLINE TRANSMITINDO AO VIVO
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-tech font-black text-amber-300">⚡ CENTRAL EXCLUSIVA DO ADM — WFC+ S¹²</h2>
+            <p class="text-xs sm:text-sm opacity-85 mt-1">
+              Aprove pedidos de Owner (Liga Geral e Campeonatos), gerencie donos diretamente e abra novos torneios.
+            </p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="switchTab('campeonatos')" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-black">
+              🏆 + Abrir Campeonato
+            </button>
+            <button onclick="lockGlobalAdmin()" class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-black">
+              🔒 Sair do Modo ADM
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Caixa Privada de Pedidos de Owner (Liga Geral + Campeonatos) -->
+      <div class="themed-card rounded-3xl p-6 border-2 border-red-500/60 space-y-4">
+        <div class="flex items-center justify-between border-b border-white/15 pb-3">
+          <h3 class="text-lg sm:text-xl font-black text-amber-300 flex items-center gap-2">
+            <span>📥 Pedidos de Owner Recebidos em Tempo Real</span>
+            <span id="admInboxCountBadge" class="px-2.5 py-0.5 rounded-full bg-red-600 text-white text-xs font-black">0</span>
+          </h3>
+        </div>
+        <div id="admPendingRequestsList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Atribuição Manual Direta de Dono (Liga Geral) -->
+      <div class="themed-card rounded-3xl p-6 space-y-4">
+        <h3 class="text-lg font-black text-emerald-300">🛠️ Atribuição Direta de Dono (Liga Geral)</h3>
+        <form onsubmit="admDirectSaveOwner(event)" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+          <select id="admDirectTeamSelect" onchange="loadAdmDirectOwnerForm()" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-white/20 text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-amber-400"></select>
+          <input type="text" id="admDirectOwnerName" required placeholder="Nick do Dono Oficial" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-white/20 text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-amber-400">
+          <input type="text" id="admDirectOwnerContact" placeholder="Contato (opcional)" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-white/20 text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-amber-400">
+          <div class="flex gap-2">
+            <button type="submit" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">✅ Salvar</button>
+            <button type="button" onclick="admDirectRemoveOwner()" class="py-2.5 px-3 rounded-xl bg-red-600/80 hover:bg-red-600 text-white font-extrabold text-xs">🗑️ Liberar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
   </main>
 
-  <!-- Rodapé -->
   <footer class="border-t border-white/10 py-6 px-4 text-center text-xs opacity-75 mt-12">
     <p class="font-bold">🎅🏻🎄𝒘𝒇𝒄+| 𝑭𝑬𝑫𝑬𝑹𝑨𝑻𝑰𝑶𝑵 𝑳𝑬𝑨𝑮𝑲𝑬+| 𝑾𝑪𝑻𝑴 / 𝑆¹²🌍🇧🇷🎁</p>
-    <p class="mt-1">Portal Oficial da Liga • Sincronização Online em Tempo Real.</p>
+    <p class="mt-1">Portal Tecnológico Oficial • Sincronizado Online em Tempo Real.</p>
   </footer>
 
   <script type="module">
@@ -860,10 +907,10 @@
     import { getFirestore, collection, doc, addDoc, updateDoc, deleteDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
     // =========================================================================
-    // 1. BANCO DE DADOS COMPLETO DE TIMES, UNIFORMES (IDs) E CORES DO BONECO
+    // 1. BANCO DE TIMES, UNIFORMES (IDs) E CORES DO BONECO ROBLOX
     // =========================================================================
     const TEAMS_DATA = [
-      // --- SUL-AMERICANA ---
+      // SUL-AMERICANA
       { name: "Flamengo PCs", cat: "sulamericana", homeShirt: "136322899814810", homePants: "13219001284", awayShirt: "987041097132", awayPants: "71003553556358", colors: { h1: "#c8102e", h2: "#111111", hs: "#ffffff", a1: "#ffffff", a2: "#c8102e", as: "#111111", pattern: "hoops" } },
       { name: "Palmeiras PCs", cat: "sulamericana", homeShirt: "98885398220649", homePants: "78550697878150", awayShirt: "139084184463705", awayPants: "78550697878150", colors: { h1: "#006437", h2: "#ffffff", hs: "#ffffff", a1: "#ffffff", a2: "#006437", as: "#006437", pattern: "solid" } },
       { name: "Grêmio PCs", cat: "sulamericana", homeShirt: "85802231884029", homePants: "14512188564", awayShirt: "15957760239", awayPants: "—", colors: { h1: "#0d80bf", h2: "#111111", hs: "#111111", a1: "#ffffff", a2: "#0d80bf", as: "#ffffff", pattern: "stripes" } },
@@ -889,7 +936,7 @@
       { name: "Racing", cat: "sulamericana", homeShirt: "92289708792875", homePants: "101997365930366", awayShirt: "—", awayPants: "—", colors: { h1: "#38bdf8", h2: "#ffffff", hs: "#111111", a1: "#1e3a8a", a2: "#38bdf8", as: "#1e3a8a", pattern: "stripes" } },
       { name: "Cerro Porteño", cat: "sulamericana", homeShirt: "136669393865413", homePants: "87600895827283", awayShirt: "17344570923", awayPants: "17344102145176928291583780", colors: { h1: "#dc2626", h2: "#1d4ed8", hs: "#1d4ed8", a1: "#ffffff", a2: "#dc2626", as: "#ffffff", pattern: "stripes" } },
 
-      // --- SELEÇÕES ---
+      // SELEÇÕES
       { name: "Grécia", cat: "selecoes", homeShirt: "17285670073", homePants: "102145176928291", awayShirt: "88753490387297", awayPants: "71952961417759", colors: { h1: "#ffffff", h2: "#0284c7", hs: "#ffffff", a1: "#0284c7", a2: "#ffffff", as: "#0284c7", pattern: "solid" } },
       { name: "Noruega", cat: "selecoes", homeShirt: "110922078158253", homePants: "79389448594288", awayShirt: "111980787609780", awayPants: "109275271274700", colors: { h1: "#dc2626", h2: "#1e3a8a", hs: "#ffffff", a1: "#ffffff", a2: "#dc2626", as: "#1e3a8a", pattern: "solid" } },
       { name: "Brasil", cat: "selecoes", homeShirt: "74934267892087", homePants: "79279329682075", awayShirt: "99733525070790", awayPants: "138179536931110", colors: { h1: "#facc15", h2: "#16a34a", hs: "#1d4ed8", a1: "#1d4ed8", a2: "#facc15", as: "#ffffff", pattern: "solid" } },
@@ -914,7 +961,7 @@
       { name: "República Tcheca", cat: "selecoes", homeShirt: "110973365655486", homePants: "99619991683765", awayShirt: "118683419325800", awayPants: "99619991683765", colors: { h1: "#dc2626", h2: "#1d4ed8", hs: "#1d4ed8", a1: "#ffffff", a2: "#dc2626", as: "#ffffff", pattern: "solid" } },
       { name: "Áustria", cat: "selecoes", homeShirt: "80277597246236", homePants: "99619991683765", awayShirt: "119816479698584", awayPants: "99619991683765", colors: { h1: "#dc2626", h2: "#ffffff", hs: "#ffffff", a1: "#111111", a2: "#38bdf8", as: "#111111", pattern: "solid" } },
 
-      // --- TIMES INTERNACIONAIS ---
+      // INTERNACIONAIS
       { name: "Fiorentina", cat: "internacionais", homeShirt: "105897351244069", homePants: "99619991683765", awayShirt: "131413695660492", awayPants: "99619991683765", colors: { h1: "#6d28d9", h2: "#ffffff", hs: "#6d28d9", a1: "#ffffff", a2: "#6d28d9", as: "#ffffff", pattern: "solid" } },
       { name: "Atlético de Madrid", cat: "internacionais", homeShirt: "139775418659574", homePants: "99619991683765", awayShirt: "18952673544", awayPants: "99619991683765", colors: { h1: "#dc2626", h2: "#ffffff", hs: "#1e3a8a", a1: "#1e3a8a", a2: "#dc2626", as: "#1e3a8a", pattern: "stripes" } },
       { name: "Frankfurt", cat: "internacionais", homeShirt: "114619306391402", homePants: "99619991683765", awayShirt: "79220626679474", awayPants: "99619991683765", colors: { h1: "#111111", h2: "#dc2626", hs: "#111111", a1: "#ffffff", a2: "#111111", as: "#ffffff", pattern: "stripes" } },
@@ -925,18 +972,18 @@
     ];
 
     // =========================================================================
-    // 2. CONEXÃO ONLINE EM TEMPO REAL (FIREBASE FIRESTORE) & ESTADO ADM
+    // 2. CONEXÃO FIREBASE ONLINE + INDICADOR ADM ONLINE AO VIVO
     // =========================================================================
     const CORRECT_PIN = "280515";
     let isAdminUnlocked = false;
     let db = null;
     let auth = null;
     let currentUser = null;
+    let admHeartbeatTimer = null;
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'wfc-federation-league-s12';
 
     async function initOnlineDatabase() {
       const badge = document.getElementById("onlineSyncBadge");
-      const topBadge = document.getElementById("topOnlineBadge");
       try {
         if (typeof __firebase_config !== 'undefined') {
           const firebaseConfig = JSON.parse(__firebase_config);
@@ -951,31 +998,86 @@
           }
           currentUser = auth.currentUser;
 
-          badge.innerHTML = `🟢 ONLINE EM TEMPO REAL (Firebase Sincronizado)`;
-          topBadge.innerHTML = `🟢 Online`;
+          badge.innerHTML = `🟢 ONLINE EM TEMPO REAL (Sincronizado)`;
+          subscribeToAdmPresence();
           subscribeToOnlineOffers();
           subscribeToOnlineBracket();
           subscribeToOnlineOwners();
           subscribeToOnlineOwnerRequests();
+          subscribeToOnlineChampionships();
         } else {
           badge.innerHTML = `🟡 MODO LOCAL`;
-          topBadge.innerHTML = `🟡 Local`;
-          renderOffers();
-          renderOwnersDirectory();
-          updateMarketOwnersPreview();
+          renderAllLocalFallback();
         }
       } catch (err) {
         console.error("Erro ao conectar online:", err);
-        badge.innerHTML = `🟡 MODO OFFLINE DE SEGURANÇA`;
-        topBadge.innerHTML = `🟡 Offline`;
-        renderOffers();
-        renderOwnersDirectory();
-        updateMarketOwnersPreview();
+        badge.innerHTML = `🟡 MODO OFFLINE`;
+        renderAllLocalFallback();
       }
     }
 
+    function renderAllLocalFallback() {
+      renderOffers();
+      renderOwnersDirectory();
+      renderChampionships();
+      updateMarketOwnersPreview();
+    }
+
+    // Telemetria de presença do ADM ao vivo
+    async function broadcastAdmPresence(isOnline) {
+      if (!db || !currentUser) return;
+      try {
+        const ref = doc(db, 'artifacts', appId, 'public', 'data', 'system_status', 'adm_presence');
+        await setDoc(ref, {
+          online: isOnline,
+          lastSeen: isOnline ? Date.now() : 0
+        });
+      } catch (err) {
+        console.error(err);
+      }
+    }
+
+    function subscribeToAdmPresence() {
+      if (!db || !currentUser) return;
+      const ref = doc(db, 'artifacts', appId, 'public', 'data', 'system_status', 'adm_presence');
+      onSnapshot(ref, (snap) => {
+        const data = snap.exists() ? snap.data() : null;
+        const isLive = data && data.online && (Date.now() - (data.lastSeen || 0) < 90000);
+        updateAdmPresenceUI(isLive || isAdminUnlocked);
+      }, (err) => console.error(err));
+    }
+
+    function updateAdmPresenceUI(isOnline) {
+      const badge = document.getElementById("admPresenceBadge");
+      if (!badge) return;
+      if (isOnline) {
+        badge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/50 text-[11px] font-extrabold shadow shadow-emerald-500/20";
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span><span>🟢 ADM ONLINE AGORA</span>`;
+      } else {
+        badge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800/90 text-slate-300 border border-white/15 text-[11px] font-extrabold";
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-slate-400"></span><span>ADM Offline</span>`;
+      }
+    }
+
+    function playNotificationChime() {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(880, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1320, ctx.currentTime + 0.15);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.3);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.3);
+      } catch (e) {}
+    }
+
     // =========================================================================
-    // 3. CONTROLE GLOBAL DE MODO ADM (PIN 280515)
+    // 3. MODO ADM EXCLUSIVO (PIN 280515)
     // =========================================================================
     window.openAdmModal = function() {
       document.getElementById("globalAdmPinError").classList.add("hidden");
@@ -994,7 +1096,7 @@
 
     window.handleTopAdmClick = function() {
       if (isAdminUnlocked) {
-        switchTab("donos");
+        switchTab("admin");
       } else {
         openAdmModal();
       }
@@ -1006,8 +1108,8 @@
       if (val === CORRECT_PIN) {
         unlockGlobalAdmin();
         closeAdmModal();
-        switchTab("donos");
-        showToast("🔓 Modo ADM Desbloqueado! Caixa privada de pedidos liberada.");
+        switchTab("admin");
+        showToast("⚡ Painel ADM Exclusivo Ativado! Você está ONLINE.");
       } else {
         document.getElementById("globalAdmPinError").classList.remove("hidden");
       }
@@ -1015,50 +1117,341 @@
 
     function unlockGlobalAdmin() {
       isAdminUnlocked = true;
-      // Atualiza botão do topo
-      const topBtn = document.getElementById("topAdmBtn");
-      topBtn.classList.remove("bg-white/10", "text-amber-300");
-      topBtn.classList.add("bg-amber-400", "text-slate-950");
-      topBtn.firstElementChild.textContent = "🔓 ADM Ativo";
+      broadcastAdmPresence(true);
+      updateAdmPresenceUI(true);
 
-      // Libera caixa privada na aba Donos
-      document.getElementById("admPrivateOwnerBox").classList.remove("hidden");
-      document.getElementById("admUnlockPromptBar").classList.add("hidden");
-      loadAdmDirectOwnerForm();
-      renderAdmPendingRequests();
+      clearInterval(admHeartbeatTimer);
+      admHeartbeatTimer = setInterval(() => {
+        if (isAdminUnlocked) broadcastAdmPresence(true);
+      }, 30000);
+
+      const topBtn = document.getElementById("topAdmBtn");
+      topBtn.classList.remove("bg-amber-400/15", "text-amber-300");
+      topBtn.classList.add("bg-amber-400", "text-slate-950");
+      topBtn.firstElementChild.textContent = "⚡ Painel ADM";
+
+      // Mostra aba exclusiva ADM e box de criar campeonato
+      const admTab = document.getElementById("tab-admin");
+      admTab.classList.remove("hidden");
+      admTab.classList.add("flex");
+
+      document.getElementById("admCreateChampionshipBox").classList.remove("hidden");
+      document.getElementById("champAdmQuickAction").classList.add("hidden");
 
       // Libera Chaveamento
       document.getElementById("navBracketIcon").textContent = "🔓";
       document.getElementById("pinLockScreen").classList.add("hidden");
       document.getElementById("bracketUnlocked").classList.remove("hidden");
+
+      loadAdmDirectOwnerForm();
+      renderAdmPendingRequests();
       renderBracket();
+      renderChampionships();
       updateAdminBadges();
     }
 
     window.lockGlobalAdmin = function() {
       isAdminUnlocked = false;
+      clearInterval(admHeartbeatTimer);
+      broadcastAdmPresence(false);
+      updateAdmPresenceUI(false);
+
       const topBtn = document.getElementById("topAdmBtn");
-      topBtn.classList.add("bg-white/10", "text-amber-300");
+      topBtn.classList.add("bg-amber-400/15", "text-amber-300");
       topBtn.classList.remove("bg-amber-400", "text-slate-950");
       topBtn.firstElementChild.textContent = "🔒 Modo ADM";
 
-      document.getElementById("admPrivateOwnerBox").classList.add("hidden");
-      document.getElementById("admUnlockPromptBar").classList.remove("hidden");
+      const admTab = document.getElementById("tab-admin");
+      admTab.classList.add("hidden");
+      admTab.classList.remove("flex");
+
+      document.getElementById("admCreateChampionshipBox").classList.add("hidden");
+      document.getElementById("champAdmQuickAction").classList.remove("hidden");
 
       document.getElementById("navBracketIcon").textContent = "🔒";
       document.getElementById("pinInput").value = "";
       document.getElementById("pinLockScreen").classList.remove("hidden");
       document.getElementById("bracketUnlocked").classList.add("hidden");
+
       updateAdminBadges();
-      showToast("🔒 Modo ADM bloqueado.");
+      renderChampionships();
+      switchTab("mercado");
+      showToast("🔒 Modo ADM encerrado.");
     };
 
+    window.addEventListener("beforeunload", () => {
+      if (isAdminUnlocked) broadcastAdmPresence(false);
+    });
+
     // =========================================================================
-    // 4. DONOS DOS TIMES + PEDIDOS PRIVADOS PARA APROVAÇÃO DO ADM
+    // 4. CAMPEONATOS (SÓ ADM ABRE + PEDIDOS DE OWNER POR TORNEIO)
     // =========================================================================
-    let teamOwnersMap = {}; // { "Flamengo PCs": { teamName, owner, contact, updatedAt } }
-    let pendingOwnerRequests = []; // Fila privada sincronizada online (só exibida ao ADM)
+    let championshipsList = [];
+
+    function initChampionshipTeamCheckboxes() {
+      const grid = document.getElementById("champTeamsCheckboxGrid");
+      if (!grid) return;
+      grid.innerHTML = TEAMS_DATA.map(t => `
+        <label class="flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-slate-950/90 border border-white/15 hover:border-amber-400/50 cursor-pointer text-xs font-semibold">
+          <input type="checkbox" value="${t.name}" data-cat="${t.cat}" onchange="updateSelectedChampTeamsCount()" class="champ-team-cb accent-amber-400 rounded">
+          <span class="truncate">${t.name}</span>
+        </label>
+      `).join("");
+    }
+
+    window.updateSelectedChampTeamsCount = function() {
+      const count = document.querySelectorAll(".champ-team-cb:checked").length;
+      document.getElementById("selectedChampTeamsCount").textContent = count;
+    };
+
+    window.quickSelectChampCategory = function(cat) {
+      document.querySelectorAll(`.champ-team-cb[data-cat="${cat}"]`).forEach(cb => cb.checked = true);
+      updateSelectedChampTeamsCount();
+    };
+
+    window.clearChampTeamSelection = function() {
+      document.querySelectorAll(".champ-team-cb").forEach(cb => cb.checked = false);
+      updateSelectedChampTeamsCount();
+    };
+
+    function subscribeToOnlineChampionships() {
+      if (!db || !currentUser) return;
+      const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'championships');
+      onSnapshot(colRef, (snapshot) => {
+        const list = [];
+        snapshot.forEach(d => list.push({ id: d.id, ...d.data() }));
+        list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        championshipsList = list;
+        renderChampionships();
+      }, (err) => console.error(err));
+    }
+
+    window.createChampionship = async function(e) {
+      e.preventDefault();
+      if (!isAdminUnlocked) {
+        openAdmModal();
+        return;
+      }
+
+      const name = document.getElementById("champNameInput").value.trim();
+      const startStage = document.getElementById("champStartStageSelect").value;
+      const selectedTeams = Array.from(document.querySelectorAll(".champ-team-cb:checked")).map(cb => cb.value);
+
+      if (!name) return;
+      if (selectedTeams.length < 2) {
+        showToast("⚠️ Selecione pelo menos 2 times para abrir o campeonato!");
+        return;
+      }
+
+      const btn = document.getElementById("createChampBtn");
+      btn.disabled = true;
+      btn.textContent = "⏳ Abrindo Campeonato...";
+
+      const teamsObj = {};
+      selectedTeams.forEach(tName => {
+        teamsObj[tName] = { owner: "", contact: "" };
+      });
+
+      const payload = {
+        name,
+        startStage,
+        status: "Aberto — Inscrições de Owner",
+        teams: teamsObj,
+        createdAt: Date.now()
+      };
+
+      try {
+        if (db && currentUser) {
+          await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'championships'), payload);
+        } else {
+          championshipsList.unshift({ id: String(Date.now()), ...payload });
+          renderChampionships();
+        }
+        document.getElementById("champNameInput").value = "";
+        clearChampTeamSelection();
+        showToast(`🏆 Campeonato "${name}" aberto com sucesso!`);
+      } catch (err) {
+        console.error(err);
+        showToast("❌ Erro ao abrir campeonato.");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🏆 Abrir Campeonato Oficialmente";
+      }
+    };
+
+    window.deleteChampionship = async function(champId) {
+      if (!isAdminUnlocked) return;
+      try {
+        if (db && currentUser) {
+          await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'championships', champId));
+        } else {
+          championshipsList = championshipsList.filter(c => c.id !== champId);
+          renderChampionships();
+        }
+        showToast("🗑️ Campeonato encerrado e removido.");
+      } catch (err) {
+        console.error(err);
+      }
+    };
+
+    window.submitChampOwnerRequest = async function(e, champId, champName) {
+      e.preventDefault();
+      const form = e.target;
+      const teamName = form.querySelector("select").value;
+      const nick = form.querySelector("input[name='nick']").value.trim();
+      const contact = form.querySelector("input[name='contact']").value.trim();
+
+      if (!teamName || !nick) return;
+
+      const nowStr = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+      const payload = {
+        scope: "Campeonato",
+        champId,
+        champName,
+        teamName,
+        nick,
+        contact,
+        createdAt: Date.now(),
+        timeStr: `Hoje às ${nowStr}`
+      };
+
+      try {
+        if (db && currentUser) {
+          await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'owner_requests'), payload);
+        } else {
+          pendingOwnerRequests.unshift({ reqId: String(Date.now()), ...payload });
+          updateAdminBadges();
+          if (isAdminUnlocked) renderAdmPendingRequests();
+        }
+        form.reset();
+        showToast(`📩 Pedido de Owner para ${teamName} no torneio "${champName}" enviado ao ADM!`);
+      } catch (err) {
+        console.error(err);
+      }
+    };
+
+    window.admRemoveChampTeamOwner = async function(champId, teamName) {
+      if (!isAdminUnlocked) return;
+      const champ = championshipsList.find(c => c.id === champId);
+      if (!champ || !champ.teams) return;
+
+      const updatedTeams = { ...champ.teams, [teamName]: { owner: "", contact: "" } };
+      try {
+        if (db && currentUser) {
+          await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'championships', champId), { teams: updatedTeams });
+        } else {
+          champ.teams = updatedTeams;
+          renderChampionships();
+        }
+        showToast(`🟢 Vaga do ${teamName} liberada no campeonato.`);
+      } catch (err) {
+        console.error(err);
+      }
+    };
+
+    function renderChampionships() {
+      const container = document.getElementById("championshipsList");
+      if (!container) return;
+
+      if (championshipsList.length === 0) {
+        container.innerHTML = `
+          <div class="themed-card rounded-3xl p-10 text-center space-y-2 border-dashed border-2 border-white/20">
+            <div class="text-4xl">🏆</div>
+            <h3 class="text-lg font-black">Nenhum Campeonato Aberto no Momento</h3>
+            <p class="text-xs opacity-75 max-w-md mx-auto">
+              Aguarde o ADM abrir a próxima copa ou torneio oficial da <strong>WFC+ S¹²</strong>.
+            </p>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = championshipsList.map(champ => {
+        const teamsMap = champ.teams || {};
+        const teamNames = Object.keys(teamsMap);
+        const freeTeams = teamNames.filter(t => !teamsMap[t] || !teamsMap[t].owner);
+        const occupiedCount = teamNames.length - freeTeams.length;
+
+        return `
+          <div class="themed-card rounded-3xl p-6 border-2 border-sky-400/40 space-y-5">
+            <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black uppercase">
+                    🚀 Começa em: ${champ.startStage}
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-extrabold">
+                    👑 ${occupiedCount}/${teamNames.length} Times com Owner
+                  </span>
+                </div>
+                <h3 class="text-2xl font-black tracking-tight">${champ.name}</h3>
+              </div>
+              ${isAdminUnlocked ? `
+                <button onclick="deleteChampionship('${champ.id}')" class="px-3.5 py-2 rounded-xl bg-red-600/80 hover:bg-red-600 text-white text-xs font-extrabold">
+                  🗑️ Encerrar Torneio
+                </button>` : ''}
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <!-- Times Participantes & Owners do Campeonato -->
+              <div class="lg:col-span-8 space-y-2.5">
+                <h4 class="text-xs font-tech font-bold uppercase tracking-wider text-sky-300">🛡️ Times Participantes (${teamNames.length})</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+                  ${teamNames.map(tName => {
+                    const info = teamsMap[tName];
+                    const hasOwner = info && info.owner;
+                    return `
+                      <div class="p-3 rounded-2xl bg-black/40 border ${hasOwner ? 'border-emerald-400/40' : 'border-white/10'} flex items-center justify-between gap-2">
+                        <div class="min-w-0">
+                          <div class="font-extrabold text-xs truncate">${tName}</div>
+                          ${hasOwner
+                            ? `<div class="text-[11px] font-bold text-emerald-300 truncate">👑 ${info.owner}</div>`
+                            : `<div class="text-[11px] font-semibold text-amber-300">🟢 Vaga Livre</div>`
+                          }
+                        </div>
+                        ${isAdminUnlocked && hasOwner ? `
+                          <button onclick="admRemoveChampTeamOwner('${champ.id}', '${tName}')" class="text-[10px] px-2 py-1 rounded bg-red-600/70 hover:bg-red-600 text-white font-bold" title="Liberar vaga">✕</button>
+                        ` : ''}
+                      </div>
+                    `;
+                  }).join("")}
+                </div>
+              </div>
+
+              <!-- Formulário para Pedir Owner neste Campeonato -->
+              <div class="lg:col-span-4 bg-black/40 rounded-2xl p-4 border border-amber-400/30">
+                <h4 class="text-sm font-black text-amber-300 mb-1">🙋‍♂️ Pedir Owner neste Torneio</h4>
+                <p class="text-[11px] opacity-75 mb-3">Escolha um time livre deste campeonato para enviar seu pedido ao ADM.</p>
+
+                ${freeTeams.length === 0 ? `
+                  <div class="p-3 rounded-xl bg-white/5 text-xs font-bold text-center opacity-80">
+                    Todos os times deste campeonato já têm Owner!
+                  </div>
+                ` : `
+                  <form onsubmit="submitChampOwnerRequest(event, '${champ.id}', '${champ.name.replace(/'/g, "\\'")}')" class="space-y-2.5">
+                    <select required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-white/20 text-white text-xs font-bold focus:outline-none focus:border-amber-400">
+                      ${freeTeams.map(t => `<option value="${t}">${t}</option>`).join("")}
+                    </select>
+                    <input type="text" name="nick" required placeholder="Seu Nick no Roblox *" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-white/20 text-white text-xs font-semibold focus:outline-none focus:border-amber-400">
+                    <input type="text" name="contact" placeholder="WhatsApp / Contato (opcional)" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-white/20 text-white text-xs font-semibold focus:outline-none focus:border-amber-400">
+                    <button type="submit" class="w-full py-2.5 rounded-xl btn-accent text-xs uppercase tracking-wider">
+                      📩 Pedir Vaga ao ADM
+                    </button>
+                  </form>
+                `}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 5. DONOS DOS TIMES (LIGA GERAL) & FILA PRIVADA DO ADM
+    // =========================================================================
+    let teamOwnersMap = {};
+    let pendingOwnerRequests = [];
     let currentOwnerStatusFilter = "todos";
+    let prevPendingCount = 0;
 
     function getTeamOwnerInfo(teamName) {
       return teamOwnersMap[teamName] || null;
@@ -1077,7 +1470,7 @@
         });
         teamOwnersMap = map;
         refreshAllOwnerViews();
-      }, (err) => console.error("Erro ao sincronizar donos:", err));
+      }, (err) => console.error(err));
     }
 
     function subscribeToOnlineOwnerRequests() {
@@ -1085,16 +1478,18 @@
       const reqCol = collection(db, 'artifacts', appId, 'public', 'data', 'owner_requests');
       onSnapshot(reqCol, (snapshot) => {
         const list = [];
-        snapshot.forEach(docSnap => {
-          list.push({ reqId: docSnap.id, ...docSnap.data() });
-        });
+        snapshot.forEach(docSnap => list.push({ reqId: docSnap.id, ...docSnap.data() }));
         list.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+
+        if (isAdminUnlocked && list.length > prevPendingCount) {
+          playNotificationChime();
+          showToast("🔔 Novo pedido de Owner chegou no Painel ADM!");
+        }
+        prevPendingCount = list.length;
         pendingOwnerRequests = list;
         updateAdminBadges();
-        if (isAdminUnlocked) {
-          renderAdmPendingRequests();
-        }
-      }, (err) => console.error("Erro ao sincronizar pedidos de owner:", err));
+        if (isAdminUnlocked) renderAdmPendingRequests();
+      }, (err) => console.error(err));
     }
 
     function updateAdminBadges() {
@@ -1105,7 +1500,6 @@
 
       if (inboxBadge) inboxBadge.textContent = count;
 
-      // Os badges vermelhos de notificação só aparecem quando o ADM desbloqueia com o PIN
       if (isAdminUnlocked && count > 0) {
         topBadge.textContent = count;
         topBadge.classList.remove("hidden");
@@ -1123,9 +1517,7 @@
       renderTeamsList();
       renderKits();
       updateMarketOwnersPreview();
-      if (isAdminUnlocked) {
-        loadAdmDirectOwnerForm();
-      }
+      if (isAdminUnlocked) loadAdmDirectOwnerForm();
     }
 
     function populateFreeTeamsRequestSelect() {
@@ -1145,34 +1537,28 @@
         reqSel.innerHTML = groups.map(g =>
           `<optgroup label="${g.label}">${g.items.map(t => `<option value="${t.name}">${t.name}</option>`).join("")}</optgroup>`
         ).join("");
-        if (currentVal && !getTeamOwnerInfo(currentVal)) {
-          reqSel.value = currentVal;
-        }
+        if (currentVal && !getTeamOwnerInfo(currentVal)) reqSel.value = currentVal;
       }
     }
 
-    // Envio de Pedido de Owner por qualquer jogador (vai para a fila privada do ADM sem assumir o time)
-    window.submitOwnerRequest = async function(e) {
+    window.submitOwnerRequest = async function(e, scope = "Liga Geral") {
       e.preventDefault();
       const teamName = document.getElementById("requestOwnerTeamSelect").value;
       const nick = document.getElementById("requestOwnerNick").value.trim();
       const contact = document.getElementById("requestOwnerContact").value.trim();
 
-      if (!teamName) {
-        showToast("⚠️ Nenhum time livre selecionado!");
-        return;
-      }
-      if (getTeamOwnerInfo(teamName)) {
-        showToast("⚠️ Este time já possui um Dono oficial!");
+      if (!teamName || getTeamOwnerInfo(teamName)) {
+        showToast("⚠️ Este time não está mais livre!");
         return;
       }
 
       const btn = document.getElementById("submitOwnerReqBtn");
       btn.disabled = true;
-      btn.textContent = "⏳ Enviando pedido ao ADM...";
+      btn.textContent = "⏳ Enviando...";
 
       const nowStr = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
       const payload = {
+        scope,
         teamName,
         nick,
         contact,
@@ -1182,8 +1568,7 @@
 
       try {
         if (db && currentUser) {
-          const reqCol = collection(db, 'artifacts', appId, 'public', 'data', 'owner_requests');
-          await addDoc(reqCol, payload);
+          await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'owner_requests'), payload);
         } else {
           pendingOwnerRequests.unshift({ reqId: String(Date.now()), ...payload });
           updateAdminBadges();
@@ -1194,14 +1579,12 @@
         showToast(`📩 Pedido para ser Owner do ${teamName} enviado ao ADM!`);
       } catch (err) {
         console.error(err);
-        showToast("❌ Erro ao enviar pedido online.");
       } finally {
         btn.disabled = false;
-        btn.textContent = "📩 Enviar Pedido de Owner ao ADM";
+        btn.textContent = "📩 Enviar Pedido ao ADM";
       }
     };
 
-    // Atalho nos cards públicos para pedir Owner de um time livre
     window.requestOwnerForTeam = function(teamName) {
       switchTab("donos");
       const sel = document.getElementById("requestOwnerTeamSelect");
@@ -1212,7 +1595,6 @@
       }
     };
 
-    // Renderiza a Caixa Privada do ADM (somente quando isAdminUnlocked === true)
     function renderAdmPendingRequests() {
       if (!isAdminUnlocked) return;
       const container = document.getElementById("admPendingRequestsList");
@@ -1220,73 +1602,100 @@
 
       if (pendingOwnerRequests.length === 0) {
         container.innerHTML = `
-          <div class="col-span-full bg-black/30 rounded-2xl p-5 text-center text-xs opacity-75 border border-white/10">
-            📭 Nenhum pedido de Owner pendente no momento. Assim que alguém pedir um time, aparecerá aqui na hora!
+          <div class="col-span-full bg-black/35 rounded-2xl p-6 text-center text-xs opacity-75 border border-white/10">
+            📭 Nenhum pedido pendente no momento. Assim que alguém pedir Owner (na Liga ou em Campeonatos), chegará aqui na hora!
           </div>`;
         return;
       }
 
-      container.innerHTML = pendingOwnerRequests.map(req => `
-        <div class="bg-slate-950/90 border border-amber-400/50 rounded-2xl p-4 flex flex-col justify-between gap-3 shadow-lg">
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black uppercase">🔔 Novo Pedido</span>
-              <span class="text-[11px] opacity-70">${req.timeStr || ''}</span>
+      container.innerHTML = pendingOwnerRequests.map(req => {
+        const isChamp = req.scope === "Campeonato";
+        return `
+          <div class="bg-slate-950 border border-amber-400/50 rounded-2xl p-4 flex flex-col justify-between gap-3 shadow-lg">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full ${isChamp ? 'bg-sky-400 text-slate-950' : 'bg-amber-400 text-slate-950'} text-[10px] font-black uppercase">
+                  ${isChamp ? `🏆 Campeonato: ${req.champName}` : '👑 Liga Geral WFC'}
+                </span>
+                <span class="text-[11px] opacity-70">${req.timeStr || ''}</span>
+              </div>
+              <p class="mt-2.5 text-sm font-bold leading-snug">
+                <span class="text-emerald-300 font-black">${req.nick}</span> pediu para ser Owner do <span class="text-amber-300 font-black">${req.teamName}</span>
+              </p>
+              ${req.contact ? `<p class="text-xs opacity-80 mt-1">📱 Contato: <span class="font-semibold">${req.contact}</span></p>` : ''}
             </div>
-            <p class="mt-2 text-sm font-bold leading-snug">
-              <span class="text-emerald-300 font-black">${req.nick}</span> pediu para ser Owner do <span class="text-amber-300 font-black">${req.teamName}</span>
-            </p>
-            ${req.contact ? `<p class="text-xs opacity-80 mt-1">📱 Contato: <span class="font-semibold">${req.contact}</span></p>` : ''}
+            <div class="flex gap-2 pt-2 border-t border-white/10">
+              <button onclick="approveOwnerRequest('${req.reqId}')" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs transition">
+                ✅ Aprovar Dono
+              </button>
+              <button onclick="rejectOwnerRequest('${req.reqId}')" class="px-3.5 py-2 rounded-xl bg-red-600/80 hover:bg-red-600 text-white font-extrabold text-xs transition">
+                ❌ Recusar
+              </button>
+            </div>
           </div>
-          <div class="flex gap-2 pt-2 border-t border-white/10">
-            <button onclick="approveOwnerRequest('${req.reqId}')" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs transition">
-              ✅ Aprovar Dono
-            </button>
-            <button onclick="rejectOwnerRequest('${req.reqId}')" class="px-3.5 py-2 rounded-xl bg-red-600/80 hover:bg-red-600 text-white font-extrabold text-xs transition">
-              ❌ Recusar
-            </button>
-          </div>
-        </div>
-      `).join("");
+        `;
+      }).join("");
     }
 
-    // ADM Aprova o Pedido -> Oficializa o dono e limpa outros pedidos pendentes para o mesmo time
     window.approveOwnerRequest = async function(reqId) {
       if (!isAdminUnlocked) return;
       const req = pendingOwnerRequests.find(r => r.reqId === reqId);
       if (!req) return;
 
-      const docId = req.teamName.replace(/[^a-zA-Z0-9]/g, "_").toLowerCase();
-      const ownerPayload = {
-        teamName: req.teamName,
-        owner: req.nick,
-        contact: req.contact || "",
-        updatedAt: Date.now()
-      };
-
       try {
-        if (db && currentUser) {
-          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'team_owners', docId), ownerPayload);
-          // Remove este pedido e outros pedidos pendentes para o mesmo time
-          const sameTeamReqs = pendingOwnerRequests.filter(r => r.teamName === req.teamName);
-          for (const item of sameTeamReqs) {
-            await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'owner_requests', item.reqId));
+        if (req.scope === "Campeonato" && req.champId) {
+          const champ = championshipsList.find(c => c.id === req.champId);
+          if (champ) {
+            const updatedTeams = {
+              ...(champ.teams || {}),
+              [req.teamName]: { owner: req.nick, contact: req.contact || "" }
+            };
+            if (db && currentUser) {
+              await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'championships', req.champId), { teams: updatedTeams });
+            } else {
+              champ.teams = updatedTeams;
+              renderChampionships();
+            }
           }
+          if (db && currentUser) {
+            const sameReqs = pendingOwnerRequests.filter(r => r.champId === req.champId && r.teamName === req.teamName);
+            for (const item of sameReqs) {
+              await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'owner_requests', item.reqId));
+            }
+          } else {
+            pendingOwnerRequests = pendingOwnerRequests.filter(r => !(r.champId === req.champId && r.teamName === req.teamName));
+            updateAdminBadges();
+            renderAdmPendingRequests();
+          }
+          showToast(`🏆 Aprovado! ${req.nick} é Owner do ${req.teamName} em "${req.champName}"!`);
         } else {
-          teamOwnersMap[req.teamName] = ownerPayload;
-          pendingOwnerRequests = pendingOwnerRequests.filter(r => r.teamName !== req.teamName);
-          updateAdminBadges();
-          renderAdmPendingRequests();
-          refreshAllOwnerViews();
+          const docId = req.teamName.replace(/[^a-zA-Z0-9]/g, "_").toLowerCase();
+          const ownerPayload = {
+            teamName: req.teamName,
+            owner: req.nick,
+            contact: req.contact || "",
+            updatedAt: Date.now()
+          };
+          if (db && currentUser) {
+            await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'team_owners', docId), ownerPayload);
+            const sameReqs = pendingOwnerRequests.filter(r => r.scope !== "Campeonato" && r.teamName === req.teamName);
+            for (const item of sameReqs) {
+              await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'owner_requests', item.reqId));
+            }
+          } else {
+            teamOwnersMap[req.teamName] = ownerPayload;
+            pendingOwnerRequests = pendingOwnerRequests.filter(r => !(r.scope !== "Campeonato" && r.teamName === req.teamName));
+            updateAdminBadges();
+            renderAdmPendingRequests();
+            refreshAllOwnerViews();
+          }
+          showToast(`👑 Aprovado! ${req.nick} agora é Dono oficial do ${req.teamName}!`);
         }
-        showToast(`👑 Aprovado! ${req.nick} agora é o Dono oficial do ${req.teamName}!`);
       } catch (err) {
         console.error(err);
-        showToast("❌ Erro ao aprovar pedido.");
       }
     };
 
-    // ADM Recusa o Pedido
     window.rejectOwnerRequest = async function(reqId) {
       if (!isAdminUnlocked) return;
       try {
@@ -1297,13 +1706,12 @@
           updateAdminBadges();
           renderAdmPendingRequests();
         }
-        showToast("❌ Pedido recusado e removido.");
+        showToast("❌ Pedido recusado.");
       } catch (err) {
         console.error(err);
       }
     };
 
-    // Controle Manual Direto do ADM
     window.loadAdmDirectOwnerForm = function() {
       const sel = document.getElementById("admDirectTeamSelect");
       if (!sel) return;
@@ -1322,7 +1730,6 @@
 
       const docId = teamName.replace(/[^a-zA-Z0-9]/g, "_").toLowerCase();
       const payload = { teamName, owner, contact, updatedAt: Date.now() };
-
       try {
         if (db && currentUser) {
           await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'team_owners', docId), payload);
@@ -1330,7 +1737,7 @@
           teamOwnersMap[teamName] = payload;
           refreshAllOwnerViews();
         }
-        showToast(`👑 Dono do ${teamName} atualizado para ${owner}!`);
+        showToast(`👑 Dono do ${teamName} definido: ${owner}!`);
       } catch (err) {
         console.error(err);
       }
@@ -1340,7 +1747,6 @@
       if (!isAdminUnlocked) return;
       const teamName = document.getElementById("admDirectTeamSelect").value;
       const docId = teamName.replace(/[^a-zA-Z0-9]/g, "_").toLowerCase();
-
       try {
         if (db && currentUser) {
           await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'team_owners', docId));
@@ -1350,7 +1756,7 @@
         }
         document.getElementById("admDirectOwnerName").value = "";
         document.getElementById("admDirectOwnerContact").value = "";
-        showToast(`🟢 ${teamName} liberado (Sem Dono).`);
+        showToast(`🟢 ${teamName} liberado.`);
       } catch (err) {
         console.error(err);
       }
@@ -1376,29 +1782,17 @@
 
       const total = TEAMS_DATA.length;
       const occupiedCount = TEAMS_DATA.filter(t => !!getTeamOwnerInfo(t.name)).length;
-      const freeCount = total - occupiedCount;
-
       document.getElementById("statTotalTeamsOwners").textContent = total;
       document.getElementById("statOccupiedTeams").textContent = occupiedCount;
-      document.getElementById("statFreeTeams").textContent = freeCount;
+      document.getElementById("statFreeTeams").textContent = total - occupiedCount;
 
       const search = (document.getElementById("ownerSearchInput")?.value || "").toLowerCase().trim();
-
       const filtered = TEAMS_DATA.filter(t => {
         const info = getTeamOwnerInfo(t.name);
-        const isOccupied = !!info;
-        if (currentOwnerStatusFilter === "ocupados" && !isOccupied) return false;
-        if (currentOwnerStatusFilter === "livres" && isOccupied) return false;
-
-        const matchName = t.name.toLowerCase().includes(search);
-        const matchOwner = info && (info.owner.toLowerCase().includes(search) || (info.contact || "").toLowerCase().includes(search));
-        return matchName || matchOwner;
+        if (currentOwnerStatusFilter === "ocupados" && !info) return false;
+        if (currentOwnerStatusFilter === "livres" && info) return false;
+        return t.name.toLowerCase().includes(search) || (info && info.owner.toLowerCase().includes(search));
       });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-full themed-card rounded-2xl p-8 text-center text-sm font-bold opacity-75">Nenhum time encontrado neste filtro.</div>`;
-        return;
-      }
 
       grid.innerHTML = filtered.map(team => {
         const info = getTeamOwnerInfo(team.name);
@@ -1411,16 +1805,13 @@
               </div>
               <div class="mt-1.5">
                 ${info
-                  ? `<div class="text-xs font-extrabold text-emerald-300 truncate">👑 Dono: ${info.owner}</div>
-                     ${info.contact ? `<div class="text-[11px] opacity-75 truncate">📱 ${info.contact}</div>` : ''}`
+                  ? `<div class="text-xs font-extrabold text-emerald-300 truncate">👑 Dono: ${info.owner}</div>`
                   : `<span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300">🟢 Time Livre</span>`
                 }
               </div>
             </div>
             ${!info
-              ? `<button onclick="requestOwnerForTeam('${team.name}')" class="px-3 py-2 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs shrink-0 hover:brightness-110 transition">
-                  + Pedir Owner
-                 </button>`
+              ? `<button onclick="requestOwnerForTeam('${team.name}')" class="px-3 py-2 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs shrink-0 hover:brightness-110 transition">+ Pedir Owner</button>`
               : `<span class="px-2.5 py-1 rounded-lg bg-white/10 text-[10px] font-bold opacity-75 shrink-0">Ocupado</span>`
             }
           </div>
@@ -1436,25 +1827,165 @@
 
       if (buyerBadge && buyer) {
         const info = getTeamOwnerInfo(buyer);
-        buyerBadge.innerHTML = info
-          ? `👑 Dono: <span class="text-white">${info.owner}</span>`
-          : `🟢 Livre / Sem Dono`;
+        buyerBadge.innerHTML = info ? `👑 Dono: <span class="text-white">${info.owner}</span>` : `🟢 Livre / Sem Dono`;
       }
-
       if (sellerBadge && seller) {
         if (seller === "Agente Livre (Sem Clube)") {
-          sellerBadge.innerHTML = `🆓 Passe Livre (Sem Clube)`;
+          sellerBadge.innerHTML = `🆓 Passe Livre`;
         } else {
           const info = getTeamOwnerInfo(seller);
-          sellerBadge.innerHTML = info
-            ? `👑 Dono: <span class="text-white">${info.owner}</span>`
-            : `🟢 Livre / Sem Dono`;
+          sellerBadge.innerHTML = info ? `👑 Dono: <span class="text-white">${info.owner}</span>` : `🟢 Livre / Sem Dono`;
         }
       }
     };
 
     // =========================================================================
-    // 5. LISTA OFICIAL DE TIMES DA LIGA
+    // 6. UNIFORMES & KITS (:HomeKit id camisa id calça / :awaykit id camisa id calça)
+    // =========================================================================
+    function createRobloxOutfitSVG(primary, secondary, shortsColor, pattern = "solid") {
+      const uid = "pat_" + Math.random().toString(36).substring(2, 9);
+      let patternDef = "";
+      let torsoFill = primary;
+
+      if (pattern === "stripes") {
+        patternDef = `<pattern id="${uid}" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="8" height="16" fill="${primary}"/><rect x="8" width="8" height="16" fill="${secondary}"/></pattern>`;
+        torsoFill = `url(#${uid})`;
+      } else if (pattern === "hoops") {
+        patternDef = `<pattern id="${uid}" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="8" fill="${primary}"/><rect y="8" width="16" height="8" fill="${secondary}"/></pattern>`;
+        torsoFill = `url(#${uid})`;
+      } else if (pattern === "sash") {
+        patternDef = `<pattern id="${uid}" width="60" height="68" patternUnits="userSpaceOnUse"><rect width="60" height="68" fill="${primary}"/><polygon points="0,0 18,0 60,52 60,68 42,68 0,16" fill="${secondary}"/></pattern>`;
+        torsoFill = `url(#${uid})`;
+      } else if (pattern === "band") {
+        patternDef = `<pattern id="${uid}" width="60" height="68" patternUnits="userSpaceOnUse"><rect width="60" height="68" fill="${primary}"/><rect y="22" width="60" height="20" fill="${secondary}"/></pattern>`;
+        torsoFill = `url(#${uid})`;
+      }
+
+      return `
+        <svg viewBox="0 0 130 140" class="w-24 h-28 roblox-rig mx-auto" xmlns="http://www.w3.org/2000/svg">
+          <defs>${patternDef}</defs>
+          <path d="M48 12 Q65 22 82 12 L78 8 Q65 15 52 8 Z" fill="${secondary}" />
+          <rect x="10" y="14" width="22" height="52" rx="4" fill="${primary}" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+          <rect x="10" y="56" width="22" height="10" rx="2" fill="${secondary}" opacity="0.9"/>
+          <rect x="98" y="14" width="22" height="52" rx="4" fill="${primary}" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+          <rect x="98" y="56" width="22" height="10" rx="2" fill="${secondary}" opacity="0.9"/>
+          <rect x="35" y="12" width="60" height="68" rx="5" fill="${torsoFill}" stroke="rgba(0,0,0,0.4)" stroke-width="1.8"/>
+          <circle cx="78" cy="30" r="5.5" fill="${secondary}" stroke="rgba(0,0,0,0.4)" stroke-width="1"/>
+          <rect x="35" y="83" width="28" height="44" rx="4" fill="${shortsColor}" stroke="rgba(0,0,0,0.4)" stroke-width="1.5"/>
+          <rect x="35" y="120" width="28" height="7" rx="2" fill="${secondary}" opacity="0.85"/>
+          <rect x="67" y="83" width="28" height="44" rx="4" fill="${shortsColor}" stroke="rgba(0,0,0,0.4)" stroke-width="1.5"/>
+          <rect x="67" y="120" width="28" height="7" rx="2" fill="${secondary}" opacity="0.85"/>
+        </svg>
+      `;
+    }
+
+    let currentKitCategory = "todos";
+
+    window.setKitCategory = function(cat) {
+      currentKitCategory = cat;
+      document.querySelectorAll(".kit-cat-btn").forEach(btn => {
+        btn.classList.remove("bg-amber-400", "text-slate-950", "shadow");
+        btn.classList.add("bg-white/10");
+      });
+      const activeBtn = document.getElementById("cat-" + cat);
+      if (activeBtn) {
+        activeBtn.classList.remove("bg-white/10");
+        activeBtn.classList.add("bg-amber-400", "text-slate-950", "shadow");
+      }
+      renderKits();
+    };
+
+    window.renderKits = function() {
+      const search = (document.getElementById("teamSearch").value || "").toLowerCase().trim();
+      const grid = document.getElementById("kitsGrid");
+
+      document.getElementById("count-todos").textContent = TEAMS_DATA.length;
+      document.getElementById("count-sulamericana").textContent = TEAMS_DATA.filter(t => t.cat === "sulamericana").length;
+      document.getElementById("count-selecoes").textContent = TEAMS_DATA.filter(t => t.cat === "selecoes").length;
+      document.getElementById("count-internacionais").textContent = TEAMS_DATA.filter(t => t.cat === "internacionais").length;
+
+      const filtered = TEAMS_DATA.filter(team => {
+        const matchCat = currentKitCategory === "todos" || team.cat === currentKitCategory;
+        const matchSearch = team.name.toLowerCase().includes(search);
+        return matchCat && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 themed-card rounded-3xl opacity-80 font-bold">Nenhum time encontrado com "${search}".</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(team => {
+        const hasAway = team.awayShirt && team.awayShirt !== "—";
+        const catLabel = team.cat === "sulamericana" ? "🌎 Sul-Americana" : (team.cat === "selecoes" ? "🏳️ Seleção" : "🌍 Internacional");
+        const ownerInfo = getTeamOwnerInfo(team.name);
+
+        const homeCmd = `:HomeKit ${team.homeShirt} ${team.homePants && team.homePants !== "—" ? team.homePants : ""}`.trim();
+        const awayCmd = hasAway
+          ? `:awaykit ${team.awayShirt} ${team.awayPants && team.awayPants !== "—" ? team.awayPants : ""}`.trim()
+          : "";
+
+        return `
+          <div class="themed-card rounded-3xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
+                <div>
+                  <h3 class="text-lg font-black tracking-tight">${team.name}</h3>
+                  <div class="text-[11px] font-bold mt-0.5 ${ownerInfo ? 'text-emerald-300' : 'opacity-65'}">
+                    ${ownerInfo ? `👑 Dono: ${ownerInfo.owner}` : '🟢 Time Livre'}
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-white/10 text-[11px] font-bold shrink-0">${catLabel}</span>
+              </div>
+
+              <!-- Bonecos Roblox (somente roupa) -->
+              <div class="grid ${hasAway ? 'grid-cols-2' : 'grid-cols-1'} gap-3 bg-black/40 rounded-2xl p-3 border border-white/10">
+                <div class="text-center">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 text-[10px] font-black uppercase mb-1">🏠 Casa</span>
+                  ${createRobloxOutfitSVG(team.colors.h1, team.colors.h2, team.colors.hs, team.colors.pattern)}
+                </div>
+                ${hasAway ? `
+                <div class="text-center border-l border-white/10 pl-2">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-400/20 text-sky-300 text-[10px] font-black uppercase mb-1">✈️ Fora</span>
+                  ${createRobloxOutfitSVG(team.colors.a1, team.colors.a2, team.colors.as, "solid")}
+                </div>` : ''}
+              </div>
+
+              <!-- Comandos Exatos :HomeKit e :awaykit -->
+              <div class="mt-4 space-y-2.5 text-xs">
+                <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-400/35 space-y-1.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-extrabold text-amber-300 uppercase text-[10px]">🏠 Comando Casa</span>
+                    <button onclick="copyText('${homeCmd}', 'Comando :HomeKit (${team.name}) copiado!')" class="px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-[11px] hover:brightness-110">
+                      📋 Copiar
+                    </button>
+                  </div>
+                  <code class="block font-code font-bold text-amber-200 text-[11px] break-all bg-black/50 px-2.5 py-1.5 rounded-lg border border-white/10">
+                    ${homeCmd}
+                  </code>
+                </div>
+
+                ${hasAway ? `
+                <div class="p-3 rounded-xl bg-slate-950/90 border border-sky-400/35 space-y-1.5">
+                  <div class="flex items-center justify-between">
+                    <span class="font-extrabold text-sky-300 uppercase text-[10px]">✈️ Comando Fora</span>
+                    <button onclick="copyText('${awayCmd}', 'Comando :awaykit (${team.name}) copiado!')" class="px-2.5 py-1 rounded-lg bg-sky-400 text-slate-950 font-extrabold text-[11px] hover:brightness-110">
+                      📋 Copiar
+                    </button>
+                  </div>
+                  <code class="block font-code font-bold text-sky-200 text-[11px] break-all bg-black/50 px-2.5 py-1.5 rounded-lg border border-white/10">
+                    ${awayCmd}
+                  </code>
+                </div>` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    };
+
+    // =========================================================================
+    // 7. LISTA OFICIAL DE TIMES
     // =========================================================================
     let currentTeamListFilter = "todos";
     let currentTeamListAvail = "all";
@@ -1524,15 +2055,11 @@
           : `<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300">🌍 Internacional</span>`;
 
         const ownerRow = info
-          ? `<div class="bg-emerald-500/15 border border-emerald-400/30 px-3 py-1.5 rounded-xl text-xs font-extrabold text-emerald-300 truncate">
-               👑 Dono Oficial: ${info.owner}
-             </div>`
-          : `<div class="bg-white/5 border border-white/10 px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-300">
-               🟢 Time Livre
-             </div>`;
+          ? `<div class="bg-emerald-500/15 border border-emerald-400/30 px-3 py-1.5 rounded-xl text-xs font-extrabold text-emerald-300 truncate">👑 Dono: ${info.owner}</div>`
+          : `<div class="bg-white/5 border border-white/10 px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-300">🟢 Time Livre</div>`;
 
         return `
-          <div class="themed-card rounded-2xl p-4 flex flex-col justify-between gap-3 shadow">
+          <div class="themed-card rounded-2xl p-4 flex flex-col justify-between gap-3">
             <div class="space-y-2.5">
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5 min-w-0">
@@ -1552,7 +2079,7 @@
                   👑 Pedir Owner
                 </button>` : `
                 <button onclick="switchTab('uniformes'); document.getElementById('teamSearch').value='${team.name}'; setKitCategory('todos');" class="py-2 px-2.5 rounded-xl bg-white/15 hover:bg-white/25 font-bold text-[11px] transition">
-                  👕 IDs
+                  👕 Kits
                 </button>`}
             </div>
           </div>
@@ -1561,176 +2088,7 @@
     }
 
     // =========================================================================
-    // 6. GERADOR DE BONECO ESTILO ROBLOX (SOMENTE A ROUPA) EM SVG
-    // =========================================================================
-    function createRobloxOutfitSVG(primary, secondary, shortsColor, pattern = "solid") {
-      const uid = "pat_" + Math.random().toString(36).substring(2, 9);
-      let patternDef = "";
-      let torsoFill = primary;
-
-      if (pattern === "stripes") {
-        patternDef = `
-          <pattern id="${uid}" width="16" height="16" patternUnits="userSpaceOnUse">
-            <rect width="8" height="16" fill="${primary}"/>
-            <rect x="8" width="8" height="16" fill="${secondary}"/>
-          </pattern>`;
-        torsoFill = `url(#${uid})`;
-      } else if (pattern === "hoops") {
-        patternDef = `
-          <pattern id="${uid}" width="16" height="16" patternUnits="userSpaceOnUse">
-            <rect width="16" height="8" fill="${primary}"/>
-            <rect y="8" width="16" height="8" fill="${secondary}"/>
-          </pattern>`;
-        torsoFill = `url(#${uid})`;
-      } else if (pattern === "sash") {
-        patternDef = `
-          <pattern id="${uid}" width="60" height="68" patternUnits="userSpaceOnUse">
-            <rect width="60" height="68" fill="${primary}"/>
-            <polygon points="0,0 18,0 60,52 60,68 42,68 0,16" fill="${secondary}"/>
-          </pattern>`;
-        torsoFill = `url(#${uid})`;
-      } else if (pattern === "band") {
-        patternDef = `
-          <pattern id="${uid}" width="60" height="68" patternUnits="userSpaceOnUse">
-            <rect width="60" height="68" fill="${primary}"/>
-            <rect y="22" width="60" height="20" fill="${secondary}"/>
-          </pattern>`;
-        torsoFill = `url(#${uid})`;
-      }
-
-      return `
-        <svg viewBox="0 0 130 140" class="w-24 h-28 roblox-rig mx-auto" xmlns="http://www.w3.org/2000/svg">
-          <defs>${patternDef}</defs>
-          <!-- Gola da Camisa (sem cabeça) -->
-          <path d="M48 12 Q65 22 82 12 L78 8 Q65 15 52 8 Z" fill="${secondary}" />
-          <!-- Manga Esquerda (sem mão) -->
-          <rect x="10" y="14" width="22" height="52" rx="4" fill="${primary}" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
-          <rect x="10" y="56" width="22" height="10" rx="2" fill="${secondary}" opacity="0.9"/>
-          <!-- Manga Direita (sem mão) -->
-          <rect x="98" y="14" width="22" height="52" rx="4" fill="${primary}" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
-          <rect x="98" y="56" width="22" height="10" rx="2" fill="${secondary}" opacity="0.9"/>
-          <!-- Torso / Camisa -->
-          <rect x="35" y="12" width="60" height="68" rx="5" fill="${torsoFill}" stroke="rgba(0,0,0,0.4)" stroke-width="1.8"/>
-          <circle cx="78" cy="30" r="5.5" fill="${secondary}" stroke="rgba(0,0,0,0.4)" stroke-width="1"/>
-          <!-- Calção Esquerdo (sem perna/pé) -->
-          <rect x="35" y="83" width="28" height="44" rx="4" fill="${shortsColor}" stroke="rgba(0,0,0,0.4)" stroke-width="1.5"/>
-          <rect x="35" y="120" width="28" height="7" rx="2" fill="${secondary}" opacity="0.85"/>
-          <!-- Calção Direito (sem perna/pé) -->
-          <rect x="67" y="83" width="28" height="44" rx="4" fill="${shortsColor}" stroke="rgba(0,0,0,0.4)" stroke-width="1.5"/>
-          <rect x="67" y="120" width="28" height="7" rx="2" fill="${secondary}" opacity="0.85"/>
-        </svg>
-      `;
-    }
-
-    // =========================================================================
-    // 7. RENDERIZAÇÃO DA ABA DE UNIFORMES & IDs
-    // =========================================================================
-    let currentKitCategory = "todos";
-
-    window.setKitCategory = function(cat) {
-      currentKitCategory = cat;
-      document.querySelectorAll(".kit-cat-btn").forEach(btn => {
-        btn.classList.remove("bg-amber-400", "text-slate-950", "shadow");
-        btn.classList.add("bg-white/10");
-      });
-      const activeBtn = document.getElementById("cat-" + cat);
-      if (activeBtn) {
-        activeBtn.classList.remove("bg-white/10");
-        activeBtn.classList.add("bg-amber-400", "text-slate-950", "shadow");
-      }
-      renderKits();
-    };
-
-    window.renderKits = function() {
-      const search = (document.getElementById("teamSearch").value || "").toLowerCase().trim();
-      const grid = document.getElementById("kitsGrid");
-
-      document.getElementById("count-todos").textContent = TEAMS_DATA.length;
-      document.getElementById("count-sulamericana").textContent = TEAMS_DATA.filter(t => t.cat === "sulamericana").length;
-      document.getElementById("count-selecoes").textContent = TEAMS_DATA.filter(t => t.cat === "selecoes").length;
-      document.getElementById("count-internacionais").textContent = TEAMS_DATA.filter(t => t.cat === "internacionais").length;
-
-      const filtered = TEAMS_DATA.filter(team => {
-        const matchCat = currentKitCategory === "todos" || team.cat === currentKitCategory;
-        const matchSearch = team.name.toLowerCase().includes(search);
-        return matchCat && matchSearch;
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-full text-center py-12 themed-card rounded-3xl opacity-80 font-bold">Nenhum time encontrado com "${search}".</div>`;
-        return;
-      }
-
-      grid.innerHTML = filtered.map(team => {
-        const hasAway = team.awayShirt && team.awayShirt !== "—";
-        const catLabel = team.cat === "sulamericana" ? "🌎 Sul-Americana" : (team.cat === "selecoes" ? "🏳️ Seleção" : "🌍 Internacional");
-        const ownerInfo = getTeamOwnerInfo(team.name);
-
-        return `
-          <div class="themed-card rounded-3xl p-5 flex flex-col justify-between shadow-lg">
-            <div>
-              <div class="flex items-center justify-between gap-2 border-b border-white/10 pb-3 mb-4">
-                <div>
-                  <h3 class="text-lg font-black tracking-tight">${team.name}</h3>
-                  <div class="text-[11px] font-bold mt-0.5 ${ownerInfo ? 'text-emerald-300' : 'opacity-65'}">
-                    ${ownerInfo ? `👑 Dono: ${ownerInfo.owner}` : '🟢 Time Livre'}
-                  </div>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-white/10 text-[11px] font-bold shrink-0">${catLabel}</span>
-              </div>
-
-              <div class="grid ${hasAway ? 'grid-cols-2' : 'grid-cols-1'} gap-3 bg-black/30 rounded-2xl p-3 border border-white/10">
-                <div class="text-center">
-                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 text-[10px] font-black uppercase mb-1">🏠 Casa</span>
-                  ${createRobloxOutfitSVG(team.colors.h1, team.colors.h2, team.colors.hs, team.colors.pattern)}
-                </div>
-
-                ${hasAway ? `
-                <div class="text-center border-l border-white/10 pl-2">
-                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-400/20 text-sky-300 text-[10px] font-black uppercase mb-1">✈️ Fora</span>
-                  ${createRobloxOutfitSVG(team.colors.a1, team.colors.a2, team.colors.as, "solid")}
-                </div>` : ''}
-              </div>
-
-              <div class="mt-4 space-y-2.5 text-xs">
-                <div class="p-2.5 rounded-xl bg-white/5 border border-white/10 space-y-1.5">
-                  <div class="font-extrabold text-amber-300 uppercase text-[11px]">🏠 Kit Casa (Home)</div>
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="opacity-75">👕 Camisa:</span>
-                    <code class="font-mono font-bold text-white truncate">${team.homeShirt}</code>
-                    <button onclick="copyText('${team.homeShirt}', 'ID Camisa Casa (${team.name}) copiado!')" class="px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-[11px] hover:brightness-110 shrink-0">Copiar</button>
-                  </div>
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="opacity-75">🩳 Calção:</span>
-                    <code class="font-mono font-bold text-white truncate">${team.homePants}</code>
-                    <button onclick="copyText('${team.homePants}', 'ID Calção Casa (${team.name}) copiado!')" class="px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-[11px] hover:brightness-110 shrink-0">Copiar</button>
-                  </div>
-                </div>
-
-                ${hasAway ? `
-                <div class="p-2.5 rounded-xl bg-white/5 border border-white/10 space-y-1.5">
-                  <div class="font-extrabold text-sky-300 uppercase text-[11px]">✈️ Kit Fora (Away)</div>
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="opacity-75">👕 Camisa:</span>
-                    <code class="font-mono font-bold text-white truncate">${team.awayShirt}</code>
-                    <button onclick="copyText('${team.awayShirt}', 'ID Camisa Fora (${team.name}) copiado!')" class="px-2.5 py-1 rounded-lg bg-sky-400 text-slate-950 font-extrabold text-[11px] hover:brightness-110 shrink-0">Copiar</button>
-                  </div>
-                  ${team.awayPants && team.awayPants !== "—" ? `
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="opacity-75">🩳 Calção:</span>
-                    <code class="font-mono font-bold text-white truncate">${team.awayPants}</code>
-                    <button onclick="copyText('${team.awayPants}', 'ID Calção Fora (${team.name}) copiado!')" class="px-2.5 py-1 rounded-lg bg-sky-400 text-slate-950 font-extrabold text-[11px] hover:brightness-110 shrink-0">Copiar</button>
-                  </div>` : ''}
-                </div>` : ''}
-              </div>
-            </div>
-          </div>
-        `;
-      }).join("");
-    };
-
-    // =========================================================================
-    // 8. MERCADO DA BOLA & EMPRÉSTIMOS ONLINE (ZERO PROPOSTAS FALSAS)
+    // 8. MERCADO DA BOLA & EMPRÉSTIMOS ONLINE
     // =========================================================================
     let offersList = [];
     let currentOfferTypeFilter = "all";
@@ -1741,13 +2099,11 @@
       const offersCol = collection(db, 'artifacts', appId, 'public', 'data', 'market_offers');
       onSnapshot(offersCol, (snapshot) => {
         const items = [];
-        snapshot.forEach(docSnap => {
-          items.push({ docId: docSnap.id, ...docSnap.data() });
-        });
+        snapshot.forEach(docSnap => items.push({ docId: docSnap.id, ...docSnap.data() }));
         items.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
         offersList = items;
         renderOffers();
-      }, (error) => console.error("Erro ao sincronizar ofertas:", error));
+      }, (error) => console.error(error));
     }
 
     function populateTeamSelects() {
@@ -1778,11 +2134,8 @@
     window.toggleLoanDuration = function() {
       const type = document.querySelector('input[name="dealType"]:checked').value;
       const box = document.getElementById("loanDurationBox");
-      if (type === "Empréstimo") {
-        box.classList.remove("hidden");
-      } else {
-        box.classList.add("hidden");
-      }
+      if (type === "Empréstimo") box.classList.remove("hidden");
+      else box.classList.add("hidden");
     };
 
     window.submitOffer = async function(e) {
@@ -1797,13 +2150,13 @@
       const notes = document.getElementById("offerNotes").value.trim();
 
       if (buyer === seller) {
-        showToast("⚠️ O clube comprador e o clube vendedor não podem ser iguais!");
+        showToast("⚠️ O clube interessado e o clube atual não podem ser iguais!");
         return;
       }
 
       const btn = document.getElementById("submitOfferBtn");
       btn.disabled = true;
-      btn.textContent = "⏳ Publicando online...";
+      btn.textContent = "⏳ Publicando...";
 
       const nowStr = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
       const newOffer = {
@@ -1822,8 +2175,7 @@
 
       try {
         if (db && currentUser) {
-          const offersCol = collection(db, 'artifacts', appId, 'public', 'data', 'market_offers');
-          await addDoc(offersCol, newOffer);
+          await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'market_offers'), newOffer);
         } else {
           offersList.unshift({ docId: String(Date.now()), ...newOffer });
           renderOffers();
@@ -1834,7 +2186,6 @@
         showToast("🚀 Oferta publicada ONLINE no Mercado da Bola!");
       } catch (err) {
         console.error(err);
-        showToast("❌ Erro ao enviar proposta online.");
       } finally {
         btn.disabled = false;
         btn.textContent = "🚀 Publicar Proposta Online";
@@ -1844,13 +2195,12 @@
     window.updateOfferStatus = async function(docId, newStatus) {
       try {
         if (db && currentUser) {
-          const ref = doc(db, 'artifacts', appId, 'public', 'data', 'market_offers', docId);
-          await updateDoc(ref, { status: newStatus });
+          await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'market_offers', docId), { status: newStatus });
         } else {
           offersList = offersList.map(o => o.docId === docId ? { ...o, status: newStatus } : o);
           renderOffers();
         }
-        showToast(newStatus === "Aceita" ? "✅ Transferência Aceita Online!" : "❌ Proposta Recusada.");
+        showToast(newStatus === "Aceita" ? "✅ Transferência Aceita!" : "❌ Proposta Recusada.");
       } catch (err) {
         console.error(err);
       }
@@ -1859,13 +2209,12 @@
     window.deleteOffer = async function(docId) {
       try {
         if (db && currentUser) {
-          const ref = doc(db, 'artifacts', appId, 'public', 'data', 'market_offers', docId);
-          await deleteDoc(ref);
+          await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'market_offers', docId));
         } else {
           offersList = offersList.filter(o => o.docId !== docId);
           renderOffers();
         }
-        showToast("🗑️ Proposta removida do mural online.");
+        showToast("🗑️ Proposta removida.");
       } catch (err) {
         console.error(err);
       }
@@ -1882,7 +2231,7 @@
                   `💰 *Oferta:* ${o.amount}\n` +
                   (o.notes ? `📝 *Termos:* ${o.notes}\n` : '') +
                   `📊 *Status:* ${o.status.toUpperCase()}`;
-      copyText(msg, "Proposta copiada! Cole no grupo do WhatsApp.");
+      copyText(msg, "Proposta copiada! Cole no WhatsApp.");
     };
 
     window.filterOffersType = function(type) {
@@ -1921,7 +2270,6 @@
       document.getElementById("statLoanOffers").textContent = offersList.filter(o => o.type === "Empréstimo").length;
 
       const search = (document.getElementById("offerSearchInput")?.value || "").toLowerCase().trim();
-
       const filtered = offersList.filter(o => {
         const matchType = currentOfferTypeFilter === "all" || o.type === currentOfferTypeFilter;
         const matchStatus = currentOfferStatusFilter === "all" || o.status === currentOfferStatusFilter;
@@ -1938,7 +2286,7 @@
             <div class="text-3xl">📭</div>
             <div class="font-black text-base">Nenhuma proposta encontrada</div>
             <p class="text-xs opacity-75 max-w-md mx-auto">
-              O mural está limpo! Apenas dirigentes e clubes oficiais da liga WFC+ S¹² podem publicar propostas de Compra ou Empréstimo no formulário ao lado.
+              O mural começa limpo e exibe apenas propostas reais enviadas pelos clubes da WFC+ S¹².
             </p>
           </div>`;
         return;
@@ -1950,10 +2298,10 @@
           ? `<span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-black">✅ ACEITA</span>`
           : o.status === "Recusada"
           ? `<span class="px-3 py-1 rounded-full bg-red-500/20 text-red-300 border border-red-400/40 text-xs font-black">❌ RECUSADA</span>`
-          : `<span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40 text-xs font-black animate-pulse">⏳ EM NEGOCIAÇÃO</span>`;
+          : `<span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40 text-xs font-black animate-pulse">⏳ NEGOCIANDO</span>`;
 
         return `
-          <div class="themed-card rounded-3xl p-5 shadow-lg border-l-4 ${isLoan ? 'border-l-sky-400' : 'border-l-amber-400'}">
+          <div class="themed-card rounded-3xl p-5 border-l-4 ${isLoan ? 'border-l-sky-400' : 'border-l-amber-400'}">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
               <div class="flex items-center gap-2">
                 <span class="px-3 py-1 rounded-xl text-xs font-black ${isLoan ? 'bg-sky-400 text-slate-950' : 'bg-amber-400 text-slate-950'}">
@@ -1964,7 +2312,7 @@
               ${statusBadge}
             </div>
 
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-black/30 p-3.5 rounded-2xl border border-white/10">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-black/40 p-3.5 rounded-2xl border border-white/10">
               <div>
                 <div class="text-[11px] uppercase opacity-75 font-bold">Jogador</div>
                 <div class="text-lg font-black flex items-center gap-2">
@@ -1972,7 +2320,6 @@
                   <span class="px-2 py-0.5 rounded bg-white/15 text-xs font-extrabold">${o.pos}</span>
                 </div>
               </div>
-
               <div class="flex items-center gap-2 text-xs sm:text-sm font-extrabold flex-wrap">
                 <span class="px-3 py-1.5 rounded-xl bg-white/10">${o.seller}</span>
                 <span class="text-amber-400">➔</span>
@@ -1998,7 +2345,7 @@
                 ` : ''}
                 <button onclick="copyOfferToWhatsApp('${o.docId}')" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold">📋 Copiar p/ WhatsApp</button>
               </div>
-              <button onclick="deleteOffer('${o.docId}')" class="text-xs opacity-50 hover:opacity-100 hover:text-red-400 font-bold px-2">Excluir</button>
+              ${isAdminUnlocked ? `<button onclick="deleteOffer('${o.docId}')" class="text-xs text-red-400 hover:underline font-bold px-2">Excluir (ADM)</button>` : ''}
             </div>
           </div>
         `;
@@ -2032,9 +2379,7 @@
       onSnapshot(bracketDocRef, (snap) => {
         if (snap.exists() && snap.data().payload) {
           bracketData = JSON.parse(snap.data().payload);
-          if (isAdminUnlocked) {
-            renderBracket();
-          }
+          if (isAdminUnlocked) renderBracket();
         }
       }, (err) => console.error(err));
     }
@@ -2042,8 +2387,10 @@
     async function saveBracketOnline() {
       if (!db || !currentUser) return;
       try {
-        const bracketDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'league_bracket', 's12_main');
-        await setDoc(bracketDocRef, { payload: JSON.stringify(bracketData), updatedAt: Date.now() });
+        await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'league_bracket', 's12_main'), {
+          payload: JSON.stringify(bracketData),
+          updatedAt: Date.now()
+        });
       } catch (err) {
         console.error(err);
       }
@@ -2056,7 +2403,7 @@
       if (val === CORRECT_PIN) {
         err.classList.add("hidden");
         unlockGlobalAdmin();
-        showToast("🔓 Chaveamento e Painel ADM desbloqueados!");
+        showToast("⚡ Chaveamento e Painel ADM desbloqueados!");
       } else {
         err.classList.remove("hidden");
       }
@@ -2072,12 +2419,9 @@
       if (!winnerName) return;
 
       if (round === "qf") {
-        const sfIdx = Math.floor(idx / 2);
-        const targetSlot = idx % 2 === 0 ? "t1" : "t2";
-        bracketData.sf[sfIdx][targetSlot] = winnerName;
+        bracketData.sf[Math.floor(idx / 2)][idx % 2 === 0 ? "t1" : "t2"] = winnerName;
       } else if (round === "sf") {
-        const targetSlot = idx === 0 ? "t1" : "t2";
-        bracketData.final[0][targetSlot] = winnerName;
+        bracketData.final[0][idx === 0 ? "t1" : "t2"] = winnerName;
       } else if (round === "final") {
         showToast(`🏆 CAMPEÃO DA WFC+ S¹²: ${winnerName}!`);
         return;
@@ -2091,22 +2435,22 @@
       bracketData = JSON.parse(JSON.stringify(DEFAULT_BRACKET));
       saveBracketOnline();
       renderBracket();
-      showToast("🔄 Chaveamento restaurado online!");
+      showToast("🔄 Chaveamento restaurado!");
     };
 
     function renderMatchCard(round, match, idx, isFinal = false) {
       const btnLabel = isFinal ? "🏆 Campeão" : "⬆️ Avançar";
       return `
-        <div class="themed-card rounded-2xl p-3.5 border ${isFinal ? 'border-2 border-amber-400 shadow-amber-400/20 shadow-xl' : 'border-white/20'} space-y-2">
+        <div class="themed-card rounded-2xl p-3.5 border ${isFinal ? 'border-2 border-amber-400' : 'border-white/20'} space-y-2">
           <div class="flex items-center justify-between gap-1.5">
-            <input type="text" value="${match.t1}" onchange="updateBracketMatch('${round}', ${idx}, 't1', this.value)" class="w-full bg-black/35 px-2.5 py-1.5 rounded-lg text-xs font-extrabold focus:outline-none focus:ring-1 focus:ring-amber-400">
+            <input type="text" value="${match.t1}" onchange="updateBracketMatch('${round}', ${idx}, 't1', this.value)" class="w-full bg-black/45 px-2.5 py-1.5 rounded-lg text-xs font-extrabold focus:outline-none focus:ring-1 focus:ring-amber-400">
             <input type="text" value="${match.s1}" onchange="updateBracketMatch('${round}', ${idx}, 's1', this.value)" class="w-10 text-center bg-amber-400/20 text-amber-300 px-1 py-1.5 rounded-lg text-xs font-black focus:outline-none">
-            <button type="button" onclick="advanceWinner('${round}', ${idx}, 't1')" class="px-2 py-1.5 rounded-lg bg-emerald-600/80 hover:bg-emerald-500 text-white text-[10px] font-extrabold shrink-0" title="Avançar ${match.t1}">${btnLabel}</button>
+            <button type="button" onclick="advanceWinner('${round}', ${idx}, 't1')" class="px-2 py-1.5 rounded-lg bg-emerald-600/80 hover:bg-emerald-500 text-white text-[10px] font-extrabold shrink-0">${btnLabel}</button>
           </div>
           <div class="flex items-center justify-between gap-1.5">
-            <input type="text" value="${match.t2}" onchange="updateBracketMatch('${round}', ${idx}, 't2', this.value)" class="w-full bg-black/35 px-2.5 py-1.5 rounded-lg text-xs font-extrabold focus:outline-none focus:ring-1 focus:ring-amber-400">
+            <input type="text" value="${match.t2}" onchange="updateBracketMatch('${round}', ${idx}, 't2', this.value)" class="w-full bg-black/45 px-2.5 py-1.5 rounded-lg text-xs font-extrabold focus:outline-none focus:ring-1 focus:ring-amber-400">
             <input type="text" value="${match.s2}" onchange="updateBracketMatch('${round}', ${idx}, 's2', this.value)" class="w-10 text-center bg-amber-400/20 text-amber-300 px-1 py-1.5 rounded-lg text-xs font-black focus:outline-none">
-            <button type="button" onclick="advanceWinner('${round}', ${idx}, 't2')" class="px-2 py-1.5 rounded-lg bg-emerald-600/80 hover:bg-emerald-500 text-white text-[10px] font-extrabold shrink-0" title="Avançar ${match.t2}">${btnLabel}</button>
+            <button type="button" onclick="advanceWinner('${round}', ${idx}, 't2')" class="px-2 py-1.5 rounded-lg bg-emerald-600/80 hover:bg-emerald-500 text-white text-[10px] font-extrabold shrink-0">${btnLabel}</button>
           </div>
         </div>
       `;
@@ -2119,7 +2463,7 @@
     }
 
     // =========================================================================
-    // 10. WHATSAPP & FICHA DE ENTRADA
+    // 10. WHATSAPP, NAVEGAÇÃO, TEMAS E UTILITÁRIOS
     // =========================================================================
     window.copyRegistrationCard = function() {
       const nick = document.getElementById("regNick").value.trim() || "Não informado";
@@ -2133,14 +2477,16 @@
                    `🔄 *Posição Secundária:* ${posSec}\n` +
                    `📲 *Plataforma:* ${platform}\n` +
                    `🌍 *Liga:* 🎅🏻🎄𝒘𝒇𝒄+| 𝑭𝑬𝑫𝑬𝑹𝑨𝑻𝑰𝑶𝑵 𝑳𝑬𝑨𝑮𝑲𝑬+| 𝑾𝑪𝑻𝑴 / 𝑆¹²🌍🇧🇷🎁`;
-      copyText(card, "Ficha copiada! Cole no grupo oficial da WFC no WhatsApp.");
+      copyText(card, "Ficha copiada! Cole no grupo oficial da WFC.");
     };
 
-    // =========================================================================
-    // 11. NAVEGAÇÃO, TEMAS E UTILITÁRIOS
-    // =========================================================================
     window.switchTab = function(tabName) {
-      ["mercado", "donos", "uniformes", "times", "chaveamento", "whatsapp"].forEach(t => {
+      if (tabName === "admin" && !isAdminUnlocked) {
+        openAdmModal();
+        return;
+      }
+
+      ["mercado", "campeonatos", "donos", "uniformes", "times", "chaveamento", "whatsapp", "admin"].forEach(t => {
         const el = document.getElementById("section-" + t);
         if (el) el.classList.add("hidden");
       });
@@ -2149,14 +2495,16 @@
 
       if (tabName === "uniformes") renderKits();
       if (tabName === "times") renderTeamsList();
+      if (tabName === "campeonatos") renderChampionships();
       if (tabName === "donos") {
         populateFreeTeamsRequestSelect();
         renderOwnersDirectory();
-        if (isAdminUnlocked) renderAdmPendingRequests();
       }
-      if (tabName === "chaveamento" && isAdminUnlocked) {
-        renderBracket();
+      if (tabName === "admin" && isAdminUnlocked) {
+        renderAdmPendingRequests();
+        loadAdmDirectOwnerForm();
       }
+      if (tabName === "chaveamento" && isAdminUnlocked) renderBracket();
     };
 
     window.setTheme = function(theme) {
@@ -2210,8 +2558,10 @@
     window.onload = async function () {
       setTheme("natal");
       populateTeamSelects();
+      initChampionshipTeamCheckboxes();
       renderTeamsList();
       renderOwnersDirectory();
+      renderChampionships();
       renderKits();
       initSnow();
       await initOnlineDatabase();
